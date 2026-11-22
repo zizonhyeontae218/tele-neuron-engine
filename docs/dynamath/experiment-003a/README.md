@@ -35,3 +35,26 @@ Each language's retained pilot used 140 total updates over seven arms/continuati
 The original DailyDialog split contains 81/108/4 exact dialogue overlaps across train:validation/train:test/validation:test. Test has priority, then validation; 213 training and four validation dialogues were removed without reassigning them. Remaining whole-dataset exact Q/A overlaps are 349/309/26; the actual 512/16/16 pilot subsets had zero exact Q/A overlap. This is exact matching, not a guarantee against paraphrase leakage. English vocabulary is derived only from filtered training; observed UNK and normalized round-trip error rates are zero on the measured full splits. The train/validation/test counts after filtering are 10,905/996/1,000.
 
 The earlier 003 small bit-recall experiment remains untouched and is not natural-language memory evidence. Free-generation relevance, repetition and Unicode were inspected only on the three shown examples; no comprehensive repetition rate or semantic evaluation was calculated. No FLOP profiler, session S/m reset study or synthetic ground-truth experiment has been executed in 003a. The scope and batching limitations are recorded in `architecture.md`.
+
+## 종결 분석과 재현의 범위
+
+003a는 수식 문법을 넓힌 실험이다. 카탈로그 크기 20,000은 **생성한
+AST의 수**다. 실제로 돌린 것은 언어별 고정 대조군과 세 후보의 짧은
+선별, 선택된 후보·그 자손·고정식의 계속 학습이었다. 세 후보 중 항등
+초기화형과 즉시 함수값이 바뀌는 후보를 구분한다. 스텝 목표, 난수 시드,
+배치, TBPTT와 생성 틱은 [고정 설정](../../../configs/dynamath/experiment-003a.json)에 있다.
+카탈로그의 전체 탐색 또는 96/16/4 단계 대회와는 예산이 다르다.
+
+한국어 구조 변경은 40스텝까지 대조군을 개선하지 못했다. 영어에서는
+20스텝의 후보 2가 앞섰다가 40스텝에 고정식이 앞섰다. 후보 2에 고정 AST를
+복원했을 때 CE가 상승한 것은 그 체크포인트가 구조를 이용했다는 뜻이고,
+동일 예산의 대조에 대한 개선은 따로 검증해야 한다. 실제 영어 생성은
+반복과 비종료를 보였다. 세 예문 중 하나는 BOT 입력까지 도달하지 않았으므로
+그 무출력은 응답 능력을 단독으로 판단할 증거에서 제외한다.
+
+9개 법칙의 동일 위상, 연속 입력에 따른 상태, AST 초기 효과를 서로
+혼동하지 않으려면 [아키텍처](architecture.md)에서 한국어 연속 스트림과
+영어의 대화 경계 마스크를 함께 확인한다. 새로 실행할 경우 먼저 카탈로그
+해시를 검사하고, 영어 5,000스텝 사전학습의 완료를 확인한 뒤 두 언어
+탐색을 실행한다. 영어의 바이트 단위 결과는 당시 CPU 환경 밖에서
+보장하지 않는다. [003 계열 비교](../003-series-closeout.md).

@@ -1,0 +1,358 @@
+{
+  "original_200_Ca_saved": {
+    "total": 20,
+    "distinct_vectors": 11,
+    "rank": 10,
+    "max_state_phase_accuracy": 13,
+    "collisions": [
+      [
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          1,
+          11
+        ],
+        [
+          2,
+          2,
+          17
+        ],
+        [
+          4,
+          0,
+          6
+        ],
+        [
+          4,
+          1,
+          13
+        ],
+        [
+          4,
+          2,
+          19
+        ],
+        [
+          6,
+          0,
+          8
+        ],
+        [
+          6,
+          1,
+          8
+        ],
+        [
+          6,
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          7,
+          1,
+          0
+        ]
+      ]
+    ],
+    "fixed": {
+      "exact": 0,
+      "prefix_tokens": 1,
+      "ce": 2.9327417850494384,
+      "accuracy": 0.1,
+      "tokens": 20
+    },
+    "ridge": {
+      "exact": 0,
+      "prefix_tokens": 3,
+      "ce": 1.3485559940338134,
+      "accuracy": 0.6,
+      "tokens": 20
+    }
+  },
+  "original_200_Ca_residual": {
+    "total": 20,
+    "distinct_vectors": 20,
+    "rank": 20,
+    "max_state_phase_accuracy": 20,
+    "collisions": [],
+    "fixed": {
+      "exact": 0,
+      "prefix_tokens": 0,
+      "ce": 3.005661392211914,
+      "accuracy": 0.05,
+      "tokens": 20
+    },
+    "ridge": {
+      "exact": 3,
+      "prefix_tokens": 20,
+      "ce": 0.0013046741485595703,
+      "accuracy": 1.0,
+      "tokens": 20
+    }
+  },
+  "original_200_Ca_identity": {
+    "total": 20,
+    "distinct_vectors": 20,
+    "rank": 20,
+    "max_state_phase_accuracy": 20,
+    "collisions": [],
+    "fixed": {
+      "exact": 0,
+      "prefix_tokens": 0,
+      "ce": 3.328468179702759,
+      "accuracy": 0.05,
+      "tokens": 20
+    },
+    "ridge": {
+      "exact": 3,
+      "prefix_tokens": 20,
+      "ce": 0.0008663177490234375,
+      "accuracy": 1.0,
+      "tokens": 20
+    }
+  },
+  "original_200_Cb_saved": {
+    "total": 20,
+    "distinct_vectors": 11,
+    "rank": 10,
+    "max_state_phase_accuracy": 13,
+    "collisions": [
+      [
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          1,
+          11
+        ],
+        [
+          2,
+          2,
+          17
+        ],
+        [
+          4,
+          0,
+          6
+        ],
+        [
+          4,
+          1,
+          13
+        ],
+        [
+          4,
+          2,
+          19
+        ],
+        [
+          6,
+          0,
+          8
+        ],
+        [
+          6,
+          1,
+          8
+        ],
+        [
+          6,
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          7,
+          1,
+          0
+        ]
+      ]
+    ],
+    "fixed": {
+      "exact": 0,
+      "prefix_tokens": 1,
+      "ce": 2.9333946466445924,
+      "accuracy": 0.1,
+      "tokens": 20
+    },
+    "ridge": {
+      "exact": 0,
+      "prefix_tokens": 3,
+      "ce": 1.3485559940338134,
+      "accuracy": 0.6,
+      "tokens": 20
+    }
+  },
+  "original_200_Cb_residual": {
+    "total": 20,
+    "distinct_vectors": 20,
+    "rank": 20,
+    "max_state_phase_accuracy": 20,
+    "collisions": [],
+    "fixed": {
+      "exact": 0,
+      "prefix_tokens": 1,
+      "ce": 2.9714317321777344,
+      "accuracy": 0.1,
+      "tokens": 20
+    },
+    "ridge": {
+      "exact": 3,
+      "prefix_tokens": 20,
+      "ce": 0.0013676166534423828,
+      "accuracy": 1.0,
+      "tokens": 20
+    }
+  },
+  "original_200_Cb_identity": {
+    "total": 20,
+    "distinct_vectors": 20,
+    "rank": 20,
+    "max_state_phase_accuracy": 20,
+    "collisions": [],
+    "fixed": {
+      "exact": 0,
+      "prefix_tokens": 0,
+      "ce": 3.328468179702759,
+      "accuracy": 0.05,
+      "tokens": 20
+    },
+    "ridge": {
+      "exact": 3,
+      "prefix_tokens": 20,
+      "ce": 0.0008663177490234375,
+      "accuracy": 1.0,
+      "tokens": 20
+    }
+  },
+  "original_1000_Ca_saved": {
+    "total": 20,
+    "distinct_vectors": 20,
+    "rank": 20,
+    "max_state_phase_accuracy": 20,
+    "collisions": [],
+    "fixed": {
+      "exact": 0,
+      "prefix_tokens": 2,
+      "ce": 2.939665365219116,
+      "accuracy": 0.2,
+      "tokens": 20
+    },
+    "ridge": {
+      "exact": 3,
+      "prefix_tokens": 20,
+      "ce": 0.0008752822875976562,
+      "accuracy": 1.0,
+      "tokens": 20
+    }
+  },
+  "original_1000_Cb_saved": {
+    "total": 20,
+    "distinct_vectors": 20,
+    "rank": 20,
+    "max_state_phase_accuracy": 20,
+    "collisions": [],
+    "fixed": {
+      "exact": 0,
+      "prefix_tokens": 2,
+      "ce": 2.98386549949646,
+      "accuracy": 0.1,
+      "tokens": 20
+    },
+    "ridge": {
+      "exact": 3,
+      "prefix_tokens": 20,
+      "ce": 0.73310227394104,
+      "accuracy": 1.0,
+      "tokens": 20
+    }
+  },
+  "guard_200_Ca_saved": {
+    "total": 20,
+    "distinct_vectors": 19,
+    "rank": 10,
+    "max_state_phase_accuracy": 20,
+    "collisions": [
+      [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          7,
+          1,
+          0
+        ]
+      ]
+    ],
+    "fixed": {
+      "exact": 0,
+      "prefix_tokens": 1,
+      "ce": 2.9238001823425295,
+      "accuracy": 0.1,
+      "tokens": 20
+    },
+    "ridge": {
+      "exact": 0,
+      "prefix_tokens": 3,
+      "ce": 1.3485559940338134,
+      "accuracy": 0.65,
+      "tokens": 20
+    }
+  },
+  "guard_200_Cb_saved": {
+    "total": 20,
+    "distinct_vectors": 19,
+    "rank": 10,
+    "max_state_phase_accuracy": 20,
+    "collisions": [
+      [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          7,
+          1,
+          0
+        ]
+      ]
+    ],
+    "fixed": {
+      "exact": 0,
+      "prefix_tokens": 1,
+      "ce": 2.949141263961792,
+      "accuracy": 0.2,
+      "tokens": 20
+    },
+    "ridge": {
+      "exact": 0,
+      "prefix_tokens": 3,
+      "ce": 1.3485559940338134,
+      "accuracy": 0.55,
+      "tokens": 20
+    }
+  }
+}

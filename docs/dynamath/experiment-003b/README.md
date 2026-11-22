@@ -113,3 +113,47 @@ The workflow then generates `003b-final-summary.md` with all ten requested repor
 items and the actual committed evidence SHA. It appears in the Actions job
 summary, the final-summary artifact, and the checkpoint release draft; it is
 never generated for an incomplete run.
+
+## 003b가 끝까지 응답을 내지 못한 근거
+
+이 버전의 질문은 **단어 토큰과 큰 학습량으로 영어 응답이 가능해지는가**였다.
+9개 AST는 모두 `tanh(z)`로 고정했고, 단어 어휘 8,192개로 상태 주소
+16,448개와 파라미터 4,441,203개를 새로 초기화했다. 003a 문자 가중치를
+이어 쓰지 않았다. 데이터 중복 제거, 독립 대화 시계, 응답/SILENCE
+0.75/0.25 목적도 함께 바뀌었으므로 토큰화 하나의 효과는 분리하지 않았다.
+
+50,000스텝의 응답 CE는 검증 5.98451, 테스트 5.99181이다. 테스트 정답
+문맥에서도 응답 정확도 0%, 누락률 100%, EOS 정확도 0%였다. 실제 FIFO
+평가도 3,688쌍 전체에서 응답 토큰·EOS가 0이었고, 네 체크포인트의 전체
+검증 생성에서도 응답이 나오지 않았다. 따라서 자유 생성에서 자기 출력을
+되먹임하기 때문에만 생긴 실패로 설명할 수 없다. 고정 출력 주소에서의
+점수 분포, SILENCE 감독, 어휘·상태 규모 변화는 가능한 설명이며, 어느
+하나를 원인으로 확정한 단일 요인 대조는 없었다. OOV, 메모리 조건,
+정답 문맥과 FIFO를 구분해 보려면 [결과](results.json), [최종 테스트](test-final.json),
+[원본 FIFO](closed-loop-test-50000.json.gz)를 함께 확인한다.
+
+### 외부 독자용 재학습 경로
+
+Linux CPU에서 [고정 환경](../../../configs/dynamath/environment-003b.txt)을
+설치하고 동일 DailyDialog 해시와 체크포인트 예산을 사용한다. 새 경로에서
+시작하는 예시는 다음과 같다. 4시간 제한에 걸리면 같은 결과·모델 경로를
+유지하고 다음 호출에 `--resume work/003b-repro/models/latest.pt`를 붙인다.
+출력 폴더의 목표 파일 복사본은 전체 평가 러너가 업데이트한다.
+
+```sh
+python -m pip install 'torch==2.15.0' --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r configs/dynamath/environment-003b.txt
+python -m pip install -e .
+mkdir -p work/003b-repro/results
+cp docs/dynamath/experiment-003b/GOAL.md work/003b-repro/results/GOAL.md
+python scripts/train_dynamath_003b.py --device cpu --seconds 14400 --models work/003b-repro/models --output work/003b-repro/results
+# training-report.md에 50000/50000이 기록된 뒤 실행
+python scripts/finalize_dynamath_003b.py --models work/003b-repro/models --output work/003b-repro/results
+```
+
+원래 가중치로 재생할 때는 [체크포인트 해시](checkpoint-manifest.json)를
+대조한다. Git 브랜치의 공개 파일에는 원래 가중치 바이너리가 없다.
+기존 [학습 Actions 실행](https://github.com/zizonhyeontae218/tele-neuron-engine/actions/runs/43787925276)의
+산출물 보존 기간과 릴리스 초안 읽기 권한에 따라 다운로드 가능 여부가 달라진다.
+원래 가중치에 접근할 수 없는 독자에게는 위 재학습 경로와 공개 원본 평가가
+제공된다. [003 계열 비교](../003-series-closeout.md).

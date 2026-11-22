@@ -33,3 +33,23 @@ Each arm ran exactly 20 updates × 8 slots × 3 ticks × 8 lanes = 3,840 lane-st
 ## Verification
 
 The first whole-suite run had 36 passes and two CLI failures because the package was not installed and the tests launch from an external working directory. Install the project with `python -m pip install -e .` before `python -m pytest -q`; the subsequent result is recorded in `verification.txt`. Snapshot replay was exercised across 30 + 10 ticks, and the focused tests compare restored sessions exactly. Previous 001–002b tracked files and checkpoints were not modified.
+
+## 003 계열 종결 시점의 해석
+
+이 실험은 **구조 변경을 검증하는 최소 실험**이었다. `002a/model1-step18000.pt`의
+계수와 입력·출력 주소를 공통 출발점으로 쓰고, 초기 α=0인 항을 F1·F2·F3
+중 한 곳에 삽입했다. 검증 선택 뒤 같은 수의 업데이트로 연장했기 때문에,
+F1 테스트 결과와 고정 대조군을 같은 예산에서 해석할 수 있다. 시작점과
+데이터 분할, 정답 피드백을 포함한 실행 경로가 같다.
+
+실패는 두 층위로 관찰됐다. F1 선택 이득은 검증에만 있었고 테스트
+CE 차이는 약 +0.000006이었다. 또한 고정식과 F1의 실제 출력 세 개가
+동일했다. 작은 α와 원래 AST 복원 시 거의 변하지 않는 CE도 그 경로가
+미미했음을 지지한다. 단일 시드, 20+20 업데이트, 작은 검증·테스트와
+사인 항 하나의 문법으로 인해 다른 수식까지 같은 결과라고 결론 내릴 수
+없다. 합성 점화식은 사인 항이 정답에 들어가는 양성 대조이고, 이진 회상에서
+공유 상태를 지울 때 생긴 하락은 자연어 회상과 별개의 결과다.
+
+재학습에는 `configs/dynamath/experiment-003.json`과 위 명령을 새 worktree에서
+사용한다. **저장 출력만 재생**하려면 공개된 `law1-final.pt`를 위 추론 명령에
+그대로 넣는다. 최종 기록과 후속 대조의 연결은 [003 종결 기록](../003-series-closeout.md)을 참고한다.

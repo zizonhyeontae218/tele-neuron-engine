@@ -1,7 +1,8 @@
 # DynaMath
 
 **DynaMath**는 TeleNeuron의 수식 기반 순환 모델 실험을 모은 브랜치입니다.
-여기에서 초기 001부터 003aa·003ba까지의 Git 이력과 최신 실험 결과를 찾을 수 있습니다.
+여기에서 초기 001부터 003 계열 전체의 Git 이력과 실험 결과를 찾을 수 있습니다.
+003의 실험별 설계·재현·실패 분석은 [003 계열 연구 종결 기록](docs/dynamath/003-series-closeout.md)에 모았습니다.
 
 > 한국어 데이터 출처: **Song Ys (`songys`)**의 [원본 Chatbot_data](https://github.com/songys/Chatbot_data), MIT License. 데이터 제공자와 DynaMath 모델 개발 주체는 별개입니다.
 
@@ -15,6 +16,7 @@
 | **003b** | 영어 단어 모델 50,000 업데이트 | 학습 완료, 최종 테스트 실제 응답 0/3,688 | [실험 기록](docs/dynamath/experiment-003b/README.md) |
 | **003aa** | 한국어 고정 수식 500,000 업데이트와 후속 수식 탐색 | 검증 최저 손실은 추가 3,000스텝 | [결과·아카이브](docs/dynamath/experiment-003aa/README.md) |
 | **003ba** | 한국어 수식 50개 × 10,000 업데이트와 질문 교체 검사 | 고정 수식 대비 개선 미확인 | [결과·아카이브](docs/dynamath/experiment-003ba/README.md) |
+| **C·Ca·Cb·Cc** | 6개 순환 수식으로 첫 단어 문장 완성, 중첩과 슬롯 교체 | 층·예산·출력 병목을 분리한 파일럿 | [설계·재현](docs/dynamath/experiment-003c/README.md) |
 
 아래 실행 예제는 001a 모델을 사용합니다.
 

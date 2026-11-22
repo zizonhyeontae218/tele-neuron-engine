@@ -41,6 +41,7 @@
 
 ## `docs/dynamath`
 
+- `003-series-closeout.md` — DynaMath 003 계열 연구 종결 기록.
 - `architecture.md` — DynaMath architecture.
 - `branch-cleanup.md` — DynaMath series branch cleanup.
 - `cleanup-tests.log` — Contains cleanup-tests data.
@@ -197,6 +198,15 @@
 - `ranking-10000.json` — Contains ranking-10000 data.
 - `research-summary.json` — Contains research-summary data.
 
+## `docs/dynamath/experiment-003c`
+
+- `README.md` — DynaMath 003 C·Ca·Cb·Cc — 순환 수식과 문장 완성.
+- `artifact-manifest.json` — Contains artifact-manifest data.
+- `ca-cb-report.ko.md` — Ca·Cb 자동 실험 보고서.
+- `cc-report.ko.md` — Ca·Cc 자동 실험 보고서.
+- `diagnostic.json` — Contains diagnostic data.
+- `evidence.tar.gz` — Contains evidence.tar data.
+
 ## `models/dynamath/001a`
 
 - `README.md` — DynaMath 001a saved models.
@@ -314,6 +324,13 @@
 - `train_dynamath_003b.py` — Contains train dynamath 003b data.
 - `verify_dynamath_001a.py` — Contains verify dynamath 001a data.
 - `verify_dynamath_002.py` — Contains verify dynamath 002 data.
+
+## `scripts/dynamath_003c`
+
+- `chaos.py` — Contains chaos data.
+- `diagnose.py` — Contains diagnose data.
+- `prepare_pilot.py` — Contains prepare pilot data.
+- `train_ca_cb.py` — Contains train ca cb data.
 
 ## `src/dynamath`
 

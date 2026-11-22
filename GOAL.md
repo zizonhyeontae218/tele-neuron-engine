@@ -34,8 +34,13 @@ Implement docs/dynamath/experiment-002/CODEX_HANDOFF.md with additional Model 9,
 Model 3 local/cross-read, Model 1 controls. See experiment-002/GOAL.md and pinned
 config for acceptance/budgets; previous cleanup goal above is historical.
 
-## Current authorized phase: 003b
-The active goal is docs/dynamath/experiment-003b/GOAL.md: full pinned DailyDialog,
+## Historical phase: 003b
+The recorded goal in docs/dynamath/experiment-003b/GOAL.md was: full pinned DailyDialog,
 train-only word tokenizer, unchanged nine-law Model1, independent session clocks,
 exactly 50,000 target updates and raw FIFO/memory evaluation. Older sections are
 historical. Partial execution is explicitly incomplete, with restart artifacts.
+
+## 003 closeout and 004 handoff
+
+See [the 003 series record](docs/dynamath/003-series-closeout.md) for reproduction,
+limitations, and reference baselines. The 004 protocol and budget have yet to be set.
