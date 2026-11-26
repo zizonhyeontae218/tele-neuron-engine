@@ -25,6 +25,54 @@
 - `retire-backup-refs.yml` — Contains retire-backup-refs data.
 - `tests.yml` — Contains tests data.
 
+## `Roop`
+
+- `.gitignore` — Contains .gitignore data.
+- `AGENTS.md` — TeleNeuron Roop 001 (140).
+- `ARCHITECTURE.md` — TeleNeuron Roop 001 아키텍처.
+- `README.md` — TeleNeuron Roop 001 (140).
+- `ROOP_001_SPEC.md` — TeleNeuron Roop 001 (540).
+
+## `Roop/.codex/agents`
+
+- `roop_core.toml` — Contains roop core data.
+- `roop_evaluation.toml` — Contains roop evaluation data.
+- `roop_memory.toml` — Contains roop memory data.
+- `roop_pipeline.toml` — Contains roop pipeline data.
+- `roop_verification.toml` — Contains roop verification data.
+
+## `Roop/results/wikitext2-cpu-3000`
+
+- `README.md` — WikiText-2 CPU training results.
+- `dataset.json` — Contains dataset data.
+- `training.jsonl` — Contains training data.
+- `validation-loss.png` — Contains validation-loss data.
+- `verification.json` — Contains verification data.
+
+## `Roop/roop/roop_001`
+
+- `checkpoint.py` — Contains checkpoint data.
+- `config.py` — Contains config data.
+- `core.py` — Contains core data.
+- `data.py` — Contains data data.
+- `evaluation.py` — Contains evaluation data.
+- `generate.py` — Contains generate data.
+- `memory.py` — Contains memory data.
+- `model.py` — Contains model data.
+- `train.py` — Contains train data.
+- `wikitext.py` — Contains wikitext data.
+
+## `Roop/roop/roop_001/configs`
+
+- `roop_001_140.toml` — Contains roop 001 140 data.
+- `roop_001_540.toml` — Contains roop 001 540 data.
+- `roop_001_tiny.toml` — Contains roop 001 tiny data.
+- `training_540.toml` — Contains training 540 data.
+
+## `Roop/roop/roop_001/tests`
+
+- `test_smoke.py` — Contains test smoke data.
+
 ## `Vanila_learner/Algorithm`
 
 - `bayesian_optimization.py` — Provides the train function.

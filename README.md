@@ -1,5 +1,7 @@
 # Tele-Neuron Engine
 
+[TeleNeuron Roop 001 (140)](Roop/README.md) is available on this branch.
+
 > **한국어:** [README.ko.md](README.ko.md)
 
 Phase 1 single-PC prototype for a physical reservoir computing experiment.

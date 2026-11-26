@@ -1,0 +1,9 @@
+{
+  "source": "https://huggingface.co/datasets/Salesforce/wikitext",
+  "license": "CC-BY-SA-3.0 AND GFDL",
+  "dataset_version": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "subset": "wikitext-2-raw-v1",
+  "train_records": 22410,
+  "validation_records": 2461,
+  "excluded_train_records": 1357
+}

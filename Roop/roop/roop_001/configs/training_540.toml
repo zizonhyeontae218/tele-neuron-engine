@@ -1,0 +1,15 @@
+[training]
+device = "cuda"
+dtype = "bf16"
+steps = 1000
+seq_len = 512
+batch_size = 1
+accum_steps = 8
+lr = 0.0003
+warmup_steps = 100
+clip_grad = 1.0
+weight_decay = 0.1
+gradient_checkpointing = true
+eval_every = 100
+val_batches = 8
+seed = 42

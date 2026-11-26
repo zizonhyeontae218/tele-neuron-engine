@@ -1,0 +1,15 @@
+{
+  "verification": "passed",
+  "checkpoint": "roop-001-140.pt",
+  "model_name": "TeleNeuron Roop 001 (140)",
+  "step": 3000,
+  "device": "cpu",
+  "dtype": "fp32",
+  "validation_batches": 4,
+  "validation_seed": 43,
+  "validation_sha256": "a1c54ce3ea13796e30e554be9ccfe3aa62577adec06ab54f42091416695a883c",
+  "initial_validation_loss": 10.619623184204102,
+  "recorded_final_validation_loss": 6.4339447021484375,
+  "replayed_validation_loss": 6.4339447021484375,
+  "matched_recorded_loss": true
+}
