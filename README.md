@@ -1,299 +1,46 @@
-# Tele-Neuron Engine
+# TeleNeuron Roop
 
-[TeleNeuron Roop 001 (140)](Roop/README.md) is available on this branch.
+[한국어 README](Readme.ko.md)
 
-> **한국어:** [README.ko.md](README.ko.md)
+Roop stands for **Reconfigurable Loop**. It is a PyTorch language-model architecture that runs a shared Transformer block at multiple depths and reconfigures it at each loop with token-specific low-rank weight updates. A Titans memory carries information across chunks and feeds both the Transformer and the weight controller. See the [architecture](ARCHITECTURE.md) and [original design specification](ROOP_001_SPEC.md).
 
-Phase 1 single-PC prototype for a physical reservoir computing experiment.
-Input bits inject force into virtual balls in a 3D space, the balls move and
-collide for K steps, and readout zones convert the final distribution into
-output bits.
+| Preset | Purpose | Parameters |
+| --- | --- | ---: |
+| [`140`](roop/roop_001/configs/roop_001_140.toml) | Main model | 140,089,428 |
+| [`540`](roop/roop_001/configs/roop_001_540.toml) | Larger model | 538,386,516 |
+| [`tiny`](roop/roop_001/configs/roop_001_tiny.toml) | Offline CPU smoke test | 62,246 |
 
-This is a physical reservoir computing prototype, not a practical LLM
-replacement.
+## Install and run on CPU
 
-## Repository branches
-
-Active development includes the six v1/v2 model families, both ProMax sizes, Endophalon-3 (independent A/B, software-linked).
-
-| Branch | Role |
-|---|---|
-| [master](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/master) | Latest integrated development |
-| [archive/endophalon-v1](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/archive/endophalon-v1) | Endophalon / Plus / Pro; generation 1 preservation |
-| [archive/endophalon-v2](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/archive/endophalon-v2) | Endophalon 2 / 2 Pro / 2 ProMax8/16; includes required v1 dependencies |
-
-Original model branches are superseded by the generation archives. The nine
-`backup/2026-10-31/*` temporary branches are consolidated into master and retired;
-immutable tags with those names preserve their original heads. All original
-model cards and reproduction files remain byte-identical. The historical
-standalone [iPad Lab](ipad_lab.html) is also available directly on master.
-Claude Volta, `endophalon3`, and iPad Lab are retained. The audited Endophalon 3 experiment and workspace histories are integrated into master and endophalon3.
-
-Historical design documents and README versions are preserved in the
-[Drive document archive](https://drive.google.com/drive/folders/14ttCG7AO2yFLp1wu603xrb6m773x-A2s).
-See [model commands](docs/model_commands.md), [agent instructions](AGENTS.md),
-and the [consolidation audit](docs/integration/2026-11-01.md).
-Run `python scripts/verify_backup_consolidation.py` for the content/history check.
-The legacy Archive Endophalon branches workflow remains safe to rerun after
-backup-branch retirement.
-
-## What This Is
-
-- A deterministic Python + NumPy simulation scaffold.
-- A tiny experiment target for AND/XOR style binary classification.
-- A base for spatial hashing, collision response, readout, visualization, and
-  seed search.
-
-## What This Is Not
-
-- It is not a distributed phone-node system yet.
-- It is not GPU-only code.
-- It is not a claim that physical collision simulation replaces modern LLMs.
-
-## Setup
+From the repository root, use Python 3.11 or newer.
 
 ```bash
-python -m pip install -e .
-python -m pip install -r requirements.txt
+python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -e '.[test]'
+python -m pytest -q
+python -m roop.roop_001.evaluation counts --config 140
+python -m roop.roop_001.train --config tiny --steps 12 --device cpu --output .runs/tiny.pt
+python -m roop.roop_001.generate .runs/tiny.pt --prompt "A small" --max-new-tokens 16
 ```
 
-## Current Status
+To resume an interrupted run, use `python -m roop.roop_001.train --resume .runs/tiny.pt`. Set `--steps` to the full training target and `--stop-after` to end the initial run early while retaining the schedule. To start a new schedule from a completed checkpoint, use `--extend-to`. Keep external dataset paths and contents identical across a resumed run.
 
-Phase 1 is implemented as a single-PC prototype. It includes deterministic
-ball initialization, input force injection, K-step physics, reflective
-boundaries, spatial hashing collision candidates, simple collision response,
-count-based readout, seed search, score logging, and Matplotlib visualization.
-
-## Run
+## Train and evaluate
 
 ```bash
-pytest
-python -m tele_neuron.experiment --config configs/and_tiny.json
-python -m tele_neuron.experiment --config configs/or_tiny.json
-python -m tele_neuron.experiment --config configs/xor_tiny.json
+python -m pip install -e '.[data,eval]'
+python -m roop.roop_001.wikitext .runs/wikitext2
+python -m roop.roop_001.data train-bpe --help
+python -m roop.roop_001.train --help
+python -m roop.roop_001.evaluation --help
 ```
 
-## Watch The Simulation
+The WikiText-2 downloader saves train and validation text and dataset provenance. BPE training uses the training split after filtering records shared with validation. Use a compatible [CUDA PyTorch build](https://pytorch.org/get-started/locally/) for the [540 single-GPU BF16 preset](roop/roop_001/configs/training_540.toml). The [Korean README](Readme.ko.md) includes complete commands for dataset preparation, 140 and 540 training, exact resume, and GPT-2 comparison.
 
-Open a live Matplotlib display where x/y are position and z is shown as color:
+## Recorded experiments
 
-```bash
-python -m tele_neuron.experiment --config configs/and_tiny.json --display --bits 11
-```
-
-Save the same view as a GIF:
-
-```bash
-python -m tele_neuron.experiment --config configs/xor_tiny.json --display --bits 01 --save outputs/xor_01.gif
-```
-
-Save final K-step positions as a PNG:
-
-```bash
-python -m tele_neuron.experiment --config configs/xor_tiny.json --bits 01 --snapshot outputs/xor_01_final.png
-```
-
-## Config Lab
-
-Open the lightweight browser editor for coordinates, emitters, readouts, cases,
-and preview snapshots:
-
-```bash
-python -m tele_neuron.config_lab
-```
-
-The lab saves edited configs to `configs/lab/` and preview PNGs to
-`outputs/lab/`. Original configs are not overwritten.
-
-## Learner Lab
-
-Open the browser trainer for config-based model creation and continued model
-training:
-
-```bash
-python -m tele_neuron.learner_lab
-```
-
-Algorithms are loaded from `Vanila_learner/Algorithm/*.py`. The lab can create
-a new model with random per-ball masses or continue from an existing model JSON.
-Trained models are saved to `models/lab/`.
-
-## First Model
-
-`TeleNeuron-001` is the first reproducible tiny XOR model found by seed search:
-
-```bash
-python -m tele_neuron.experiment --config configs/xor_first_model.json
-python -m tele_neuron.experiment --config configs/xor_first_model.json --display --bits 01
-```
-
-Model card:
-
-```txt
-models/tele_neuron_001.json
-```
-
-Example output:
-
-```txt
-tele_neuron_001_xor seed=1 threshold=3 score=4/4 accuracy=100.00%
-bits=00 target=0 output=0 count=2 collisions=8
-bits=01 target=1 output=1 count=7 collisions=33
-bits=10 target=1 output=1 count=8 collisions=34
-bits=11 target=0 output=0 count=2 collisions=28
-```
-
-## Teleneuron-Endophalon
-
-A separate model family, not a successor to 001. The physics is kept fixed as a
-reservoir, voxel occupancy at several time steps becomes a feature vector, and
-only a linear readout is fitted with closed-form ridge regression. It solves
-3-bit parity and the full adder (sum + carry) at ~96% on held-out jittered
-initial states, where a linear readout on the raw bits stays at 50%.
-
-```bash
-python -m tele_neuron.endophalon --config configs/endophalon/full_adder.json
-```
-
-Details: [docs/endophalon.md](docs/endophalon.md). Model cards:
-`models/endophalon/`.
-
-## Teleneuron-Endophalon-Plus
-
-A separate version that sits next to Endophalon. It is not a replacement:
-both are kept and both are run. Endophalon asks whether a small, fully fixed
-reservoir can compute at all. Plus asks what scale and partial learning add.
-Plus runs on its own **Plus physics base**, a batched engine that runs many
-simulations as one `(B, N, 3)` array and splits them across worker processes:
-about 9.5× faster per core, about 37× faster on 4 cores. The world
-has 768 balls, and each tap is observed with 1156 features per preset.
-Half-learning: three fixed physics presets, and a learned *linear* gate that
-picks one preset per input. On 4-bit parity at jitter 1.0, routing reaches
-100% versus 96.5% for the best single preset. A readout that sees only the
-gate's choice stays at 50%.
-
-```bash
-python -m tele_neuron.endophalon_plus --config configs/endophalon_plus/parity4_stress.json --workers 4
-```
-
-Details and the full results table: [docs/endophalon_plus.md](docs/endophalon_plus.md).
-
-## Teleneuron-Endophalon-Pro
-
-A third, separate version, and a first test of a next-generation idea: train
-the physics itself so that a *small* linear readout is enough. There is one
-trainable physics system with 144 balls. An outer loop searches over its
-parameters θ (damping, restitution, input strength, initial speed, mass
-spread, stimulus point positions). For each candidate, an inner loop solves
-the linear readout exactly. θ is scored by
-`J = L_val + λ1·R_noise + λ2·R_stability + λ3·R_complexity` on validation
-noise realizations.
-
-On 3-bit parity, trained physics with a **4-feature** readout scores 96.9% on
-held-out noise. Untrained physics stays at or below 90.1% at every readout
-size up to 144 features.
-
-```bash
-python -m tele_neuron.endophalon_pro --config configs/endophalon_pro/parity3.json --grid 2x2x1
-```
-
-Details, the full results and caveats: [docs/endophalon_pro.md](docs/endophalon_pro.md).
-
-## Teleneuron-Endophalon-2
-
-The fourth, separate version, and the first step toward the target
-architecture: **continuous nonlinear computation**. The 144-ball physics is
-never reset. Input pulses hit learned stimulus points every 16 steps on top
-of the running state, and a linear readout reads 4 learned soft readout zones
-12 steps after each pulse. An anchor spring and a heat bath keep the long run
-stable.
-
-- **Untrained:** the physics does XOR at 99% when reset per pulse, but only
-  55–70% while running.
-- **Trained** with the bilevel loop: 99% while running, steady from the first
-  half of each stream to the second. Tasks a reset system cannot do at all
-  also work: current pulse XOR previous pulse at 84%, recall of the previous
-  pulse at 86%.
-
-```bash
-python -m tele_neuron.endophalon2 --config configs/endophalon2/base.json --tasks xor recall1 xor_mem
-```
-
-Details, results and caveats: [docs/endophalon2.md](docs/endophalon2.md).
-
-## Teleneuron-Endophalon-2-Pro
-
-The fifth, separate version. It keeps Endophalon-2's protocol (the physics
-keeps running, each input pushes it, the readout reads 12 steps later), with
-two changes:
-
-- **New physics:** a **nonlinear spring network**. 144 nodes, 506 springs,
-  no collision detection.
-- **Irregular input timing:** inputs can arrive at uneven gaps of 12–24
-  steps.
-
-Results with 4 readout zones:
-
-| Timing | xor | recall1 | xor_mem |
-|---|---|---|---|
-| Regular, best seed | **100%** | **100%** | **100%** |
-| Irregular | 90–95% | 86–94% | 83–84% |
-
-- The ball version (Endophalon-2) reached 99 / 86 / 84 on the same tasks.
-- A purely linear readout of the trained network's state does XOR at 100% and
-  3-input parity at about 100%. So the nonlinearity and memory are in the
-  physics, and the small readout is now the limit. With 8 zones, deep-memory
-  training reaches recall2 97% and 3-input parity 80%.
-
-```bash
-python -m tele_neuron.endophalon2_pro --config configs/endophalon2_pro/regular.json --tasks xor recall1 xor_mem
-```
-
-Details, results and caveats: [docs/endophalon2_pro.md](docs/endophalon2_pro.md).
-
-## Teleneuron-Endophalon-2-ProMax8 / ProMax16
-
-The sixth, separate version: **one physics system and one readout**, with the
-operation chosen by input. Each event carries two bits and an opcode (`xor`,
-`recall1` or `xor_mem`), which can change on every event. The opcode pushes
-the spring network at its own stimulus point, and a single linear readout
-over 8 (ProMax8) or 16 (ProMax16) zones must give that operation's answer.
-
-- **Results:** after training, the single readout is right on 91–97% of
-  events, against 67–71% untrained and 78–81% for random search.
-- **The routing happens in the physics:** giving the opcode to the readout
-  as well changes almost nothing.
-
-```bash
-python -m tele_neuron.endophalon2_promax --config configs/endophalon2_promax/promax16.json
-```
-
-Details and caveats: [docs/endophalon2_promax.md](docs/endophalon2_promax.md).
-
-## Known Limitations
-
-- The physics model is intentionally simple and tuned only for tiny binary
-  tasks.
-- Collision response is a stable approximation, not a full rigid-body engine.
-- Seed search and threshold selection are enough for Phase 1, but not a general
-  learning algorithm.
-- Distributed phone nodes, networking, GPU-only paths, and LLM replacement
-  claims are out of scope.
+Roop 001 (140) reached a fixed validation loss of 6.4339 nats/token after 3,000 WikiText-2 CPU training steps and passed checkpoint reload verification. The [run record](results/wikitext2-cpu-3000/README.md) includes the loss curve, training logs, dataset metadata, and verification output. The 540 preset has been checked for parameter count and short CPU inference. CUDA training and its throughput and VRAM use have yet to be measured.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
-
-## Contributing
-
-Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and
-keep Phase 1 scope clear: this is a physical reservoir computing prototype, not
-a practical LLM replacement.
-
-## Endophalon 3 — independent A/B
-
-A/B each completed 120 generations with independent theta/readout/state/RNG. Software registers connect actual predicted outputs. A: 89.17% confirmation / B: 76.61% confirmation. Both overall targets (A 90%, B 80%) and the strict per-operation gate remain unmet. Accuracy gates and per-op limits are recorded in [development history](docs/endophalon3_development.md). Older 3 implementations/model files were removed from the current tree at the owner’s request; v1/v2 remain.
-
-```bash
-python -m tele_neuron.endophalon3_software --model models/endophalon3_software/current.json --program configs/endophalon3_software/example_program.txt
-```
+[MIT](LICENSE)

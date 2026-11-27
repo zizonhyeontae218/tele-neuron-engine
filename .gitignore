@@ -1,10 +1,7 @@
 __pycache__/
-*.py[cod]
-*.egg-info/
 .pytest_cache/
-.coverage
-htmlcov/
-outputs/*
-!outputs/.gitkeep
-models/lab/*
-!models/lab/.gitkeep
+.venv/
+.runs/
+*.egg-info/
+build/
+dist/
