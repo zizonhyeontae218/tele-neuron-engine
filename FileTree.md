@@ -100,6 +100,10 @@
 - `experiment_design.md` — Phase 1 Experiment Design.
 - `model_names.md` — Current model names.
 
+## `docs/assets`
+
+- `its-slop.svg` — Contains its-slop data.
+
 ## `docs/endophalon2_pro_runs`
 
 - `ablation_irregular_multi.log` — Contains ablation irregular multi data.

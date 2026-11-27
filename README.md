@@ -1,5 +1,6 @@
 # Tele-Neuron Engine
-## IT'S SLOP
+
+![IT'S SLOP](docs/assets/its-slop.svg)
 
 [한국어](ko.md)
 
