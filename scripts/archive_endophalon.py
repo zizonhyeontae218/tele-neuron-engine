@@ -50,6 +50,8 @@ def validate(root: Path, expected: dict[str, str], refs: dict[str, str]) -> None
         archive = "archive/endophalon-v1" if branch in MODELS[:3] else "archive/endophalon-v2"
         for destination in (archive, "master"):
             target = refs.get(f"refs/heads/{destination}")
+            if target is None and destination == archive:
+                target = refs.get(f"refs/tags/{archive}")
             if target is None:
                 raise RuntimeError(f"Missing integrated branch: {destination}")
             # The original history must be reachable before any branch is retired.

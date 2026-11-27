@@ -96,8 +96,8 @@ then refit at every other size.
 
 Model cards (3-bit parity and full adder, trained with a 4-feature readout):
 
-- `models/endophalon_pro/teleneuron_endophalon_pro_parity3_k4.json`
-- `models/endophalon_pro/teleneuron_endophalon_pro_full_adder_k4.json`
+- `models/examples/endophalon_pro/teleneuron_endophalon_pro_parity3_k4.json`
+- `models/examples/endophalon_pro/teleneuron_endophalon_pro_full_adder_k4.json`
 
 ## What this shows
 
@@ -149,7 +149,7 @@ Model cards (3-bit parity and full adder, trained with a 4-feature readout):
 ```bash
 python -m tele_neuron.endophalon_pro --config configs/endophalon_pro/parity3.json --grid 2x2x1
 python -m tele_neuron.endophalon_pro --config configs/endophalon_pro/full_adder.json --random-baseline \
-  --output models/endophalon_pro/full_adder.json
+  --output outputs/endophalon_pro-reproduced.json
 python -m tele_neuron.endophalon_pro.matrix --tasks parity3 full_adder --ablation
 python -m tele_neuron.endophalon_pro.matrix --tasks parity4 adder2 --grids 3x3x1 --ablation
 ```

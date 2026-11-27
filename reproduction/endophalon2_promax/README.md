@@ -54,7 +54,7 @@ Where two numbers are given, they are seed 1 / seed 2. The physics-free
 baseline solves recall1 (100%), but xor and xor_mem stay at chance (51% /
 47%).
 
-Model cards: `models/endophalon2_promax/teleneuron_endophalon2_promax{8,16}.json`
+Model cards: `models/examples/endophalon2_promax/teleneuron_endophalon2_promax{8,16}.json`
 and `…_seed2.json`. Run logs: `docs/endophalon2_promax_runs/`.
 
 ## What this shows
@@ -98,7 +98,7 @@ and `…_seed2.json`. Run logs: `docs/endophalon2_promax_runs/`.
 
 ```bash
 python -m tele_neuron.endophalon2_promax --config configs/endophalon2_promax/promax16.json \
-  --random-baseline --output models/endophalon2_promax/promax16.json
+  --random-baseline --output outputs/endophalon2_promax-reproduced.json
 python -m tele_neuron.endophalon2_promax --config configs/endophalon2_promax/promax8.json --seed 2
 ```
 

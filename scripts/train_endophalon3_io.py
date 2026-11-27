@@ -16,7 +16,7 @@ from tele_neuron.endophalon3_software.training import (
     OPS, advance, fitness, flatten, metrics, new_state, observe, subset,
 )
 
-SOURCE = Path("models/endophalon3_software/current.json")
+SOURCE = Path("models/examples/endophalon3_software/current.json")
 GENERATIONS = 120
 POPULATION = 24
 WEAK_OPS = {"A": ("recall2",), "B": ("recall2", "xor_mem", "parity3w")}

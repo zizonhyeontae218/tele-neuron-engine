@@ -77,7 +77,7 @@ and candidate thresholds, then stores the best score in `outputs/*.json`.
 `TeleNeuron-001 XOR` is the first fixed model card:
 
 ```txt
-models/tele_neuron_001.json
+models/examples/tele_neuron_001.json
 configs/xor_first_model.json
 ```
 

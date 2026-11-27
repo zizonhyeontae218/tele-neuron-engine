@@ -11,7 +11,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 @pytest.fixture
 def model():
-    return SoftwareModel.load(ROOT/'models/endophalon3_software/current.json')
+    return SoftwareModel.load(ROOT/'models/examples/endophalon3_software/current.json')
 
 
 def test_interleaving_equals_standalone_local_streams_and_pauses_other_model(model):

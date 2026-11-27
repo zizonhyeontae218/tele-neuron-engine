@@ -14,19 +14,26 @@ def git(*args: str) -> str:
     return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
 
 
+def verify_files(tree: str, expected: dict) -> None:
+    entries = {}
+    for line in tree.splitlines():
+        meta, path = line.split("\t", 1)
+        mode, _, blob = meta.split()
+        entries[path] = {"mode": mode, "git_blob": blob}
+    for path, value in expected.items():
+        entry = entries.get(path)
+        if entry is None and path.startswith(("models/endophalon", "models/tele_neuron_001.json")):
+            entry = entries.get(path.replace("models/", "models/examples/", 1))
+        if entry != value:
+            raise RuntimeError(f"Reproduction file changed or missing: {path}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ref", default="HEAD", help="Commit to inspect (default: HEAD)")
     args = parser.parse_args()
     audit = json.loads(AUDIT.read_text())
-    entries = {}
-    for line in git("ls-tree", "-r", args.ref).splitlines():
-        meta, path = line.split("\t", 1)
-        mode, _, blob = meta.split()
-        entries[path] = {"mode": mode, "git_blob": blob}
-    for path, expected in audit["required_master_files"].items():
-        if entries.get(path) != expected:
-            raise SystemExit(f"Reproduction file changed or missing: {path}")
+    verify_files(git("ls-tree", "-r", args.ref), audit["required_master_files"])
     for branch in audit["branches"]:
         subprocess.run(
             ["git", "merge-base", "--is-ancestor", branch["commit"], args.ref],

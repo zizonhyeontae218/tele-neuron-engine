@@ -3,7 +3,7 @@
 **Endophalon and Endophalon-Plus are separate versions, and both are kept.**
 They answer different questions:
 
-- **Endophalon** (`docs/endophalon.md`): can a small reservoir that is fully
+- **Endophalon** ([reproduction guide](../endophalon/README.md)): can a small reservoir that is fully
   fixed, read only by a linear readout, compute nonlinear functions at all?
   96 balls, 48 features, no learning in the physics.
 - **Endophalon-Plus** (this page): what do scale and *partial* learning in
@@ -130,9 +130,9 @@ Reproduce with `python -m tele_neuron.endophalon_plus.matrix`.
 
 Model cards:
 
-- `models/endophalon_plus/teleneuron_endophalon_plus_full_adder.json`
+- `models/examples/endophalon_plus/teleneuron_endophalon_plus_full_adder.json`
   (jitter 0.1)
-- `models/endophalon_plus/teleneuron_endophalon_plus_parity4_stress.json`
+- `models/examples/endophalon_plus/teleneuron_endophalon_plus_parity4_stress.json`
   (jitter 1.0): routed 100%. Single presets: elastic 76.2%, viscous 96.5%,
   heavy_mix 83.2%. Gate only: 50%.
 
@@ -168,7 +168,7 @@ Model cards:
 python -m tele_neuron.endophalon_plus --config configs/endophalon_plus/full_adder.json
 python -m tele_neuron.endophalon_plus --config configs/endophalon_plus/parity4_stress.json --workers 4
 python -m tele_neuron.endophalon_plus --config configs/endophalon_plus/adder2.json --jitter 1.0 0.1 \
-  --output models/endophalon_plus/adder2_stress.json
+  --output outputs/endophalon_plus-reproduced.json
 python -m tele_neuron.endophalon_plus.matrix   # full table, ~25 minutes on 4 cores
 ```
 

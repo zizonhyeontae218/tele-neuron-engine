@@ -57,7 +57,7 @@ python -m tele_neuron.endophalon --config configs/endophalon/xor.json
 python -m tele_neuron.endophalon --config configs/endophalon/parity3.json
 python -m tele_neuron.endophalon --config configs/endophalon/full_adder.json \
   --model-id teleneuron_endophalon_full_adder \
-  --output models/endophalon/teleneuron_endophalon_full_adder.json
+  --output outputs/endophalon-reproduced.json
 ```
 
 ## Current results

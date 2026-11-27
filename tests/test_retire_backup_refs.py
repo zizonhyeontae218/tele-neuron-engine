@@ -70,3 +70,20 @@ def test_changed_backup_refuses_before_tags_or_deletions(sandbox):
     with pytest.raises(RuntimeError, match='Backup changed'):
         retire.finalize(root, apply=True)
     assert retire.remote_refs(root) == before
+
+
+def test_generation_archives_retire_without_touching_other_branches(sandbox, monkeypatch):
+    root, _, sha = sandbox
+    archives = dict.fromkeys(retire.GENERATION_ARCHIVES, sha)
+    monkeypatch.setattr(retire, 'GENERATION_ARCHIVES', archives)
+    git(root, 'push', 'origin', *(f'{sha}:refs/heads/{name}' for name in archives))
+    before = retire.remote_refs(root)
+
+    retire.finalize(root, apply=True, generation_archives=True)
+
+    for name in archives:
+        del before[f'refs/heads/{name}']
+        before[f'refs/tags/{name}'] = sha
+    assert retire.remote_refs(root) == before
+    retire.finalize(root, apply=True, generation_archives=True)
+    assert retire.remote_refs(root) == before

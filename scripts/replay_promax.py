@@ -17,7 +17,7 @@ from tele_neuron.endophalon2_promax.tasks import OPS
 
 
 def main():
-    for path in sorted((ROOT / "models/endophalon2_promax").glob("*.json")):
+    for path in sorted((ROOT / "models/examples/endophalon2_promax").glob("*.json")):
         card = json.loads(path.read_text())
         config = replace(load_config(ROOT / card["config"]), workers=1)
         _, _, test = config.stream_ranges()

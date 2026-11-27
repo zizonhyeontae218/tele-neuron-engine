@@ -20,7 +20,6 @@
 ## `.github/workflows`
 
 - `archive-endophalon.yml` — Contains archive-endophalon data.
-- `endophalon3-independent.yml` — Contains endophalon3-independent data.
 - `endophalon3-io120.yml` — Contains endophalon3-io120 data.
 - `retire-backup-refs.yml` — Contains retire-backup-refs data.
 - `tests.yml` — Contains tests data.
@@ -92,22 +91,13 @@
 
 ## `docs`
 
-- `endophalon.md` — Teleneuron-Endophalon.
-- `endophalon2.md` — Teleneuron-Endophalon-2.
 - `endophalon2_feasibility.json` — Stores structured data for endophalon2 feasibility.
-- `endophalon2_pro.md` — Teleneuron-Endophalon-2-Pro.
 - `endophalon2_pro_ablation.json` — Stores structured data for endophalon2 pro ablation.
-- `endophalon2_promax.md` — Teleneuron-Endophalon-2-ProMax8 / ProMax16.
 - `endophalon3_development.md` — Endophalon 3 버전 개발기록.
 - `endophalon3_independent_plan.md` — Endophalon 3 — independent A/B 120 generations and tree cleanup.
-- `endophalon3_io120.md` — Endophalon 3 A/B I/O-only training.
-- `endophalon3_software.md` — Endophalon 3 — current independent A/B.
-- `endophalon_plus.md` — Plus physics base and Teleneuron-Endophalon-Plus.
 - `endophalon_plus_matrix.json` — Stores structured data for endophalon plus matrix.
-- `endophalon_pro.md` — Teleneuron-Endophalon-Pro.
 - `endophalon_pro_matrix.json` — Stores structured data for endophalon pro matrix.
 - `experiment_design.md` — Phase 1 Experiment Design.
-- `model_commands.md` — Model entry points.
 - `model_names.md` — Current model names.
 
 ## `docs/endophalon2_pro_runs`
@@ -437,53 +427,53 @@
 - `promax-replay.jsonl` — Contains promax replay data.
 - `xor-replay.txt` — Contains xor replay data.
 
-## `models`
+## `models/examples`
 
-- `tele_neuron_001.json` — Stores structured data for tele neuron 001.
+- `tele_neuron_001.json` — Contains tele neuron 001 data.
 
-## `models/endophalon`
+## `models/examples/endophalon`
 
-- `teleneuron_endophalon_full_adder.json` — Stores structured data for teleneuron endophalon full adder.
-- `teleneuron_endophalon_parity3.json` — Stores structured data for teleneuron endophalon parity3.
-- `teleneuron_endophalon_xor.json` — Stores structured data for teleneuron endophalon xor.
+- `teleneuron_endophalon_full_adder.json` — Contains teleneuron endophalon full adder data.
+- `teleneuron_endophalon_parity3.json` — Contains teleneuron endophalon parity3 data.
+- `teleneuron_endophalon_xor.json` — Contains teleneuron endophalon xor data.
 
-## `models/endophalon2`
+## `models/examples/endophalon2`
 
-- `teleneuron_endophalon2_multi_k4.json` — Stores structured data for teleneuron endophalon2 multi k4.
-- `teleneuron_endophalon2_multi_k8.json` — Stores structured data for teleneuron endophalon2 multi k8.
-- `teleneuron_endophalon2_xor_k4.json` — Stores structured data for teleneuron endophalon2 xor k4.
+- `teleneuron_endophalon2_multi_k4.json` — Contains teleneuron endophalon2 multi k4 data.
+- `teleneuron_endophalon2_multi_k8.json` — Contains teleneuron endophalon2 multi k8 data.
+- `teleneuron_endophalon2_xor_k4.json` — Contains teleneuron endophalon2 xor k4 data.
 
-## `models/endophalon2_pro`
+## `models/examples/endophalon2_pro`
 
-- `teleneuron_endophalon2_pro_irregular_multi.json` — Stores structured data for teleneuron endophalon2 pro irregular multi.
-- `teleneuron_endophalon2_pro_irregular_multi_seed2.json` — Stores structured data for teleneuron endophalon2 pro irregular multi seed2.
-- `teleneuron_endophalon2_pro_regular_deep.json` — Stores structured data for teleneuron endophalon2 pro regular deep.
-- `teleneuron_endophalon2_pro_regular_deep_k8.json` — Stores structured data for teleneuron endophalon2 pro regular deep k8.
-- `teleneuron_endophalon2_pro_regular_multi.json` — Stores structured data for teleneuron endophalon2 pro regular multi.
-- `teleneuron_endophalon2_pro_regular_multi_seed2.json` — Stores structured data for teleneuron endophalon2 pro regular multi seed2.
+- `teleneuron_endophalon2_pro_irregular_multi.json` — Contains teleneuron endophalon2 pro irregular multi data.
+- `teleneuron_endophalon2_pro_irregular_multi_seed2.json` — Contains teleneuron endophalon2 pro irregular multi seed2 data.
+- `teleneuron_endophalon2_pro_regular_deep.json` — Contains teleneuron endophalon2 pro regular deep data.
+- `teleneuron_endophalon2_pro_regular_deep_k8.json` — Contains teleneuron endophalon2 pro regular deep k8 data.
+- `teleneuron_endophalon2_pro_regular_multi.json` — Contains teleneuron endophalon2 pro regular multi data.
+- `teleneuron_endophalon2_pro_regular_multi_seed2.json` — Contains teleneuron endophalon2 pro regular multi seed2 data.
 
-## `models/endophalon2_promax`
+## `models/examples/endophalon2_promax`
 
-- `teleneuron_endophalon2_promax16.json` — Stores structured data for teleneuron endophalon2 promax16.
-- `teleneuron_endophalon2_promax16_seed2.json` — Stores structured data for teleneuron endophalon2 promax16 seed2.
-- `teleneuron_endophalon2_promax8.json` — Stores structured data for teleneuron endophalon2 promax8.
-- `teleneuron_endophalon2_promax8_seed2.json` — Stores structured data for teleneuron endophalon2 promax8 seed2.
+- `teleneuron_endophalon2_promax16.json` — Contains teleneuron endophalon2 promax16 data.
+- `teleneuron_endophalon2_promax16_seed2.json` — Contains teleneuron endophalon2 promax16 seed2 data.
+- `teleneuron_endophalon2_promax8.json` — Contains teleneuron endophalon2 promax8 data.
+- `teleneuron_endophalon2_promax8_seed2.json` — Contains teleneuron endophalon2 promax8 seed2 data.
 
-## `models/endophalon3_software`
+## `models/examples/endophalon3_software`
 
 - `A.json` — Contains A data.
 - `B.json` — Contains B data.
 - `current.json` — Contains current data.
 
-## `models/endophalon_plus`
+## `models/examples/endophalon_plus`
 
-- `teleneuron_endophalon_plus_full_adder.json` — Stores structured data for teleneuron endophalon plus full adder.
-- `teleneuron_endophalon_plus_parity4_stress.json` — Stores structured data for teleneuron endophalon plus parity4 stress.
+- `teleneuron_endophalon_plus_full_adder.json` — Contains teleneuron endophalon plus full adder data.
+- `teleneuron_endophalon_plus_parity4_stress.json` — Contains teleneuron endophalon plus parity4 stress data.
 
-## `models/endophalon_pro`
+## `models/examples/endophalon_pro`
 
-- `teleneuron_endophalon_pro_full_adder_k4.json` — Stores structured data for teleneuron endophalon pro full adder k4.
-- `teleneuron_endophalon_pro_parity3_k4.json` — Stores structured data for teleneuron endophalon pro parity3 k4.
+- `teleneuron_endophalon_pro_full_adder_k4.json` — Contains teleneuron endophalon pro full adder k4 data.
+- `teleneuron_endophalon_pro_parity3_k4.json` — Contains teleneuron endophalon pro parity3 k4 data.
 
 ## `models/lab`
 
@@ -493,12 +483,43 @@
 
 - `.gitkeep` — Contains .gitkeep data.
 
+## `reproduction`
+
+- `README.md` — Reproduce the Endophalon models.
+
+## `reproduction/endophalon`
+
+- `README.md` — Teleneuron-Endophalon.
+
+## `reproduction/endophalon2`
+
+- `README.md` — Teleneuron-Endophalon-2.
+
+## `reproduction/endophalon2_pro`
+
+- `README.md` — Teleneuron-Endophalon-2-Pro.
+
+## `reproduction/endophalon2_promax`
+
+- `README.md` — Teleneuron-Endophalon-2-ProMax8 / ProMax16.
+
+## `reproduction/endophalon3_software`
+
+- `README.md` — Endophalon 3 — current independent A/B.
+
+## `reproduction/endophalon_plus`
+
+- `README.md` — Plus physics base and Teleneuron-Endophalon-Plus.
+
+## `reproduction/endophalon_pro`
+
+- `README.md` — Teleneuron-Endophalon-Pro.
+
 ## `scripts`
 
 - `archive_endophalon.py` — Back up and retire only the six audited Endophalon model branches.
 - `audit_endophalon3_independent.py` — Contains audit endophalon3 independent data.
 - `filetree_index.py` — Contains filetree index data.
-- `finalize_endophalon3_independent.py` — Contains finalize endophalon3 independent data.
 - `replay_promax.py` — Re-evaluate published ProMax readouts on their original held-out streams.
 - `retire_backup_refs.py` — Contains retire backup refs data.
 - `retire_endophalon3_experiments.py` — Contains retire endophalon3 experiments data.

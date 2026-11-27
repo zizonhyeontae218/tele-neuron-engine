@@ -118,7 +118,7 @@ set to 0. Continuous mode, test streams:
 - **Not a matched comparison with the balls.** Same box, node count, protocol
   and budget, but the input kernel differs (Gaussian vs 1/r²).
 
-## Model cards (`models/endophalon2_pro/`)
+## Model cards (`models/examples/endophalon2_pro/`)
 
 | Card | Trained on | Timing | Zones |
 |---|---|---|---|
@@ -133,11 +133,11 @@ Run logs: `docs/endophalon2_pro_runs/`.
 
 ```bash
 python -m tele_neuron.endophalon2_pro --config configs/endophalon2_pro/regular.json \
-  --tasks xor recall1 xor_mem --random-baseline --output models/endophalon2_pro/regular.json
+  --tasks xor recall1 xor_mem --random-baseline --output outputs/endophalon2_pro-reproduced.json
 python -m tele_neuron.endophalon2_pro --config configs/endophalon2_pro/irregular.json --tasks xor recall1 xor_mem
 python -m tele_neuron.endophalon2_pro --config configs/endophalon2_pro/regular_zones8.json --tasks xor recall2 parity3w
 python -m tele_neuron.endophalon2_pro.ablation --config configs/endophalon2_pro/regular.json \
-  --model models/endophalon2_pro/teleneuron_endophalon2_pro_regular_multi.json
+  --model models/examples/endophalon2_pro/teleneuron_endophalon2_pro_regular_multi.json
 ```
 
 ## Next

@@ -526,7 +526,7 @@ Read-only audit after installation:
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/audit_endophalon3_alpha.py docs/endophalon3_alpha_runs/20261102/seed1_binary
 ```
 
-For an interactive program, use `python -m tele_neuron.endophalon3_alpha --model models/endophalon3_alpha/20261102_seed1_binary.json --program configs/endophalon3_alpha/example_program.txt`. [More commands](model_commands.md). Observed confirmation IDs are now used data and cannot be relabeled as untouched for an adaptive follow-up.
+For an interactive program, use `python -m tele_neuron.endophalon3_alpha --model models/endophalon3_alpha/20261102_seed1_binary.json --program configs/endophalon3_alpha/example_program.txt`. [Historical commands](https://github.com/zizonhyeontae218/tele-neuron-engine/blob/13ce85e412f4085f5ddd2089cce0b98f125b11f3/docs/model_commands.md). Observed confirmation IDs are now used data and cannot be relabeled as untouched for an adaptive follow-up.
 
 The next research step is adapting the bank physics to transitions while retaining separate heads, after inspecting validation transition/op failures and freezing another finite training budget. No further physical retraining or successful accuracy gate is implied by the current bundle. The old 3T results remain available as baselines.
 

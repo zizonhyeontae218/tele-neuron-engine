@@ -120,9 +120,9 @@ parentheses.
 
 Model cards (θ, one readout per task, all metrics):
 
-- `models/endophalon2/teleneuron_endophalon2_multi_k4.json`
-- `models/endophalon2/teleneuron_endophalon2_xor_k4.json`
-- `models/endophalon2/teleneuron_endophalon2_multi_k8.json`
+- `models/examples/endophalon2/teleneuron_endophalon2_multi_k4.json`
+- `models/examples/endophalon2/teleneuron_endophalon2_xor_k4.json`
+- `models/examples/endophalon2/teleneuron_endophalon2_multi_k8.json`
 
 ## What this shows
 
@@ -182,7 +182,7 @@ Model cards (θ, one readout per task, all metrics):
 python -m tele_neuron.endophalon2.feasibility --config configs/endophalon2/base.json
 # stage 2: bilevel training
 python -m tele_neuron.endophalon2 --config configs/endophalon2/base.json --tasks xor recall1 xor_mem \
-  --random-baseline --output models/endophalon2/multi_k4.json
+  --random-baseline --output outputs/endophalon2-reproduced.json
 ```
 
 ## Next
