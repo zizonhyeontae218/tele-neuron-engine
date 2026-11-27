@@ -1,143 +1,56 @@
 # Tele-Neuron Engine
+## IT'S SLOP
 
-> **한국어:** [README.ko.md](README.ko.md)
+[한국어](ko.md)
 
-Phase 1 single-PC prototype for a physical reservoir computing experiment.
-Input bits inject force into virtual balls in a 3D space, the balls move and
-collide for K steps, and readout zones convert the final distribution into
-output bits.
+Tele-Neuron Engine is a single-PC research project on physical reservoir computing. It uses Python and NumPy simulations to test whether simple physical systems can compute logic and remember earlier inputs.
 
-This is a physical reservoir computing prototype, not a practical LLM
-replacement.
+## How the project developed
 
-## Models and reproduction
+1. **Particle simulator.** Encode input bits as forces on particles in a 3D box. Advance the simulation for a fixed number of steps, then count particles in a readout zone. Seed search produced the first XOR model.
+2. **Train the readout and the physics.** Fit a linear readout on a fixed reservoir, then compare physics presets and search for physical parameters that work with fewer readout features.
+3. **Keep the reservoir running.** Feed pulses into a single state without resetting it. Replace collisions with a spring network and test recall, irregular input timing, and operation selection.
+4. **Connect independent reservoirs.** Endophalon 3 passes predicted bits between A and B through software registers. Endophalon 4 tests physical coupling and delayed recall on a separate branch.
 
-- [Saved model examples](models/examples) and [version-by-version reproduction guides](reproduction/README.md) cover Endophalon through Endophalon 3.
-- [Endophalon 4](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/endophalon3) and [Roop](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/Roop) have their own branches.
-- [Preservation record](docs/integration/2026-11-01.md) and [agent instructions](AGENTS.md).
+## Models on master
 
-## What This Is
+| Model | What it tests | Reproduction |
+| --- | --- | --- |
+| [TeleNeuron-001](models/examples/tele_neuron_001.json) | Seed-search baseline for two-bit XOR with particle-count readout. | [XOR config](configs/xor_first_model.json) |
+| [Endophalon](models/examples/endophalon) | Fixed particle dynamics with a fitted linear readout for XOR, parity, and a full adder. | [Guide](reproduction/endophalon/README.md) |
+| [Endophalon Plus](models/examples/endophalon_plus) | Batched particle simulation and a learned gate that selects among fixed physics presets. | [Guide](reproduction/endophalon_plus/README.md) |
+| [Endophalon Pro](models/examples/endophalon_pro) | Search over physical parameters so a small readout can solve logic tasks. | [Guide](reproduction/endophalon_pro/README.md) |
+| [Endophalon 2](models/examples/endophalon2) | Continuous particle dynamics for XOR and recall across input pulses. | [Guide](reproduction/endophalon2/README.md) |
+| [Endophalon 2 Pro](models/examples/endophalon2_pro) | A nonlinear spring reservoir tested with regular and irregular input timing. | [Guide](reproduction/endophalon2_pro/README.md) |
+| [Endophalon 2 ProMax8 / ProMax16](models/examples/endophalon2_promax) | One readout handles multiple operations chosen by an input opcode. The variants use 8 or 16 readout zones. | [Guide](reproduction/endophalon2_promax/README.md) |
+| [Endophalon 3](models/examples/endophalon3_software) | Independent A/B reservoirs with their own state and clocks, wired through predicted-output registers. | [Guide](reproduction/endophalon3_software/README.md) |
 
-- A deterministic Python + NumPy simulation scaffold.
-- A tiny experiment target for AND/XOR style binary classification.
-- A base for spatial hashing, collision response, readout, visualization, and
-  seed search.
+## Separate research branches
 
-## What This Is Not
+| Project | What it tests |
+| --- | --- |
+| [Endophalon 4](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/endophalon3) | Directional physical coupling between A and B and delayed recall from the receiving reservoir. |
+| [Roop](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/Roop) | A Reconfigurable Loop language model with a shared Transformer, token-specific low-rank updates, and Titans memory. |
+| [DynaMath](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/DynaMath) | Recurrent models driven by mathematical formulas, tested on text and dialogue tasks. |
 
-- It is not a distributed phone-node system yet.
-- It is not GPU-only code.
-- It is not a claim that physical collision simulation replaces modern LLMs.
+## Run locally
 
-## Setup
-
-```bash
-python -m pip install -e .
-python -m pip install -r requirements.txt
-```
-
-## Current Status
-
-Phase 1 is implemented as a single-PC prototype. It includes deterministic
-ball initialization, input force injection, K-step physics, reflective
-boundaries, spatial hashing collision candidates, simple collision response,
-count-based readout, seed search, score logging, and Matplotlib visualization.
-
-## Run
+From the repository root with Python 3.11 or newer:
 
 ```bash
-pytest
-python -m tele_neuron.experiment --config configs/and_tiny.json
-python -m tele_neuron.experiment --config configs/or_tiny.json
-python -m tele_neuron.experiment --config configs/xor_tiny.json
-```
-
-## Watch The Simulation
-
-Open a live Matplotlib display where x/y are position and z is shown as color:
-
-```bash
-python -m tele_neuron.experiment --config configs/and_tiny.json --display --bits 11
-```
-
-Save the same view as a GIF:
-
-```bash
-python -m tele_neuron.experiment --config configs/xor_tiny.json --display --bits 01 --save outputs/xor_01.gif
-```
-
-Save final K-step positions as a PNG:
-
-```bash
-python -m tele_neuron.experiment --config configs/xor_tiny.json --bits 01 --snapshot outputs/xor_01_final.png
-```
-
-## Config Lab
-
-Open the lightweight browser editor for coordinates, emitters, readouts, cases,
-and preview snapshots:
-
-```bash
-python -m tele_neuron.config_lab
-```
-
-The lab saves edited configs to `configs/lab/` and preview PNGs to
-`outputs/lab/`. Original configs are not overwritten.
-
-## Learner Lab
-
-Open the browser trainer for config-based model creation and continued model
-training:
-
-```bash
-python -m tele_neuron.learner_lab
-```
-
-Algorithms are loaded from `Vanila_learner/Algorithm/*.py`. The lab can create
-a new model with random per-ball masses or continue from an existing model JSON.
-Trained models are saved to `models/lab/`.
-
-## First Model
-
-`TeleNeuron-001` is the first reproducible tiny XOR model found by seed search:
-
-```bash
+python -m pip install -e . -r requirements.txt
 python -m tele_neuron.experiment --config configs/xor_first_model.json
-python -m tele_neuron.experiment --config configs/xor_first_model.json --display --bits 01
+python scripts/smoke_models.py
 ```
 
-Model card:
+The saved XOR configuration reproduces all four cases. The [other starter configs](configs) include AND, OR, and XOR experiments. See the [reproduction index](reproduction/README.md) for training and replay commands by version.
 
-```txt
-models/examples/tele_neuron_001.json
-```
+| Tool | Command |
+| --- | --- |
+| Live simulation | `python -m tele_neuron.experiment --config configs/xor_tiny.json --display --bits 01` |
+| Config Lab | `python -m tele_neuron.config_lab` |
+| Learner Lab | `python -m tele_neuron.learner_lab` |
 
-Example output:
+Add `--save outputs/xor_01.gif` to the live command to record a GIF. Use `--snapshot outputs/xor_01_final.png` without `--display` for a final-state image. Config Lab writes to `configs/lab/` and `outputs/lab/`. Learner Lab loads algorithms from `Vanila_learner/Algorithm/` and saves models to `models/lab/`.
 
-```txt
-tele_neuron_001_xor seed=1 threshold=3 score=4/4 accuracy=100.00%
-bits=00 target=0 output=0 count=2 collisions=8
-bits=01 target=1 output=1 count=7 collisions=33
-bits=10 target=1 output=1 count=8 collisions=34
-bits=11 target=0 output=0 count=2 collisions=28
-```
-
-## Known Limitations
-
-- The physics model is intentionally simple and tuned only for tiny binary
-  tasks.
-- Collision response is a stable approximation, not a full rigid-body engine.
-- Seed search and threshold selection are enough for Phase 1, but not a general
-  learning algorithm.
-- Distributed phone nodes, networking, GPU-only paths, and LLM replacement
-  claims are out of scope.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
-
-## Contributing
-
-Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and
-keep Phase 1 scope clear: this is a physical reservoir computing prototype, not
-a practical LLM replacement.
+[Preservation record](docs/integration/2026-11-01.md) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)

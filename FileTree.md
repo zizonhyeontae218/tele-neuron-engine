@@ -11,9 +11,9 @@
 - `CONTRIBUTING.md` — Contributing.
 - `GOAL.md` — Endophalon 3 — independent A/B release.
 - `LICENSE` — Contains LICENSE data.
-- `README.ko.md` — Tele-Neuron Engine.
 - `README.md` — Tele-Neuron Engine.
 - `ipad_lab.html` — Contains ipad lab data.
+- `ko.md` — Tele-Neuron Engine.
 - `pyproject.toml` — Defines Python project configuration and dependencies.
 - `requirements.txt` — Contains requirements data.
 
