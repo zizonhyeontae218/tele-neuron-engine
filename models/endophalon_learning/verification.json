@@ -1,0 +1,308 @@
+{
+  "sha256": "984ede947ea66544ec9df36f17c8bbb3546c782da079847ed945725cdc5797e0",
+  "payload": {
+    "history": [
+      {
+        "seed": 95021,
+        "method": "cem",
+        "level": "A",
+        "evaluations": 49,
+        "generations_verified": 5
+      },
+      {
+        "seed": 95021,
+        "method": "cem",
+        "level": "B",
+        "evaluations": 49,
+        "generations_verified": 5
+      },
+      {
+        "seed": 95021,
+        "method": "random",
+        "level": "A",
+        "evaluations": 49,
+        "generations_verified": 5
+      },
+      {
+        "seed": 95021,
+        "method": "random",
+        "level": "B",
+        "evaluations": 49,
+        "generations_verified": 5
+      },
+      {
+        "seed": 95021,
+        "method": "staged_cem",
+        "level": "A",
+        "evaluations": 49,
+        "generations_verified": 5
+      },
+      {
+        "seed": 95021,
+        "method": "staged_cem",
+        "level": "B",
+        "evaluations": 49,
+        "generations_verified": 5
+      },
+      {
+        "seed": 95022,
+        "method": "staged_cem",
+        "level": "A",
+        "evaluations": 49,
+        "generations_verified": 5
+      },
+      {
+        "seed": 95022,
+        "method": "staged_cem",
+        "level": "B",
+        "evaluations": 49,
+        "generations_verified": 5
+      },
+      {
+        "seed": 95022,
+        "method": "cem",
+        "level": "A",
+        "evaluations": 49,
+        "generations_verified": 5
+      },
+      {
+        "seed": 95022,
+        "method": "cem",
+        "level": "B",
+        "evaluations": 49,
+        "generations_verified": 5
+      }
+    ],
+    "replay_config": {
+      "base_revision": "6e8f78e32f811917d297b3e3628b27ab8e2f5a06",
+      "baseline_models": {
+        "A": "models/endophalon3_software/A.json",
+        "B": "models/endophalon3_software/B.json"
+      },
+      "streams": {
+        "A": {
+          "train": [
+            71000,
+            8
+          ],
+          "validation": [
+            71100,
+            8
+          ],
+          "test": [
+            71200,
+            64
+          ]
+        },
+        "B": {
+          "train": [
+            71000,
+            8
+          ],
+          "validation": [
+            71100,
+            8
+          ],
+          "test": [
+            71200,
+            64
+          ]
+        }
+      },
+      "methods": [
+        "cem",
+        "random",
+        "staged_cem"
+      ],
+      "optimizer_seeds": [
+        95021,
+        95022
+      ],
+      "replay_seed": 95023,
+      "generations": 2,
+      "population": 4,
+      "elite": 1,
+      "io_generations": 1,
+      "initial_sigma": 0.5,
+      "workers": 2,
+      "max_accuracy_drop": 0.03,
+      "close_memory_margin": 0.01,
+      "runtime_tie_fraction": 0.05,
+      "memory_ops": {
+        "A": [
+          "recall2",
+          "xor_mem"
+        ],
+        "B": [
+          "recall2",
+          "xor_mem",
+          "parity3w"
+        ]
+      }
+    },
+    "levels": {
+      "A": {
+        "next_candidate_sha256": "57edd93012b8f83542b22da08d240e2041083034c0fb2f0f8292f6c8c6c8a55b",
+        "next_batch_sha256": "3eed49e4d904de324955af7a4ff2b4098dbc81c421cc1d55927dbbac3a139732",
+        "continuous_and_resumed_model_fingerprint": "9168d92bc20eba5453d2b11d07f2c270640e1db794ad26069336cd04a3b637f8",
+        "continuous_and_resumed_result": {
+          "j": 0.23164153127411025,
+          "l_val": 0.0962335075482636,
+          "r_noise": 0.39539204179831666,
+          "r_drift": 0.26220851076499335,
+          "r_complexity": 0.08803897911053532,
+          "finite": true,
+          "validation": {
+            "accuracy": 0.8958333333333334,
+            "mse": 0.0962335075482636,
+            "per_op": {
+              "xor": {
+                "accuracy": 0.9916666666666667,
+                "n": 120
+              },
+              "recall1": {
+                "accuracy": 0.946969696969697,
+                "n": 132
+              },
+              "recall2": {
+                "accuracy": 0.7310924369747899,
+                "n": 119
+              },
+              "xor_mem": {
+                "accuracy": 0.908256880733945,
+                "n": 109
+              }
+            }
+          },
+          "original_j": 0.14310435050578413,
+          "weak_mse": {
+            "recall2": 0.1770743615366522
+          }
+        },
+        "continuous_and_resumed_evaluations_each": 9,
+        "saved_model_fingerprint": "825833de1e369e535f9c13f625c68b0961e72af2d0701ec8716ee097f8c6000f",
+        "saved_model_validation_replay": {
+          "accuracy": 0.8958333333333334,
+          "mse": 0.0962335075482636,
+          "per_op": {
+            "xor": {
+              "accuracy": 0.9916666666666667,
+              "n": 120
+            },
+            "recall1": {
+              "accuracy": 0.946969696969697,
+              "n": 132
+            },
+            "recall2": {
+              "accuracy": 0.7310924369747899,
+              "n": 119
+            },
+            "xor_mem": {
+              "accuracy": 0.908256880733945,
+              "n": 109
+            }
+          }
+        },
+        "saved_model_train_only_head_replay": true
+      },
+      "B": {
+        "next_candidate_sha256": "7e3f767c8138d978279d94cd972fdaa7de6d12f848444865392913a1412a9f22",
+        "next_batch_sha256": "79cf00157a7746e32838dfc677ef90c58da9a75bca126d9001f5618a10de212c",
+        "continuous_and_resumed_model_fingerprint": "66e634d863502bd75bfed2ec2f3b35583a610770a541bedea4113e9d196a43d3",
+        "continuous_and_resumed_result": {
+          "j": 0.325762711119737,
+          "l_val": 0.1604880069619618,
+          "r_noise": 0.6724522094400701,
+          "r_drift": 0.16384027838948625,
+          "r_complexity": 0.1254134550216142,
+          "finite": true,
+          "validation": {
+            "accuracy": 0.7833333333333333,
+            "mse": 0.1604880069619618,
+            "per_op": {
+              "xor": {
+                "accuracy": 0.8032786885245902,
+                "n": 61
+              },
+              "recall1": {
+                "accuracy": 0.847457627118644,
+                "n": 59
+              },
+              "recall2": {
+                "accuracy": 0.6031746031746031,
+                "n": 63
+              },
+              "xor_mem": {
+                "accuracy": 0.6086956521739131,
+                "n": 69
+              },
+              "and": {
+                "accuracy": 0.9444444444444444,
+                "n": 72
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 47
+              },
+              "parity3w": {
+                "accuracy": 0.6101694915254238,
+                "n": 59
+              },
+              "and_mem": {
+                "accuracy": 0.92,
+                "n": 50
+              }
+            }
+          },
+          "original_j": 0.2117487798231301,
+          "weak_mse": {
+            "recall2": 0.21870499178394595,
+            "xor_mem": 0.24205064147024663,
+            "parity3w": 0.2233279545254489
+          }
+        },
+        "continuous_and_resumed_evaluations_each": 9,
+        "saved_model_fingerprint": "22ecd89f5869ef686312946c622b1e80fbc53ac16a27f365e0f5574545802577",
+        "saved_model_validation_replay": {
+          "accuracy": 0.7833333333333333,
+          "mse": 0.16112567282248888,
+          "per_op": {
+            "xor": {
+              "accuracy": 0.9016393442622951,
+              "n": 61
+            },
+            "recall1": {
+              "accuracy": 0.7457627118644068,
+              "n": 59
+            },
+            "recall2": {
+              "accuracy": 0.5555555555555556,
+              "n": 63
+            },
+            "xor_mem": {
+              "accuracy": 0.6956521739130435,
+              "n": 69
+            },
+            "and": {
+              "accuracy": 0.9583333333333334,
+              "n": 72
+            },
+            "or": {
+              "accuracy": 0.9148936170212766,
+              "n": 47
+            },
+            "parity3w": {
+              "accuracy": 0.6779661016949152,
+              "n": 59
+            },
+            "and_mem": {
+              "accuracy": 0.84,
+              "n": 50
+            }
+          }
+        },
+        "saved_model_train_only_head_replay": true
+      }
+    }
+  }
+}

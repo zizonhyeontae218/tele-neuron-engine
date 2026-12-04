@@ -78,6 +78,11 @@
 
 - `experiment.json` — Contains experiment data.
 
+## `configs/endophalon_learning`
+
+- `comparison.json` — Contains comparison data.
+- `handoff.json` — Contains handoff data.
+
 ## `configs/endophalon_plus`
 
 - `adder2.json` — Stores structured data for adder2.
@@ -456,6 +461,13 @@
 - `results.png` — Contains results data.
 - `verification.json` — Contains verification data.
 
+## `docs/endophalon_learning`
+
+- `preflight.json` — Contains preflight data.
+- `protocol.md` — Endophalon 학습법 비교 프로토콜.
+- `report.md` — Endophalon 최종 학습법 비교 보고서.
+- `reproduce.md` — Endophalon 학습법 비교 재현.
+
 ## `docs/integration`
 
 - `2026-10-31.md` — Endophalon consolidation audit — 2026-10-31.
@@ -518,6 +530,66 @@
 - `checkpoints.tar.gz` — Contains checkpoints.tar data.
 - `model.json` — Contains model data.
 
+## `models/endophalon_learning`
+
+- `A_test_observations.npz` — Contains A test observations data.
+- `B_test_observations.npz` — Contains B test observations data.
+- `baseline_validation.json` — Contains baseline validation data.
+- `selection.json` — Contains selection data.
+- `test.json` — Contains test data.
+- `test.started.json` — Contains test.started data.
+- `verification.json` — Contains verification data.
+
+## `models/endophalon_learning/95021/cem/A`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95021/cem/B`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95021/random/A`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95021/random/B`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95021/staged_cem/A`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95021/staged_cem/B`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95022/cem/A`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95022/cem/B`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95022/staged_cem/A`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95022/staged_cem/B`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
 ## `models/endophalon_plus`
 
 - `teleneuron_endophalon_plus_full_adder.json` — Stores structured data for teleneuron endophalon plus full adder.
@@ -541,9 +613,11 @@
 - `archive_endophalon.py` — Back up and retire only the six audited Endophalon model branches.
 - `audit_endophalon3_independent.py` — Contains audit endophalon3 independent data.
 - `audit_endophalon4.py` — Contains audit endophalon4 data.
+- `compare_endophalon_learning.py` — Contains compare endophalon learning data.
 - `evaluate_endophalon4.py` — Contains evaluate endophalon4 data.
 - `filetree_index.py` — Contains filetree index data.
 - `finalize_endophalon3_independent.py` — Contains finalize endophalon3 independent data.
+- `finish_endophalon_learning.py` — Contains finish endophalon learning data.
 - `replay_promax.py` — Re-evaluate published ProMax readouts on their original held-out streams.
 - `retire_backup_refs.py` — Contains retire backup refs data.
 - `retire_endophalon3_experiments.py` — Contains retire endophalon3 experiments data.

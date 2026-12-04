@@ -1,0 +1,515 @@
+{
+  "schema": "endophalon3-module/v1",
+  "family": "Teleneuron-Endophalon-3-B",
+  "config": {
+    "name": "endophalon3_independent_B",
+    "level": "B",
+    "encoding": "binary",
+    "regions": {
+      "axis": 1,
+      "threshold": 3.0
+    },
+    "world": {
+      "space": {
+        "size": [
+          5.0,
+          5.0,
+          3.0
+        ]
+      }
+    },
+    "network": {
+      "lattice": [
+        6,
+        6,
+        4
+      ],
+      "neighbors": 6,
+      "jitter": 0.3
+    },
+    "physics": {
+      "dt": 1.0,
+      "substeps": 2,
+      "position_jitter": 0.05,
+      "velocity_jitter": 0.01,
+      "seed": 1
+    },
+    "events": {
+      "pulses": 64,
+      "gap_min": 16,
+      "gap_max": 16,
+      "pulse_steps": 4,
+      "warmup": 32
+    },
+    "readout": {
+      "delay": 12,
+      "ridge_alpha": 1.0
+    },
+    "theta_init": {
+      "damping": 0.8420141173071296,
+      "k_linear": 0.03904046927814256,
+      "k_cubic": 0.01983730265565721,
+      "mass_spread": 0.00011234035114221539,
+      "anchor": 0.01195444691441979,
+      "bath": 3.258425802736917e-05,
+      "pulse_strength": 0.0894749009400837,
+      "stimulus_width": 1.821398501112211,
+      "readout_width": 0.5304523492291896,
+      "damping_slow": 0.8554543644196179,
+      "stiffness_slow": 0.18471611319634001,
+      "stimulus_points": [
+        [
+          0.5123332264882047,
+          4.210661879215019,
+          1.1520363155457762
+        ],
+        [
+          2.1501613438643465,
+          3.9492624573322606,
+          1.3472338664184562
+        ],
+        [
+          3.680103804141098,
+          3.2510640664211827,
+          1.454975122321544
+        ],
+        [
+          3.9697381583310065,
+          4.291839361040983,
+          1.8008725678797695
+        ],
+        [
+          3.2264470529019245,
+          1.6888072698617342,
+          0.4417340228738351
+        ],
+        [
+          3.644406183474229,
+          1.037077905819093,
+          1.3894184457832566
+        ]
+      ],
+      "readout_centers": [
+        [
+          0.31455506320850857,
+          3.992787278643082,
+          0.6387545484220649
+        ],
+        [
+          1.1137185399452494,
+          1.7864353573168044,
+          0.979901223776434
+        ],
+        [
+          2.322917387831574,
+          2.5297889752844895,
+          0.7928626334918871
+        ],
+        [
+          2.7977105830660025,
+          4.449723669964182,
+          1.2132951035249493
+        ],
+        [
+          1.482103607190147,
+          0.9799477536493966,
+          0.38280341151513353
+        ],
+        [
+          1.5856164443927212,
+          1.5069040912244163,
+          1.1122259571958228
+        ],
+        [
+          3.8046034870804686,
+          0.9663465781658006,
+          1.2452124129981654
+        ],
+        [
+          0.690812609539453,
+          3.593270006116031,
+          1.53368253613941
+        ],
+        [
+          1.5381851035051972,
+          3.102296190932707,
+          1.4687371773487083
+        ],
+        [
+          4.181224453706118,
+          4.66491735986786,
+          1.6212870692064412
+        ],
+        [
+          0.48366387230617935,
+          1.4524455332716282,
+          2.165171972605099
+        ],
+        [
+          3.286481394880383,
+          1.175026421877168,
+          2.455377035967327
+        ],
+        [
+          4.676003910986936,
+          2.495344053540658,
+          2.4669383182683946
+        ],
+        [
+          1.897586355057346,
+          3.475210840946956,
+          2.43523894764063
+        ],
+        [
+          0.9384124548189099,
+          2.5206856300929257,
+          1.6615578017372683
+        ],
+        [
+          4.175453523057949,
+          3.2409810118610194,
+          2.400098972696525
+        ]
+      ]
+    },
+    "split": {
+      "washout": 4,
+      "train_streams": 24,
+      "val_streams": 8,
+      "test_streams": 16
+    },
+    "objective": {
+      "lambda_noise": 0.05,
+      "lambda_drift": 0.1,
+      "lambda_complexity": 0.01
+    },
+    "outer": {
+      "generations": 120,
+      "population": 24,
+      "elite": 6,
+      "init_sigma": 0.5,
+      "min_sigma": 0.05,
+      "seed": 1
+    },
+    "runtime": {
+      "workers": 4,
+      "chunk_size": 96
+    },
+    "training_stream_ids": {
+      "train": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "validation": [
+        61024,
+        61025,
+        61026,
+        61027,
+        61028,
+        61029,
+        61030,
+        61031
+      ],
+      "test": [
+        61032,
+        61033,
+        61034,
+        61035,
+        61036,
+        61037,
+        61038,
+        61039,
+        61040,
+        61041,
+        61042,
+        61043,
+        61044,
+        61045,
+        61046,
+        61047,
+        61048,
+        61049,
+        61050,
+        61051,
+        61052,
+        61053,
+        61054,
+        61055,
+        61056,
+        61057,
+        61058,
+        61059,
+        61060,
+        61061,
+        61062,
+        61063
+      ],
+      "confirmation": [
+        61064,
+        61065,
+        61066,
+        61067,
+        61068,
+        61069,
+        61070,
+        61071,
+        61072,
+        61073,
+        61074,
+        61075,
+        61076,
+        61077,
+        61078,
+        61079,
+        61080,
+        61081,
+        61082,
+        61083,
+        61084,
+        61085,
+        61086,
+        61087,
+        61088,
+        61089,
+        61090,
+        61091,
+        61092,
+        61093,
+        61094,
+        61095,
+        61096,
+        61097,
+        61098,
+        61099,
+        61100,
+        61101,
+        61102,
+        61103,
+        61104,
+        61105,
+        61106,
+        61107,
+        61108,
+        61109,
+        61110,
+        61111,
+        61112,
+        61113,
+        61114,
+        61115,
+        61116,
+        61117,
+        61118,
+        61119,
+        61120,
+        61121,
+        61122,
+        61123,
+        61124,
+        61125,
+        61126,
+        61127
+      ]
+    }
+  },
+  "readout": {
+    "alpha": 1.0,
+    "mean": [
+      0.005454548859585529,
+      0.02091107417129304,
+      0.012796284213620328,
+      0.004402282712211566,
+      0.016600560805436985,
+      0.021202811422918473,
+      0.016172355583168208,
+      0.0038525419577319976,
+      0.007105884575143029,
+      0.008875700397701924,
+      0.02536909167074151,
+      0.01568419303861535,
+      0.015394096563597602,
+      0.006765448848035851,
+      0.013122589589723782,
+      0.008735623668471897
+    ],
+    "scale": [
+      0.0011980564825173616,
+      0.006128007848955904,
+      0.007113096915679894,
+      0.005389261083234563,
+      0.008412796476379752,
+      0.008068028208400042,
+      0.008519054148089233,
+      0.0018965991562611853,
+      0.005012834237043569,
+      0.008233123609319909,
+      0.002051272418710392,
+      0.00790023240287501,
+      0.005535394431928893,
+      0.006142621752158345,
+      0.006051054426241366,
+      0.008609009226475997
+    ],
+    "weights": [
+      [
+        0.12772616088652122
+      ],
+      [
+        -0.05492937526066974
+      ],
+      [
+        0.1382266183953121
+      ],
+      [
+        0.2762305062012446
+      ],
+      [
+        -0.40720584469030374
+      ],
+      [
+        0.656858815238419
+      ],
+      [
+        -0.10334075659826755
+      ],
+      [
+        -0.27337849154478516
+      ],
+      [
+        0.8286425227141304
+      ],
+      [
+        -0.0970545556603421
+      ],
+      [
+        0.06148314423220805
+      ],
+      [
+        -0.21832337741710647
+      ],
+      [
+        0.0749677016444295
+      ],
+      [
+        -0.7363831136199661
+      ],
+      [
+        -0.21375342861002483
+      ],
+      [
+        -0.11628890912752596
+      ],
+      [
+        0.47916666666666685
+      ]
+    ]
+  },
+  "provenance": {
+    "experiment": "endophalon-learning",
+    "run": {
+      "method": "cem",
+      "level": "B",
+      "seed": 95022,
+      "config_sha256": "dff079ccc9cfa84aad8f75f9defba66577b0f3efea354f435f704d318e3d4b98",
+      "base_model_fingerprint": "d971c3123ebcda7d4352e1aaf6cdf21b246f040cf3c6f6210b609d2c520ab2ae",
+      "source_sha256": {
+        "scripts/compare_endophalon_learning.py": "ea772e5e6b8fb9ab47d27698455ae45070642a8b4c7ea9d3f7075145c8954929",
+        "scripts/train_endophalon3_io.py": "510cb5995dc9b847cf724ccd2a7d588892019ac796362dd7b47c8bdd36b79b8e",
+        "src/tele_neuron/endophalon/__init__.py": "c28d8fef2ef6701b454da7877b05911126cf0c8a863ba90b215e624af2571a9b",
+        "src/tele_neuron/endophalon/__main__.py": "70492a93e6d218e0496f81f403d4a07f84834088df6354ced7fcf342ef6d3e48",
+        "src/tele_neuron/endophalon/config.py": "8743fcd8ff83c9627809b79ff582fa58aa39f2ad1f8ff137a9601ceffdfd9787",
+        "src/tele_neuron/endophalon/model.py": "57fe4d2c7250ccb36ef3609e2b8e8c5aa700208d397ffafca8f26281b6616d75",
+        "src/tele_neuron/endophalon/observer.py": "1216637d41046fbb74ffb2e5ca60ac7af12f828b0fe4d33b81b8f40448e9287f",
+        "src/tele_neuron/endophalon/readout.py": "6ebc1ba121620b2e36db542024dd83dac7cbdf2d72cd5df737aab59f96ebc9a8",
+        "src/tele_neuron/endophalon/reservoir.py": "317af383c88b8f98c893fb0402ad95aa407822ef304939d9da98616c2d2e42e5",
+        "src/tele_neuron/endophalon/tasks.py": "fc691722ea5886ec86a7eade83b557519f9d84cc8b297e672e0293bff5c68129",
+        "src/tele_neuron/endophalon/train.py": "7c752a3b70704cb3426c7f35a665d9c6ee7c54e7914f9f92b8fb0229c6df427d",
+        "src/tele_neuron/endophalon2/__init__.py": "f374f5320c1fca5ae9fa77323ee521deaa568005038e5ca1273ab5dfdc9174ea",
+        "src/tele_neuron/endophalon2/__main__.py": "e275e6f93c6d4384c518d584fed12d33a0727e212c45e530c546db1f1113c59f",
+        "src/tele_neuron/endophalon2/config.py": "5c4e17dc0373966eeb0522214d123e7ab7b6889bb72f473d8da47f348e5b3a3b",
+        "src/tele_neuron/endophalon2/engine.py": "9234a1b52b3465af2a1a76c251ba32d19572fc0a516975a6552c064c3eba827c",
+        "src/tele_neuron/endophalon2/evaluate.py": "c0aaed2ae7a226e98bdd0bb1f47bb0feb0ac46fc68e2dfc525eee6247928b560",
+        "src/tele_neuron/endophalon2/feasibility.py": "a4d0afda37f196f3608ee8610f02edf1c970dfb8d1ed16ec11a4d5f891cdc326",
+        "src/tele_neuron/endophalon2/model.py": "a51e226601f67dce90ed82ea54f2989034af2b9c887118d0f859239fafdf00c1",
+        "src/tele_neuron/endophalon2/tasks.py": "0206341304d8952bab89e379a78a85e535366d679312cdcea9f2e97006b852dc",
+        "src/tele_neuron/endophalon2/theta.py": "0c020b4dc5f0393a363297458051b8df38362a5354decf1ce2e4349cbd6c2972",
+        "src/tele_neuron/endophalon2/train.py": "65aab93660387eaac5b2ab3f214db99810373d8df06857e2c6a3de356d601785",
+        "src/tele_neuron/endophalon2_pro/__init__.py": "8bd5bee5b40ea40f51a4932ec39667dfb838a70d376c0f0350d2d4f999c9a8e2",
+        "src/tele_neuron/endophalon2_pro/__main__.py": "6a7ae3ae4ac2783ac16eacb3d13d69bd3fad4388618c1f2d0a314abb3f99eb5d",
+        "src/tele_neuron/endophalon2_pro/ablation.py": "82fbaed876b3aec729e1ee1005752063876436f02238a33dc66d1faa9427abae",
+        "src/tele_neuron/endophalon2_pro/config.py": "dff629e732faf33cb4d68195be86d3bb10e30a59fedc0ab1c300e4561c79b459",
+        "src/tele_neuron/endophalon2_pro/core.py": "734502c5a3563afc4760d29bbff4667e455ac4c1a51e4f24107359bd3bbe753d",
+        "src/tele_neuron/endophalon2_pro/engine.py": "e28d807be887fb8a3dbcf974ea55f59f7934f5de696b1529921f9187ba5a0809",
+        "src/tele_neuron/endophalon2_pro/network.py": "148811bc4f96ebe043b82fb6975ae4c6fef0210e74b7dd47a150407ef00601db",
+        "src/tele_neuron/endophalon2_pro/theta.py": "b01b080ddcea2f2ee441fa5e1b7e783225db82a81ab8b7dd72980924b19ae44e",
+        "src/tele_neuron/endophalon3_software/__init__.py": "d8eef1d3f451c4c934e8581ca2ff3406ed275e7dbb60d27fbecf3a8b9592fe22",
+        "src/tele_neuron/endophalon3_software/__main__.py": "9b91940e46f7f2bba40251051215a948a0f136dbf45871e56e3c28d43e75af7e",
+        "src/tele_neuron/endophalon3_software/config.py": "e379c6dc4b0aebd9b5a730370fd3faed577d19f67e06bdccb24af6f38ae043fc",
+        "src/tele_neuron/endophalon3_software/isa.py": "43d8d12e3a829eca505610ff37bf167e2805eb6078fdcd451ba799e07f01c20c",
+        "src/tele_neuron/endophalon3_software/model.py": "4b3ca1dbe0453f18de42ddd99daa9a59d94f71e7f78c078f430f84547a493025",
+        "src/tele_neuron/endophalon3_software/physics.py": "d20a2a31c71c771b8b350e52560758fbe7a20d2e9468dd6509f584bc797cb5e4",
+        "src/tele_neuron/endophalon3_software/router.py": "8f594686d81df8623f993e76b04afda9df0a432b48769d37f8767ee0f10f51a5",
+        "src/tele_neuron/endophalon3_software/session.py": "5721c922a2119702663e8adb2499268064f94fd9cec65a346424effbbf833001",
+        "src/tele_neuron/endophalon3_software/theta.py": "5584f5ca188652bcdda8ae00cd1ba44cf77d9cc49baf93d12261dd2e0b6cdded",
+        "src/tele_neuron/endophalon3_software/training.py": "ea116cb21f53d77ffc0bb574e8748331f45b37a844fbbac9f134bf1e79a3449e",
+        "src/tele_neuron/endophalon4/__init__.py": "dd6f410c17268c23591c68fd1409e0b6f045c389c00a3d6b2f9d98db3fb0e6cf",
+        "src/tele_neuron/endophalon4/evaluation.py": "0715b68f6d1987007e3eee014fee9c4a505a079476d9164e324b1bb8bdf394d7",
+        "src/tele_neuron/endophalon4/experiment.py": "909ec44b720e81b1ba8e02d31bfe5d8f37fbe4c4e6da73ebf003c91fe3c8248f",
+        "src/tele_neuron/endophalon4/runtime.py": "a000feb45ea3de5ea28528b4e1e519570b01fa28d923a7b9492aae21c5728d53",
+        "src/tele_neuron/endophalon4/training.py": "f50c7c6da33fb35cf6d1c8f67429551e5334e86294cb313b13b61d9de911ef23"
+      },
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "machine": "x86_64",
+      "blas_threads": "1",
+      "omp_threads": "1"
+    },
+    "candidate": {
+      "generation": 2,
+      "index": 0
+    },
+    "evaluations": 49,
+    "train_streams": [
+      71000,
+      71001,
+      71002,
+      71003,
+      71004,
+      71005,
+      71006,
+      71007
+    ],
+    "validation_streams": [
+      71100,
+      71101,
+      71102,
+      71103,
+      71104,
+      71105,
+      71106,
+      71107
+    ]
+  }
+}
