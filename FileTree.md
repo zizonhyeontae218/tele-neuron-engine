@@ -468,6 +468,7 @@
 
 ## `docs/endophalon_bleem`
 
+- `README.md` — Endophalon Bleem 실험.
 - `from_scratch_protocol.md` — Bleem 물리계 초기화 및 공동 학습 프로토콜.
 - `from_scratch_report.md` — Endophalon Bleem 물리계 처음부터 학습.
 - `protocol.md` — Endophalon Bleem 3B 비교 프로토콜.
@@ -476,6 +477,7 @@
 
 ## `docs/endophalon_learning`
 
+- `README.md` — Endophalon 3 A/B 학습법 실험.
 - `preflight.json` — Contains preflight data.
 - `protocol.md` — Endophalon 학습법 비교 프로토콜.
 - `report.md` — Endophalon 최종 학습법 비교 보고서.

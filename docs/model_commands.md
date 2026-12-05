@@ -37,3 +37,8 @@ Output paths must be new. `level A/B` changes the router default, no physics ste
 Completed training is not repeated. Training source is scripts/train_endophalon3_independent.py
 with current A/B configs, fixed seeds and checkpoints; no extra search is authorized.
 Old 3 variants were removed; only experiment history remains in endophalon3_development.md.
+
+## Experiment records
+
+- [Endophalon 3 A/B learner comparison](endophalon_learning/README.md)
+- [Endophalon Bleem readout and reservoir experiments](endophalon_bleem/README.md)
