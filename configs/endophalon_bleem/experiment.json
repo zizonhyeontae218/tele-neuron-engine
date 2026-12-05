@@ -1,0 +1,18 @@
+{
+  "base_model": "models/endophalon3_software/B.json",
+  "streams": {
+    "train": [78000, 256],
+    "validation": [79000, 64],
+    "test": [80000, 128]
+  },
+  "collection": {"streams_per_job": 16, "workers": 2},
+  "mlp": {
+    "hidden": [64, 64],
+    "epochs": 100,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "seed": [98001, 98002]
+  },
+  "max_accuracy_drop": 0.03,
+  "memory_ops": ["recall2", "xor_mem", "parity3w"]
+}

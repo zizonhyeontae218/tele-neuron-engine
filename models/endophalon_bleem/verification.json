@@ -1,0 +1,19 @@
+{
+  "sha256": "c7758ea00dd78e92066646fbb919403b874e74520886feaf14ee96f57c94c30e",
+  "payload": {
+    "model_fingerprint": "82fd74c207eb1083fd950065f4e75220a615c8a6eaafda8bc27870c719d54d8b",
+    "validation_streams": [
+      79000,
+      79001,
+      79002,
+      79003
+    ],
+    "events": 64,
+    "snapshot_event": 32,
+    "physics_exact": true,
+    "resumed_scores_exact": true,
+    "offline_and_streaming_bits_exact": true,
+    "all_validation_metrics_exact": true,
+    "max_offline_streaming_score_error": 0.0
+  }
+}

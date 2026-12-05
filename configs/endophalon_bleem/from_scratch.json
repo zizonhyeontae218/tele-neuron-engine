@@ -1,0 +1,43 @@
+{
+  "base_model": "models/endophalon3_software/B.json",
+  "frozen_bleem": "models/endophalon_bleem/model.json",
+  "streams": {
+    "train": [82000, 256],
+    "validation": [83000, 64],
+    "test": [84000, 128]
+  },
+  "initialization": {
+    "seed": 98100,
+    "scalars": {
+      "damping": 0.90,
+      "k_linear": 0.025,
+      "k_cubic": 0.015,
+      "mass_spread": 0.10,
+      "anchor": 0.012,
+      "bath": 0.0001,
+      "pulse_strength": 0.085,
+      "stimulus_width": 1.25,
+      "readout_width": 0.50,
+      "damping_slow": 0.94,
+      "stiffness_slow": 0.35
+    }
+  },
+  "collection": {"streams_per_job": 16, "workers": 2},
+  "search": {
+    "seed": 98101,
+    "generations": 8,
+    "population": 12,
+    "elite": 3,
+    "io_generations": 2,
+    "initial_sigma": 0.5,
+    "train_streams": 24,
+    "validation_streams": 16,
+    "mlp": {"hidden": [64, 64], "epochs": 24, "batch_size": 128, "learning_rate": 0.002, "seed": 98102}
+  },
+  "mlp": {
+    "hidden": [64, 64], "epochs": 100, "batch_size": 256, "learning_rate": 0.001,
+    "seed": [98103, 98104]
+  },
+  "max_accuracy_drop": 0.03,
+  "memory_ops": ["recall2", "xor_mem", "parity3w"]
+}

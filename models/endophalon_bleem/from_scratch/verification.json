@@ -1,0 +1,21 @@
+{
+  "sha256": "4d6468b45c18f8c4d8024418e116c377cf64886c77d333aa7ff8f90f41d4ffba",
+  "payload": {
+    "selection_sha256": "e978ca5e096e03f4ca04ca619353fd61e9ae3c806215585778c3ff509572e5bc",
+    "validation_scores_exact": true,
+    "replay": {
+      "initial": {
+        "stream": 83000,
+        "events": 64,
+        "resumed_scores_exact": true,
+        "observations_exact": true
+      },
+      "learned": {
+        "stream": 83000,
+        "events": 64,
+        "resumed_scores_exact": true,
+        "observations_exact": true
+      }
+    }
+  }
+}
