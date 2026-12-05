@@ -8,3 +8,8 @@
 - [Bleem 판독기 라이브러리](../../src/tele_neuron/endophalon_bleem/)
 - [공통 3A/B 물리·입출력 라이브러리](../../src/tele_neuron/endophalon3_software/)
 - [별도 Endophalon 3 A/B 학습법 실험 기록](../endophalon_learning/)
+
+## GitHub Actions 후속 실험
+
+- [A/B 통합 및 연산 영역 확장 프로토콜](followup_protocol.md)
+- [Actions 워크플로](../../.github/workflows/endophalon-bleem-followup.yml)

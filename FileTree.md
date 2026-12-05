@@ -20,6 +20,7 @@
 ## `.github/workflows`
 
 - `archive-endophalon.yml` — Contains archive-endophalon data.
+- `endophalon-bleem-followup.yml` — Contains endophalon-bleem-followup data.
 - `endophalon3-independent.yml` — Contains endophalon3-independent data.
 - `endophalon3-io120.yml` — Contains endophalon3-io120 data.
 - `retire-backup-refs.yml` — Contains retire-backup-refs data.
@@ -81,6 +82,7 @@
 ## `configs/endophalon_bleem`
 
 - `experiment.json` — Contains experiment data.
+- `followup.json` — Contains followup data.
 - `from_scratch.json` — Contains from scratch data.
 
 ## `configs/endophalon_learning`
@@ -469,6 +471,7 @@
 ## `docs/endophalon_bleem`
 
 - `README.md` — Endophalon Bleem 실험.
+- `followup_protocol.md` — Bleem A/B 통합과 연산 영역 확장 실험.
 - `from_scratch_protocol.md` — Bleem 물리계 초기화 및 공동 학습 프로토콜.
 - `from_scratch_report.md` — Endophalon Bleem 물리계 처음부터 학습.
 - `protocol.md` — Endophalon Bleem 3B 비교 프로토콜.
@@ -678,6 +681,7 @@
 - `audit_endophalon4.py` — Contains audit endophalon4 data.
 - `compare_endophalon_learning.py` — Contains compare endophalon learning data.
 - `evaluate_endophalon4.py` — Contains evaluate endophalon4 data.
+- `evaluate_endophalon_bleem_followup.py` — Contains evaluate endophalon bleem followup data.
 - `evaluate_endophalon_bleem_from_scratch.py` — Contains evaluate endophalon bleem from scratch data.
 - `filetree_index.py` — Contains filetree index data.
 - `finalize_endophalon3_independent.py` — Contains finalize endophalon3 independent data.
@@ -789,6 +793,12 @@
 - `runtime.py` — Contains runtime data.
 - `training.py` — Contains training data.
 
+## `src/tele_neuron/endophalon_bleem_followup`
+
+- `__init__.py` — Contains   init   data.
+- `experiment.py` — Contains experiment data.
+- `runtime.py` — Contains runtime data.
+
 ## `src/tele_neuron/endophalon_plus`
 
 - `__init__.py` — Teleneuron-Endophalon-Plus: preset-routed reservoir on the Plus physics base.
@@ -843,6 +853,7 @@
 - `test_endophalon3_software.py` — Contains test endophalon3 software data.
 - `test_endophalon4.py` — Contains test endophalon4 data.
 - `test_endophalon_bleem.py` — Contains test endophalon bleem data.
+- `test_endophalon_bleem_followup.py` — Contains test endophalon bleem followup data.
 - `test_endophalon_plus.py` — Provides the _tiny_payload function.
 - `test_endophalon_pro.py` — Provides the _tiny_payload function.
 - `test_learner.py` — Provides the test_algorithm_files_are_discoverable function.

@@ -47,12 +47,14 @@ def test_live_and_cached_sender_match_and_force_bound():
     assert list(inspect.signature(coupling_force).parameters)==['s','observation','home','u','enabled']
 
 
-def test_optimizer_resume_atomic_checksum_and_rng(tmp_path):
+def test_optimizer_resume_atomic_checksum_and_rng(tmp_path, monkeypatch):
+    # The archived training collected cgroup v2 metadata on its original host.
+    monkeypatch.setattr("tele_neuron.endophalon4.training.environment", lambda: {"runner": "test"})
     state=initial('A_to_B')
     def score(u):return [{'j':float(v@v),'finite':True,'validation':{'accuracy':.5}} for v in u]
     g0=advance_record(state,score);g1=advance_record(g0,score);continuous=advance_record(g1,score)
     path=tmp_path/'checkpoint.json';atomic(path,g1,True);resumed=advance_record(load(path),score)
-    for k in ['mean','sigma','variance','best_u','best','rng','history','evaluations']:
+    for k in ['mean','sigma','variance','best_u','best','rng','history','evaluations','environment']:
         assert resumed[k]==continuous[k]
     payload=json.loads(path.read_text());payload['payload']['evaluations']=999
     path.write_text(json.dumps(payload))

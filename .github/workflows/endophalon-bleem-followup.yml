@@ -1,0 +1,58 @@
+name: Endophalon Bleem follow-up
+
+on:
+  push:
+    branches: [endophalon3]
+    paths:
+      - .github/workflows/endophalon-bleem-followup.yml
+      - configs/endophalon_bleem/followup.json
+      - scripts/evaluate_endophalon_bleem_followup.py
+      - src/tele_neuron/endophalon_bleem_followup/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bleem-followup-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+
+jobs:
+  compare:
+    if: github.ref == 'refs/heads/endophalon3'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install reusable runtime
+        run: python -m pip install -e . -r requirements.txt numpy==2.3.5
+      - name: Verify observation history and instruction encoding
+        run: python -m pytest -q tests/test_endophalon_bleem.py tests/test_endophalon_bleem_followup.py
+      - name: Evaluate a single A/B reservoir
+        run: |
+          out="$RUNNER_TEMP/bleem-followup"
+          mkdir -p "$out"
+          python -u scripts/evaluate_endophalon_bleem_followup.py unify --output "$out" 2>&1 | tee "$out/unify.log"
+          cat "$out/unify.md" >> "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - name: Fit and compare 144 and 432 nodes for 16 operations
+        run: |
+          out="$RUNNER_TEMP/bleem-followup"
+          python -u scripts/evaluate_endophalon_bleem_followup.py expand --output "$out" 2>&1 | tee "$out/expand.log"
+          cat "$out/expand.md" >> "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: endophalon-bleem-followup
+          path: ${{ runner.temp }}/bleem-followup/
+          retention-days: 90
+          if-no-files-found: warn
