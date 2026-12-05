@@ -471,7 +471,9 @@
 ## `docs/endophalon_bleem`
 
 - `README.md` — Endophalon Bleem 실험.
+- `followup_metrics.json` — Contains followup metrics data.
 - `followup_protocol.md` — Bleem A/B 통합과 연산 영역 확장 실험.
+- `followup_result.md` — Bleem A/B 통합과 연산 영역 확장 결과.
 - `from_scratch_protocol.md` — Bleem 물리계 초기화 및 공동 학습 프로토콜.
 - `from_scratch_report.md` — Endophalon Bleem 물리계 처음부터 학습.
 - `protocol.md` — Endophalon Bleem 3B 비교 프로토콜.
@@ -561,6 +563,12 @@
 - `validation_observations.json` — Contains validation observations data.
 - `validation_observations.npz` — Contains validation observations data.
 - `verification.json` — Contains verification data.
+
+## `models/endophalon_bleem/followup`
+
+- `expanded_nodes144.json` — Contains expanded nodes144 data.
+- `expanded_nodes432.json` — Contains expanded nodes432 data.
+- `unified_published_b_physics.json` — Contains unified published b physics data.
 
 ## `models/endophalon_bleem/from_scratch`
 

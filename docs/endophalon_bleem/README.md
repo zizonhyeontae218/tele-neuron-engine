@@ -11,5 +11,6 @@
 
 ## GitHub Actions 후속 실험
 
+- [실측 결과와 저장 모델](followup_result.md)
 - [A/B 통합 및 연산 영역 확장 프로토콜](followup_protocol.md)
 - [Actions 워크플로](../../.github/workflows/endophalon-bleem-followup.yml)
