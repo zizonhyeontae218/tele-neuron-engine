@@ -1,0 +1,87 @@
+name: Endophalon Bleep2 training
+
+on:
+  push:
+    branches: [endophalon3]
+    paths:
+      - .github/workflows/endophalon-bleep2.yml
+      - configs/endophalon_bleep2/**
+      - src/tele_neuron/endophalon_bleep2/**
+      - scripts/train_endophalon_bleep2.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bleep2-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+
+jobs:
+  train:
+    if: github.ref == 'refs/heads/endophalon3'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [coverage_control, layered_memory, operand_memory]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e . -r requirements.txt numpy==2.3.5
+      - name: Validate the Bleep2 interfaces and training gradient
+        run: python -m pytest -q tests/test_endophalon_bleep2*.py
+      - name: Train the fixed physical profile
+        shell: bash
+        env:
+          PROFILE: ${{ matrix.profile }}
+        run: |
+          python -u scripts/train_endophalon_bleep2.py train --profile "$PROFILE" --output "$RUNNER_TEMP/$PROFILE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bleep2-${{ matrix.profile }}
+          path: ${{ runner.temp }}/${{ matrix.profile }}/
+          retention-days: 90
+          overwrite: true
+          if-no-files-found: error
+
+  compare:
+    needs: train
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e . -r requirements.txt numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: "bleep2-*"
+          path: ${{ runner.temp }}/models
+      - name: Freeze validation choice and test on fresh paired programs
+        shell: bash
+        run: |
+          mkdir "$RUNNER_TEMP/profiles"
+          for profile in coverage_control layered_memory operand_memory; do
+            mv "$RUNNER_TEMP/models/bleep2-$profile" "$RUNNER_TEMP/profiles/$profile"
+          done
+          out="$RUNNER_TEMP/bleep2-comparison"
+          python -u scripts/train_endophalon_bleep2.py test --runs "$RUNNER_TEMP/profiles" --output "$out"
+          cat "$out/summary.md" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bleep2-comparison
+          path: ${{ runner.temp }}/bleep2-comparison/
+          retention-days: 90
+          overwrite: true
+          if-no-files-found: warn
