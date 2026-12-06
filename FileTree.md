@@ -487,7 +487,9 @@
 
 ## `docs/endophalon_bleep2`
 
+- `metrics.json` — Contains metrics data.
 - `protocol.md` — Endophalon Bleep2 학습 프로토콜.
+- `report.md` — Endophalon Bleep2 학습 및 시험 결과.
 
 ## `docs/endophalon_learning`
 
@@ -612,6 +614,13 @@
 - `train_observations.json` — Contains train observations data.
 - `validation_observations.json` — Contains validation observations data.
 - `validation_observations.npz` — Contains validation observations data.
+
+## `models/endophalon_bleep2`
+
+- `absolute.json` — Contains absolute data.
+- `coverage_control.json` — Contains coverage control data.
+- `model.json` — Contains model data.
+- `relative.json` — Contains relative data.
 
 ## `models/endophalon_learning`
 

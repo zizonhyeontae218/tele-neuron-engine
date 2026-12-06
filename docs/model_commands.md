@@ -42,3 +42,4 @@ Old 3 variants were removed; only experiment history remains in endophalon3_deve
 
 - [Endophalon 3 A/B learner comparison](endophalon_learning/README.md)
 - [Endophalon Bleem readout and reservoir experiments](endophalon_bleem/README.md)
+- [Endophalon Bleep2 32-zone redesign and training](endophalon_bleep2/report.md)
