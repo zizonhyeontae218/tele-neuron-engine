@@ -1,0 +1,58 @@
+{
+  "schema": "endophalon-learning-handoff/v1",
+  "status": "adopted",
+  "method": "staged_cem",
+  "seed": 95021,
+  "config": "configs/endophalon_learning/comparison.json",
+  "selection": "models/endophalon_learning/selection.json",
+  "verification": "models/endophalon_learning/verification.json",
+  "final_test": "models/endophalon_learning/test.json",
+  "runtime": {
+    "nodes": 144,
+    "substeps": 2,
+    "zones": 16,
+    "gap": 16,
+    "readout_delay": 12,
+    "pulse_steps": 4,
+    "warmup": 32,
+    "ridge_alpha": 1.0,
+    "physics_seed": 1
+  },
+  "optimizer": {
+    "population": 12,
+    "generations": 4,
+    "evaluations_per_level": 49,
+    "elite": 3,
+    "io_generations": 2,
+    "initial_sigma": 0.5,
+    "min_sigma": 0.05
+  },
+  "models": {
+    "A": {
+      "model": "models/endophalon_learning/95021/staged_cem/A/model.json",
+      "optimizer_checkpoint": "models/endophalon_learning/95021/staged_cem/A/checkpoint.json",
+      "fingerprint": "825833de1e369e535f9c13f625c68b0961e72af2d0701ec8716ee097f8c6000f",
+      "test_accuracy": 0.8893229166666666,
+      "test_accuracy_delta": -0.007552083333333348
+    },
+    "B": {
+      "model": "models/endophalon_learning/95021/staged_cem/B/model.json",
+      "optimizer_checkpoint": "models/endophalon_learning/95021/staged_cem/B/checkpoint.json",
+      "fingerprint": "22ecd89f5869ef686312946c622b1e80fbc53ac16a27f365e0f5574545802577",
+      "test_accuracy": 0.7653645833333333,
+      "test_accuracy_delta": -0.0010416666666666075
+    }
+  },
+  "training_command": [
+    "python",
+    "scripts/compare_endophalon_learning.py",
+    "--config",
+    "configs/endophalon_learning/comparison.json",
+    "--method",
+    "staged_cem",
+    "--seed",
+    "95021",
+    "--output",
+    "outputs/endophalon-learning-handoff"
+  ]
+}

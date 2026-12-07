@@ -9,7 +9,7 @@
 - `CLAUDE.md` — Current context.
 - `CODE_OF_CONDUCT.md` — Code of Conduct.
 - `CONTRIBUTING.md` — Contributing.
-- `GOAL.md` — Endophalon 3 — independent A/B release.
+- `GOAL.md` — Endophalon research closeout.
 - `LICENSE` — Contains LICENSE data.
 - `README.md` — Tele-Neuron Engine.
 - `ipad_lab.html` — Contains ipad lab data.
@@ -20,7 +20,12 @@
 ## `.github/workflows`
 
 - `archive-endophalon.yml` — Contains archive-endophalon data.
+- `endophalon-bleem-followup.yml` — Contains endophalon-bleem-followup data.
+- `endophalon-bleep2-redesign.yml` — Contains endophalon-bleep2-redesign data.
+- `endophalon-bleep2.yml` — Contains endophalon-bleep2 data.
 - `endophalon3-io120.yml` — Contains endophalon3-io120 data.
+- `endophalon5-serial.yml` — Contains endophalon5-serial data.
+- `endophalon5-transitions.yml` — Contains endophalon5-transitions data.
 - `retire-backup-refs.yml` — Contains retire-backup-refs data.
 - `tests.yml` — Contains tests data.
 
@@ -73,6 +78,35 @@
 - `current.json` — Contains current data.
 - `example_program.txt` — Contains example program data.
 
+## `configs/endophalon4`
+
+- `experiment.json` — Contains experiment data.
+
+## `configs/endophalon5`
+
+- `example_program.txt` — Contains example program data.
+- `serial.json` — Contains serial data.
+- `transitions.json` — Contains transitions data.
+
+## `configs/endophalon_bleem`
+
+- `experiment.json` — Contains experiment data.
+- `followup.json` — Contains followup data.
+- `from_scratch.json` — Contains from scratch data.
+
+## `configs/endophalon_bleep2`
+
+- `experiment.json` — Contains experiment data.
+
+## `configs/endophalon_bleep2_redesign`
+
+- `experiment.json` — Contains experiment data.
+
+## `configs/endophalon_learning`
+
+- `comparison.json` — Contains comparison data.
+- `handoff.json` — Contains handoff data.
+
 ## `configs/endophalon_plus`
 
 - `adder2.json` — Stores structured data for adder2.
@@ -95,10 +129,11 @@
 - `endophalon2_pro_ablation.json` — Stores structured data for endophalon2 pro ablation.
 - `endophalon3_development.md` — Endophalon 3 버전 개발기록.
 - `endophalon3_independent_plan.md` — Endophalon 3 — independent A/B 120 generations and tree cleanup.
+- `endophalon_closeout.md` — Endophalon 프로젝트 종료 기록.
 - `endophalon_plus_matrix.json` — Stores structured data for endophalon plus matrix.
 - `endophalon_pro_matrix.json` — Stores structured data for endophalon pro matrix.
 - `experiment_design.md` — Phase 1 Experiment Design.
-- `model_names.md` — Current model names.
+- `model_names.md` — Endophalon model names.
 
 ## `docs/assets`
 
@@ -422,6 +457,71 @@
 - `generation_119.json` — Contains generation 119 data.
 - `generation_120.json` — Contains generation 120 data.
 
+## `docs/endophalon4`
+
+- `A_to_B_confirmation.json` — Contains A to B confirmation data.
+- `A_to_B_confirmation_observations.npz` — Contains A to B confirmation observations data.
+- `A_to_B_history.json` — Contains A to B history data.
+- `A_to_B_test.json` — Contains A to B test data.
+- `A_to_B_test_observations.npz` — Contains A to B test observations data.
+- `B_to_A_confirmation.json` — Contains B to A confirmation data.
+- `B_to_A_confirmation_observations.npz` — Contains B to A confirmation observations data.
+- `B_to_A_history.json` — Contains B to A history data.
+- `B_to_A_test.json` — Contains B to A test data.
+- `B_to_A_test_observations.npz` — Contains B to A test observations data.
+- `audit.json` — Contains audit data.
+- `checkpoint_manifest.json` — Contains checkpoint manifest data.
+- `confirmation.started.json` — Contains confirmation.started data.
+- `design.md` — Endophalon 4 preregistered protocol.
+- `evaluation.json` — Contains evaluation data.
+- `preservation_baseline.json` — Contains preservation baseline data.
+- `previous_goal.md` — Endophalon 3 — independent A/B release.
+- `report.md` — Endophalon 4 — 최종 연구 보고서.
+- `reproduce.md` — Run and inspect Endophalon 4.
+- `results.png` — Contains results data.
+- `verification.json` — Contains verification data.
+
+## `docs/endophalon5`
+
+- `serial_metrics.json` — Contains serial metrics data.
+- `serial_protocol.md` — 통합 Endophalon 5 · 4비트 직렬 연산 실험.
+- `serial_report.md` — 통합 Endophalon 5 · 4비트 직렬 산술 실험 결과.
+- `transitions_metrics.json` — Contains transitions metrics data.
+- `transitions_protocol.md` — 통합 Endophalon 5 · 자리 전이 추가 학습.
+- `transitions_report.md` — 통합 Endophalon 5 · 자리 전이 추가 학습 결과.
+
+## `docs/endophalon_bleem`
+
+- `README.md` — Endophalon Bleem 실험.
+- `followup_metrics.json` — Contains followup metrics data.
+- `followup_protocol.md` — Bleem A/B 통합과 연산 영역 확장 실험.
+- `followup_result.md` — Bleem A/B 통합과 연산 영역 확장 결과.
+- `from_scratch_protocol.md` — Bleem 물리계 초기화 및 공동 학습 프로토콜.
+- `from_scratch_report.md` — Endophalon Bleem 물리계 처음부터 학습.
+- `protocol.md` — Endophalon Bleem 3B 비교 프로토콜.
+- `report.md` — Endophalon Bleem 3B 판독기 비교.
+- `reproduce.md` — Endophalon Bleem 재현.
+
+## `docs/endophalon_bleep2`
+
+- `metrics.json` — Contains metrics data.
+- `protocol.md` — Endophalon Bleem2 학습 프로토콜.
+- `report.md` — Endophalon Bleem2 학습 및 시험 결과.
+
+## `docs/endophalon_bleep2_redesign`
+
+- `metrics.json` — Contains metrics data.
+- `protocol.md` — Endophalon Bleem2 전면 재설계 · 원본 예산 비교.
+- `report.md` — Endophalon Bleem2 전면 재설계 · 원본 예산 학습 결과.
+
+## `docs/endophalon_learning`
+
+- `README.md` — Endophalon 3 A/B 학습법 실험.
+- `preflight.json` — Contains preflight data.
+- `protocol.md` — Endophalon 학습법 비교 프로토콜.
+- `report.md` — Endophalon 최종 학습법 비교 보고서.
+- `reproduce.md` — Endophalon 학습법 비교 재현.
+
 ## `docs/integration`
 
 - `2026-10-31.md` — Endophalon consolidation audit — 2026-10-31.
@@ -430,6 +530,164 @@
 - `original-heads.json` — Stores structured data for original heads.
 - `promax-replay.jsonl` — Contains promax replay data.
 - `xor-replay.txt` — Contains xor replay data.
+
+## `models/endophalon3_software`
+
+- `A.json` — Contains A data.
+- `B.json` — Contains B data.
+- `current.json` — Contains current data.
+
+## `models/endophalon4`
+
+- `.gitignore` — Contains .gitignore data.
+
+## `models/endophalon4/A_to_B`
+
+- `checkpoints.tar.gz` — Contains checkpoints.tar data.
+- `model.json` — Contains model data.
+- `preflight_generation0.json` — Contains preflight generation0 data.
+
+## `models/endophalon4/B_to_A`
+
+- `checkpoints.tar.gz` — Contains checkpoints.tar data.
+- `model.json` — Contains model data.
+
+## `models/endophalon5/serial`
+
+- `base32.json` — Contains base32 data.
+- `base48.json` — Contains base48 data.
+- `modular48.json` — Contains modular48 data.
+
+## `models/endophalon5/transitions`
+
+- `model.json` — Contains model data.
+
+## `models/endophalon_bleem`
+
+- `controls.json` — Contains controls data.
+- `model.json` — Contains model data.
+- `selection.json` — Contains selection data.
+- `test.json` — Contains test data.
+- `test.started.json` — Contains test.started data.
+- `test_observations.json` — Contains test observations data.
+- `test_observations.npz` — Contains test observations data.
+- `train_observations.json` — Contains train observations data.
+- `validation_observations.json` — Contains validation observations data.
+- `validation_observations.npz` — Contains validation observations data.
+- `verification.json` — Contains verification data.
+
+## `models/endophalon_bleem/followup`
+
+- `expanded_nodes144.json` — Contains expanded nodes144 data.
+- `expanded_nodes432.json` — Contains expanded nodes432 data.
+- `unified_published_b_physics.json` — Contains unified published b physics data.
+
+## `models/endophalon_bleem/from_scratch`
+
+- `initial_model.json` — Contains initial model data.
+- `learned_model.json` — Contains learned model data.
+- `physical_search.json` — Contains physical search data.
+- `selected_physical_config.json` — Contains selected physical config data.
+- `selection.json` — Contains selection data.
+- `test.json` — Contains test data.
+- `test.started.json` — Contains test.started data.
+- `verification.json` — Contains verification data.
+
+## `models/endophalon_bleem/from_scratch/baseline_data`
+
+- `test_observations.json` — Contains test observations data.
+- `test_observations.npz` — Contains test observations data.
+- `validation_observations.json` — Contains validation observations data.
+- `validation_observations.npz` — Contains validation observations data.
+
+## `models/endophalon_bleem/from_scratch/initial_data`
+
+- `test_observations.json` — Contains test observations data.
+- `test_observations.npz` — Contains test observations data.
+- `train_observations.json` — Contains train observations data.
+- `validation_observations.json` — Contains validation observations data.
+- `validation_observations.npz` — Contains validation observations data.
+
+## `models/endophalon_bleem/from_scratch/learned_data`
+
+- `test_observations.json` — Contains test observations data.
+- `test_observations.npz` — Contains test observations data.
+- `train_observations.json` — Contains train observations data.
+- `validation_observations.json` — Contains validation observations data.
+- `validation_observations.npz` — Contains validation observations data.
+
+## `models/endophalon_bleep2`
+
+- `absolute.json` — Contains absolute data.
+- `coverage_control.json` — Contains coverage control data.
+- `model.json` — Contains model data.
+- `relative.json` — Contains relative data.
+
+## `models/endophalon_bleep2_redesign`
+
+- `absolute.json` — Contains absolute data.
+- `model.json` — Contains model data.
+- `relative.json` — Contains relative data.
+
+## `models/endophalon_learning`
+
+- `A_test_observations.npz` — Contains A test observations data.
+- `B_test_observations.npz` — Contains B test observations data.
+- `baseline_validation.json` — Contains baseline validation data.
+- `selection.json` — Contains selection data.
+- `test.json` — Contains test data.
+- `test.started.json` — Contains test.started data.
+- `verification.json` — Contains verification data.
+
+## `models/endophalon_learning/95021/cem/A`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95021/cem/B`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95021/random/A`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95021/random/B`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95021/staged_cem/A`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95021/staged_cem/B`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95022/cem/A`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95022/cem/B`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95022/staged_cem/A`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
+
+## `models/endophalon_learning/95022/staged_cem/B`
+
+- `checkpoint.json` — Contains checkpoint data.
+- `model.json` — Contains model data.
 
 ## `models/examples`
 
@@ -523,13 +781,26 @@
 
 - `archive_endophalon.py` — Back up and retire only the six audited Endophalon model branches.
 - `audit_endophalon3_independent.py` — Contains audit endophalon3 independent data.
+- `audit_endophalon4.py` — Contains audit endophalon4 data.
+- `compare_endophalon_learning.py` — Contains compare endophalon learning data.
+- `evaluate_endophalon4.py` — Contains evaluate endophalon4 data.
+- `evaluate_endophalon_bleem_followup.py` — Contains evaluate endophalon bleem followup data.
+- `evaluate_endophalon_bleem_from_scratch.py` — Contains evaluate endophalon bleem from scratch data.
 - `filetree_index.py` — Contains filetree index data.
+- `finish_endophalon_learning.py` — Contains finish endophalon learning data.
 - `replay_promax.py` — Re-evaluate published ProMax readouts on their original held-out streams.
 - `retire_backup_refs.py` — Contains retire backup refs data.
 - `retire_endophalon3_experiments.py` — Contains retire endophalon3 experiments data.
 - `smoke_models.py` — Execute each available model CLI using bounded, temporary smoke configs.
 - `train_endophalon3_independent.py` — Contains train endophalon3 independent data.
 - `train_endophalon3_io.py` — Contains train endophalon3 io data.
+- `train_endophalon4.py` — Contains train endophalon4 data.
+- `train_endophalon5.py` — Contains train endophalon5 data.
+- `train_endophalon5_transitions.py` — Contains train endophalon5 transitions data.
+- `train_endophalon_bleem.py` — Contains train endophalon bleem data.
+- `train_endophalon_bleem_from_scratch.py` — Contains train endophalon bleem from scratch data.
+- `train_endophalon_bleep2.py` — Contains train endophalon bleep2 data.
+- `train_endophalon_bleep2_redesign.py` — Contains train endophalon bleep2 redesign data.
 - `verify_backup_consolidation.py` — Contains verify backup consolidation data.
 
 ## `src/tele_neuron`
@@ -611,6 +882,57 @@
 - `theta.py` — Contains theta data.
 - `training.py` — Contains training data.
 
+## `src/tele_neuron/endophalon4`
+
+- `__init__.py` — Contains   init   data.
+- `evaluation.py` — Contains evaluation data.
+- `experiment.py` — Contains experiment data.
+- `runtime.py` — Contains runtime data.
+- `training.py` — Contains training data.
+
+## `src/tele_neuron/endophalon5`
+
+- `__init__.py` — Contains   init   data.
+- `__main__.py` — Contains   main   data.
+- `experiment.py` — Contains experiment data.
+- `head.py` — Contains head data.
+- `isa.py` — Contains isa data.
+- `physical.py` — Contains physical data.
+- `runtime.py` — Contains runtime data.
+- `transitions.py` — Contains transitions data.
+
+## `src/tele_neuron/endophalon_bleem`
+
+- `__init__.py` — Contains   init   data.
+- `__main__.py` — Contains   main   data.
+- `experiment.py` — Contains experiment data.
+- `readout.py` — Contains readout data.
+- `runtime.py` — Contains runtime data.
+- `training.py` — Contains training data.
+
+## `src/tele_neuron/endophalon_bleem_followup`
+
+- `__init__.py` — Contains   init   data.
+- `experiment.py` — Contains experiment data.
+- `runtime.py` — Contains runtime data.
+
+## `src/tele_neuron/endophalon_bleep2`
+
+- `__init__.py` — Contains   init   data.
+- `__main__.py` — Contains   main   data.
+- `experiment.py` — Contains experiment data.
+- `head.py` — Contains head data.
+- `physical.py` — Contains physical data.
+- `runtime.py` — Contains runtime data.
+
+## `src/tele_neuron/endophalon_bleep2_redesign`
+
+- `__init__.py` — Contains   init   data.
+- `__main__.py` — Contains   main   data.
+- `head.py` — Contains head data.
+- `physical.py` — Contains physical data.
+- `runtime.py` — Contains runtime data.
+
 ## `src/tele_neuron/endophalon_plus`
 
 - `__init__.py` — Teleneuron-Endophalon-Plus: preset-routed reservoir on the Plus physics base.
@@ -663,6 +985,14 @@
 - `test_endophalon3_independent.py` — Contains test endophalon3 independent data.
 - `test_endophalon3_retirement.py` — Contains test endophalon3 retirement data.
 - `test_endophalon3_software.py` — Contains test endophalon3 software data.
+- `test_endophalon4.py` — Contains test endophalon4 data.
+- `test_endophalon5.py` — Contains test endophalon5 data.
+- `test_endophalon_bleem.py` — Contains test endophalon bleem data.
+- `test_endophalon_bleem_followup.py` — Contains test endophalon bleem followup data.
+- `test_endophalon_bleep2_head.py` — Contains test endophalon bleep2 head data.
+- `test_endophalon_bleep2_physical.py` — Contains test endophalon bleep2 physical data.
+- `test_endophalon_bleep2_redesign.py` — Contains test endophalon bleep2 redesign data.
+- `test_endophalon_bleep2_runtime.py` — Contains test endophalon bleep2 runtime data.
 - `test_endophalon_plus.py` — Provides the _tiny_payload function.
 - `test_endophalon_pro.py` — Provides the _tiny_payload function.
 - `test_learner.py` — Provides the test_algorithm_files_are_discoverable function.

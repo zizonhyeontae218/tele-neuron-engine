@@ -1,0 +1,17 @@
+{
+  "source_model": "models/endophalon_bleep2_redesign/model.json",
+  "variants": {"base32": ["woven_bridge", 32], "base48": ["woven_bridge", 48], "modular48": ["modular", 48]},
+  "splits": {
+    "train": {"mixed": [100000, 224], "extended": [100500, 128]},
+    "validation": {"mixed": [101000, 48], "extended": [101100, 32], "A": [101200, 16], "B": [101300, 16]},
+    "test": {"mixed": [102000, 128], "extended": [102500, 64], "A": [102700, 32], "B": [102800, 32]}
+  },
+  "intervention": {"first_stream": 103000, "streams_per_pair": 24, "prefix_events": 24},
+  "pair_seed": 98500,
+  "workers": 2,
+  "streams_per_job": 12,
+  "learning": {"epochs": 100, "seeds": [98501, 98502], "batch": 256,
+               "learning_rate": 0.001, "l2": 0.00001, "context_dropout": 0.08},
+  "logic_drop_limit": 0.03,
+  "exact_word_target": 0.99
+}

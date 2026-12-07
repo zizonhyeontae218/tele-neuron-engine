@@ -1,0 +1,18 @@
+{
+  "source_model": "models/endophalon_bleep2_redesign/model.json",
+  "serial_model": "models/endophalon5/serial/base48.json",
+  "splits": {
+    "train": {"mixed": [150000, 576]},
+    "validation": {"mixed": [151000, 96], "extended": [151200, 48], "A": [151300, 32], "B": [151400, 32]},
+    "test": {"mixed": [152000, 256], "extended": [152500, 64], "A": [152700, 48], "B": [152800, 48]}
+  },
+  "intervention": {"first_stream": 153000, "streams_per_pair": 48, "prefix_events": 24},
+  "confirmation": {"first_stream": 154000, "programs_per_op": 256},
+  "pair_seed": 98500,
+  "workers": 2,
+  "streams_per_job": 24,
+  "learning": {"epochs": 80, "seeds": [51501, 51502], "batch": 256,
+               "learning_rate": 0.001, "l2": 0.000003, "context_dropout": 0.00},
+  "logic_drop_limit": 0.03,
+  "exact_word_target": 0.99
+}

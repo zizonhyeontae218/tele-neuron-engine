@@ -1,7 +1,17 @@
-# Endophalon 3 — independent A/B release
+# Endophalon research closeout
 
-A/B each completed 120 generations and passed saved-model audits. Current models are models/examples/endophalon3_software/A.json, B.json and current.json. Separate states/clocks/RNG and local histories, explicit predicted-bit software registers. Old 3 variants/artifacts removed from active tree; experiment results only in docs/endophalon3_development.md. No history rewrite or unrelated branch changes.
+The Endophalon research phase is complete. Endophalon 5 is the final model on
+`master`. It combines existing logic and memory operations with unsigned
+4-bit serial addition and subtraction on one 432-node spring reservoir.
 
-Confirmation: A 89.17% (gate False), B 76.61% (gate False). Budget completion is separate from accuracy success. No further training was started.
+The final held-out run scored 1,390/1,390 addition and 1,380/1,380 subtraction
+words, including their final carry or borrow. On separate logic-only streams,
+A and B matched the Bleem2 reference with 99.83% and 99.13% accuracy. The
+full input-pair sweep included one addition error. Logic in programs that
+mixed arithmetic and logic scored 95.36%. The arithmetic verdict covers 4 bits.
 
-Both overall user targets (A >=90%, B >=80%) and the strict overall90/all-ops85 gates were missed. A recall2 and B parity3w/xor_mem remain weak. Original Actions postprocessing failed; unchanged trained artifacts were verified and recovered without retraining. Details: docs/endophalon3_development.md.
+Use the [final checkpoint and replay](reproduction/README.md),
+[project history](docs/endophalon_closeout.md), and
+[final evaluation](docs/endophalon5/transitions_report.md). Earlier phases,
+including the Endophalon 4 coupling search, retain their own protocols and
+evidence under `docs/`.

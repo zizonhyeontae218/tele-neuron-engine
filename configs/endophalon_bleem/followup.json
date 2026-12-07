@@ -1,0 +1,124 @@
+{
+  "baselines": {
+    "A": "models/endophalon3_software/A.json",
+    "B": "models/endophalon3_software/B.json"
+  },
+  "unified_sources": {
+    "published_b_physics": "models/endophalon_bleem/model.json",
+    "scratch_physics": "models/endophalon_bleem/from_scratch/learned_model.json"
+  },
+  "splits": {
+    "unified_validation": {
+      "legacy": [
+        86000,
+        48
+      ],
+      "A": [
+        86200,
+        24
+      ],
+      "B": [
+        86224,
+        24
+      ]
+    },
+    "unified_test": {
+      "legacy": [
+        86100,
+        96
+      ],
+      "A": [
+        86300,
+        32
+      ],
+      "B": [
+        86332,
+        32
+      ]
+    },
+    "expanded_train": {
+      "extended": [
+        86400,
+        256
+      ],
+      "legacy": [
+        86700,
+        128
+      ]
+    },
+    "expanded_validation": {
+      "extended": [
+        86900,
+        48
+      ],
+      "legacy": [
+        87000,
+        48
+      ],
+      "A": [
+        87050,
+        24
+      ],
+      "B": [
+        87074,
+        24
+      ]
+    },
+    "expanded_test": {
+      "extended": [
+        87200,
+        128
+      ],
+      "legacy": [
+        87400,
+        96
+      ],
+      "A": [
+        87500,
+        32
+      ],
+      "B": [
+        87532,
+        32
+      ]
+    }
+  },
+  "lattices": {
+    "nodes144": [
+      6,
+      6,
+      4
+    ],
+    "nodes432": [
+      9,
+      8,
+      6
+    ]
+  },
+  "new_opcode_point": [
+    0.68,
+    0.62,
+    0.5
+  ],
+  "readout": {
+    "hidden": [
+      64,
+      64
+    ],
+    "epochs": 100,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "seed": [
+      98201,
+      98202
+    ]
+  },
+  "workers": 2,
+  "streams_per_job": 16,
+  "max_accuracy_drop": 0.03,
+  "memory_ops": [
+    "recall2",
+    "xor_mem",
+    "parity3w"
+  ]
+}

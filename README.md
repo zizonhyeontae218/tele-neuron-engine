@@ -6,12 +6,15 @@
 
 Tele-Neuron Engine is a single-PC research project on physical reservoir computing. It uses Python and NumPy simulations to test whether simple physical systems can compute logic and remember earlier inputs.
 
+**Endophalon research is complete.** The final result on `master` is **Endophalon 5**. Its shared spring reservoir runs the 16 existing logic and memory operations and unsigned 4-bit serial addition and subtraction. Both arithmetic tests reached 100% on the held-out mixed streams. Logic-only A/B scores matched the Bleem2 reference. [Model timeline and closeout (한국어)](docs/endophalon_closeout.md) · [Final evaluation](docs/endophalon5/transitions_report.md)
+
 ## How the project developed
 
 1. **Particle simulator.** Encode input bits as forces on particles in a 3D box. Advance the simulation for a fixed number of steps, then count particles in a readout zone. Seed search produced the first XOR model.
 2. **Train the readout and the physics.** Fit a linear readout on a fixed reservoir, then compare physics presets and search for physical parameters that work with fewer readout features.
 3. **Keep the reservoir running.** Feed pulses into a single state without resetting it. Replace collisions with a spring network and test recall, irregular input timing, and operation selection.
-4. **Connect independent reservoirs.** Endophalon 3 passes predicted bits between A and B through software registers. Endophalon 4 tests physical coupling and delayed recall on a separate branch.
+4. **Connect independent reservoirs.** Endophalon 3 passes predicted bits between A and B through software registers. Endophalon 4 measured directional physical coupling, its short recall horizon, and the cost to existing operations.
+5. **Share physical state.** Bleem tested a readout of changes in physical observations. Bleem2 combined those changes with current observations on a 432-node reservoir using 32 zones. Endophalon 5 added a 48-zone digit-transition readout and uses the previous predicted carry or borrow to select the next transition.
 
 ## Models on master
 
@@ -25,12 +28,15 @@ Tele-Neuron Engine is a single-PC research project on physical reservoir computi
 | [Endophalon 2 Pro](models/examples/endophalon2_pro) | A nonlinear spring reservoir tested with regular and irregular input timing. | [Guide](reproduction/endophalon2_pro/README.md) |
 | [Endophalon 2 ProMax8 / ProMax16](models/examples/endophalon2_promax) | One readout handles multiple operations chosen by an input opcode. The variants use 8 or 16 readout zones. | [Guide](reproduction/endophalon2_promax/README.md) |
 | [Endophalon 3](models/examples/endophalon3_software) | Independent A/B reservoirs with their own state and clocks, wired through predicted-output registers. | [Guide](reproduction/endophalon3_software/README.md) |
+| [Endophalon 4](models/endophalon4) | Directional physical coupling and delayed recall. | [Report](docs/endophalon4/report.md) |
+| [Endophalon Bleem](models/endophalon_bleem) | Change-based MLP and shared A/B experiments. | [Records](docs/endophalon_bleem/README.md) |
+| [Endophalon Bleem2](models/endophalon_bleep2_redesign) | Current and relative observations from a shared 432-node reservoir. | [Redesign report](docs/endophalon_bleep2_redesign/report.md) |
+| [Endophalon 5](models/endophalon5/transitions/model.json) | Final shared model with logic, memory, and 4-bit serial arithmetic. | [Final evaluation](docs/endophalon5/transitions_report.md) |
 
 ## Separate research branches
 
 | Project | What it tests |
 | --- | --- |
-| [Endophalon 4](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/endophalon3) | Directional physical coupling between A and B and delayed recall from the receiving reservoir. |
 | [Roop](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/Roop) | A Reconfigurable Loop language model with a shared Transformer, token-specific low-rank updates, and Titans memory. |
 | [DynaMath](https://github.com/zizonhyeontae218/tele-neuron-engine/tree/DynaMath) | Recurrent models driven by mathematical formulas, tested on text and dialogue tasks. |
 
@@ -40,6 +46,7 @@ From the repository root with Python 3.11 or newer:
 
 ```bash
 python -m pip install -e . -r requirements.txt
+python -m tele_neuron.endophalon5 --model models/endophalon5/transitions/model.json --program configs/endophalon5/example_program.txt
 python -m tele_neuron.experiment --config configs/xor_first_model.json
 python scripts/smoke_models.py
 ```

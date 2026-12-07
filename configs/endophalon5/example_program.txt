@@ -1,0 +1,6 @@
+A xor 1 0
+ADD 7 1
+SUB 8 1
+ADD 15 1
+SUB 0 1
+B parity3w 1 0
