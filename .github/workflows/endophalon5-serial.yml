@@ -1,0 +1,85 @@
+name: Endophalon 5 serial arithmetic
+
+on:
+  push:
+    branches: [endophalon3]
+    paths:
+      - .github/workflows/endophalon5-serial.yml
+      - configs/endophalon5/**
+      - src/tele_neuron/endophalon5/**
+      - scripts/train_endophalon5.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: endophalon5-serial-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+
+jobs:
+  train:
+    if: github.ref == 'refs/heads/endophalon3'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [woven_bridge, modular]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e . -r requirements.txt numpy==2.3.5
+      - name: Check word traces, physical equivalence and restart
+        run: python -m pytest -q tests/test_endophalon5.py
+      - name: Observe and fit the shared reservoir
+        env:
+          PROFILE: ${{ matrix.profile }}
+        run: python -u scripts/train_endophalon5.py train --profile "$PROFILE" --output "$RUNNER_TEMP/$PROFILE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: endophalon5-serial-${{ matrix.profile }}
+          path: ${{ runner.temp }}/${{ matrix.profile }}/
+          retention-days: 90
+          overwrite: true
+          if-no-files-found: error
+
+  compare:
+    needs: train
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e . -r requirements.txt numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: "endophalon5-serial-*"
+          path: ${{ runner.temp }}/download
+      - name: Freeze choice and test word accuracy and physical memory
+        shell: bash
+        run: |
+          mkdir "$RUNNER_TEMP/runs"
+          for profile in woven_bridge modular; do
+            mv "$RUNNER_TEMP/download/endophalon5-serial-$profile" "$RUNNER_TEMP/runs/$profile"
+          done
+          out="$RUNNER_TEMP/comparison"
+          python -u scripts/train_endophalon5.py test --runs "$RUNNER_TEMP/runs" --output "$out"
+          cat "$out/summary.md" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: endophalon5-serial-comparison
+          path: ${{ runner.temp }}/comparison/
+          retention-days: 90
+          overwrite: true
+          if-no-files-found: warn

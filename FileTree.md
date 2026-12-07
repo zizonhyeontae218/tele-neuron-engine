@@ -25,6 +25,7 @@
 - `endophalon-bleep2.yml` — Contains endophalon-bleep2 data.
 - `endophalon3-independent.yml` — Contains endophalon3-independent data.
 - `endophalon3-io120.yml` — Contains endophalon3-io120 data.
+- `endophalon5-serial.yml` — Contains endophalon5-serial data.
 - `retire-backup-refs.yml` — Contains retire-backup-refs data.
 - `tests.yml` — Contains tests data.
 
@@ -80,6 +81,10 @@
 ## `configs/endophalon4`
 
 - `experiment.json` — Contains experiment data.
+
+## `configs/endophalon5`
+
+- `serial.json` — Contains serial data.
 
 ## `configs/endophalon_bleem`
 
@@ -478,6 +483,10 @@
 - `results.png` — Contains results data.
 - `verification.json` — Contains verification data.
 
+## `docs/endophalon5`
+
+- `serial_protocol.md` — 통합 Endophalon 5 · 4비트 직렬 연산 실험.
+
 ## `docs/endophalon_bleem`
 
 - `README.md` — Endophalon Bleem 실험.
@@ -736,6 +745,7 @@
 - `train_endophalon3_independent.py` — Contains train endophalon3 independent data.
 - `train_endophalon3_io.py` — Contains train endophalon3 io data.
 - `train_endophalon4.py` — Contains train endophalon4 data.
+- `train_endophalon5.py` — Contains train endophalon5 data.
 - `train_endophalon_bleem.py` — Contains train endophalon bleem data.
 - `train_endophalon_bleem_from_scratch.py` — Contains train endophalon bleem from scratch data.
 - `train_endophalon_bleep2.py` — Contains train endophalon bleep2 data.
@@ -829,6 +839,16 @@
 - `runtime.py` — Contains runtime data.
 - `training.py` — Contains training data.
 
+## `src/tele_neuron/endophalon5`
+
+- `__init__.py` — Contains   init   data.
+- `__main__.py` — Contains   main   data.
+- `experiment.py` — Contains experiment data.
+- `head.py` — Contains head data.
+- `isa.py` — Contains isa data.
+- `physical.py` — Contains physical data.
+- `runtime.py` — Contains runtime data.
+
 ## `src/tele_neuron/endophalon_bleem`
 
 - `__init__.py` — Contains   init   data.
@@ -914,6 +934,7 @@
 - `test_endophalon3_retirement.py` — Contains test endophalon3 retirement data.
 - `test_endophalon3_software.py` — Contains test endophalon3 software data.
 - `test_endophalon4.py` — Contains test endophalon4 data.
+- `test_endophalon5.py` — Contains test endophalon5 data.
 - `test_endophalon_bleem.py` — Contains test endophalon bleem data.
 - `test_endophalon_bleem_followup.py` — Contains test endophalon bleem followup data.
 - `test_endophalon_bleep2_head.py` — Contains test endophalon bleep2 head data.
