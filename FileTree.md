@@ -26,6 +26,7 @@
 - `endophalon3-independent.yml` — Contains endophalon3-independent data.
 - `endophalon3-io120.yml` — Contains endophalon3-io120 data.
 - `endophalon5-serial.yml` — Contains endophalon5-serial data.
+- `endophalon5-transitions.yml` — Contains endophalon5-transitions data.
 - `retire-backup-refs.yml` — Contains retire-backup-refs data.
 - `tests.yml` — Contains tests data.
 
@@ -85,6 +86,7 @@
 ## `configs/endophalon5`
 
 - `serial.json` — Contains serial data.
+- `transitions.json` — Contains transitions data.
 
 ## `configs/endophalon_bleem`
 
@@ -488,6 +490,7 @@
 - `serial_metrics.json` — Contains serial metrics data.
 - `serial_protocol.md` — 통합 Endophalon 5 · 4비트 직렬 연산 실험.
 - `serial_report.md` — 통합 Endophalon 5 · 4비트 직렬 산술 실험 결과.
+- `transitions_protocol.md` — 통합 Endophalon 5 · 자리 전이 추가 학습.
 
 ## `docs/endophalon_bleem`
 
@@ -754,6 +757,7 @@
 - `train_endophalon3_io.py` — Contains train endophalon3 io data.
 - `train_endophalon4.py` — Contains train endophalon4 data.
 - `train_endophalon5.py` — Contains train endophalon5 data.
+- `train_endophalon5_transitions.py` — Contains train endophalon5 transitions data.
 - `train_endophalon_bleem.py` — Contains train endophalon bleem data.
 - `train_endophalon_bleem_from_scratch.py` — Contains train endophalon bleem from scratch data.
 - `train_endophalon_bleep2.py` — Contains train endophalon bleep2 data.
@@ -856,6 +860,7 @@
 - `isa.py` — Contains isa data.
 - `physical.py` — Contains physical data.
 - `runtime.py` — Contains runtime data.
+- `transitions.py` — Contains transitions data.
 
 ## `src/tele_neuron/endophalon_bleem`
 

@@ -5,14 +5,16 @@ import numpy as np
 from tele_neuron.endophalon_bleem.readout import probabilities
 
 
-def shapes(zones):
+def shapes(zones, outputs=2):
     # Narrow the 48-zone fusion layer to keep parameter count within 0.6%.
     fusion = {32: 64, 48: 54}[zones]
     return {"delta": (zones, 64), "offset": (64,), "current": (zones, 64), "join": (192, fusion),
-            "join_bias": (fusion,), "output": (fusion, 2), "skip": (64, 2), "bias": (2,)}
+            "join_bias": (fusion,), "output": (fusion, outputs), "skip": (64, outputs), "bias": (outputs,)}
 
 
 class ArithmeticHead:
+    outputs = 2
+
     def __init__(self, moments, parameters):
         self.moments = tuple(np.asarray(value, dtype=np.float64) for value in moments)
         self.zones = self.moments[0].size
@@ -21,7 +23,7 @@ class ArithmeticHead:
                 or any(np.any(self.moments[i] <= 0) for i in (1, 3))):
             raise ValueError("Invalid observation normalization")
         self.parameters = {name: np.asarray(value, dtype=np.float64) for name, value in parameters.items()}
-        required = shapes(self.zones)
+        required = shapes(self.zones, self.outputs)
         if self.parameters.keys() != required.keys() or any(
             v.shape != required[k] or not np.isfinite(v).all() for k, v in self.parameters.items()
         ):
@@ -53,14 +55,14 @@ class ArithmeticHead:
         return cls(p["moments"], p["parameters"])
 
 
-def initialize(delta, current, rng):
+def initialize(delta, current, rng, head_type=ArithmeticHead):
     moments = []
     for observation in (delta, current):
         scale = observation.std(axis=0)
         moments.extend((observation.mean(axis=0), np.where(scale > 1e-12, scale, 1.)))
     params = {name: (rng.standard_normal(s) / np.sqrt(s[0]) if len(s) == 2 else np.zeros(s))
-              for name, s in shapes(delta.shape[1]).items()}
-    return ArithmeticHead(moments, params)
+              for name, s in shapes(delta.shape[1], head_type.outputs).items()}
+    return head_type(moments, params)
 
 
 def gradients(head, delta, current, labels, weights):
@@ -76,9 +78,9 @@ def gradients(head, delta, current, labels, weights):
             "output": z.T @ error, "skip": r.T @ error, "bias": error.sum(axis=0)}
 
 
-def fit_epochs(delta, current, labels, weights, settings, seed):
+def fit_epochs(delta, current, labels, weights, settings, seed, *, initial=None):
     rng = np.random.default_rng(seed)
-    head = initialize(delta, current, rng)
+    head = initialize(delta, current, rng) if initial is None else initial
     delta, current = head.normalize(delta, current)
     first = {key: np.zeros_like(value) for key, value in head.parameters.items()}
     second = {key: np.zeros_like(value) for key, value in head.parameters.items()}

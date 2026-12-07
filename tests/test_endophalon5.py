@@ -5,9 +5,10 @@ import numpy as np
 from tele_neuron.endophalon_bleep2_redesign.runtime import RedesignModel
 from tele_neuron.endophalon5.experiment import PROBES, program, score, split_pairs
 from tele_neuron.endophalon5.head import gradients, initialize
-from tele_neuron.endophalon5.isa import Command, word_steps, word_targets
+from tele_neuron.endophalon5.isa import ADD, START, SUB, Command, word_steps, word_targets
 from tele_neuron.endophalon5.physical import PhysicalSession, Reservoir
 from tele_neuron.endophalon5.runtime import Interpreter, Model
+from tele_neuron.endophalon5.transitions import TransitionHead, TransitionModel, rollout
 
 
 def source():
@@ -94,4 +95,39 @@ def test_masked_gradient_and_shared_clock_restore(tmp_path):
     restored = Interpreter.restore(live.model, json.loads(json.dumps(live.snapshot())))
     a, b = live.step([Command("B", "sub_bit", 0, 0)])[0], restored.step([Command("B", "sub_bit", 0, 0)])[0]
     assert (a.score, a.flag_score) == (b.score, b.flag_score)
+    assert live.snapshot() == restored.snapshot()
+
+
+def test_transition_rollout_uses_only_preceding_predicted_flag_and_resets_per_stream():
+    ops = np.array([[START, ADD, ADD, START, ADD], [START, SUB, 0, SUB, SUB]])
+    tables = np.broadcast_to([0.1, 0.9, 0.9, 0.9], (*ops.shape, 4))
+    scores = rollout(ops, np.full(ops.shape, .7), tables)
+    np.testing.assert_array_equal(scores[..., 0] >= .5,
+                                  [[0, 0, 1, 0, 0], [0, 0, 1, 0, 1]])
+    np.testing.assert_array_equal(scores[..., 1] >= .5,
+                                  [[0, 1, 1, 0, 1], [0, 1, 0, 1, 1]])
+
+
+def test_transition_model_load_and_resume_with_nonzero_state(tmp_path):
+    source_model = RedesignModel.load("models/endophalon_bleep2_redesign/model.json")
+    previous = Model.load("models/endophalon5/serial/base48.json")
+    head = TransitionHead.warm_start(previous.head)
+    for key in ("output", "skip", "bias"):
+        head.parameters[key][:] = 0.
+    head.parameters["bias"][:] = [-1., 1., 1., 1.]
+    model = TransitionModel(previous.reservoir, head, {}, source_model.head, source_model.mode)
+    path = tmp_path / "transition.json"
+    path.write_text(json.dumps(model.to_payload()))
+    loaded = Model.load(path)
+    assert isinstance(loaded, TransitionModel) and loaded.fingerprint == model.fingerprint
+    live = loaded.session()
+    steps = word_steps("add", 7, 1, 4)
+    live.step(steps[:1])
+    assert live.step(steps[1:2])[0].flag == 1
+    snap = json.loads(json.dumps(live.snapshot()))
+    restored = type(live).restore(loaded, snap)
+    assert snap["incoming"] == [True]
+    for step in steps[2:]:
+        actual, resumed = live.step([step])[0], restored.step([step])[0]
+        assert actual.score == resumed.score and actual.bit == 1
     assert live.snapshot() == restored.snapshot()

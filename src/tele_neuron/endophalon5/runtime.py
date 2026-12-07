@@ -48,6 +48,10 @@ class Model:
     @classmethod
     def load(cls, path):
         data = json.loads(Path(path).read_text())
+        if data["schema"] == "endophalon5-transitions/v1":
+            from .transitions import TransitionModel
+
+            return TransitionModel.from_payload(data)
         if data["schema"] != "endophalon5-serial/v1":
             raise ValueError("Incompatible Endophalon 5 checkpoint")
         reservoir = Reservoir(**data["reservoir"])
@@ -69,6 +73,9 @@ class Interpreter:
         rows = self.physical.step(commands)
         current = np.stack([row.features for row in rows])
         scores = self.model.head.scores(difference(current, self.previous), current)
+        return self._predictions(rows, current, scores)
+
+    def _predictions(self, rows, current, scores):
         if not np.isfinite(scores).all():
             self.physical.failed = True
             raise FloatingPointError("Non-finite Endophalon 5 readout")

@@ -187,7 +187,7 @@ def intervention(model, config):
             a_steps, b_steps = [word_steps(op, a, b, 4) for a, b in alternatives]
             assert a_steps[-1] == b_steps[-1] and a_steps[2:] == b_steps[2:]
             for steps in (a_steps, b_steps):
-                branch = Interpreter.restore(model, snapshot)
+                branch = type(shared).restore(model, snapshot)
                 for command in steps:
                     observed = branch.step([command]*count)
                 truth.append(word_targets(steps)[-1, :2].tolist())
