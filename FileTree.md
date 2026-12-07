@@ -498,7 +498,9 @@
 
 ## `docs/endophalon_bleep2_redesign`
 
+- `metrics.json` — Contains metrics data.
 - `protocol.md` — Endophalon Bleep2 전면 재설계 · 원본 예산 비교.
+- `report.md` — Endophalon Bleep2 전면 재설계 · 원본 예산 학습 결과.
 
 ## `docs/endophalon_learning`
 
@@ -628,6 +630,12 @@
 
 - `absolute.json` — Contains absolute data.
 - `coverage_control.json` — Contains coverage control data.
+- `model.json` — Contains model data.
+- `relative.json` — Contains relative data.
+
+## `models/endophalon_bleep2_redesign`
+
+- `absolute.json` — Contains absolute data.
 - `model.json` — Contains model data.
 - `relative.json` — Contains relative data.
 

@@ -1,0 +1,3599 @@
+{
+  "actions": "https://github.com/zizonhyeontae218/tele-neuron-engine/actions/runs/47720830577",
+  "artifacts": [
+    {
+      "digest": "sha256:1bc6328aff42e639175746a5897d5c41944537ddabd13f139aa3d8cc3c2f2232",
+      "expired": false,
+      "id": 16017542301,
+      "name": "bleep2-redesign-woven_bridge",
+      "size_in_bytes": 718858
+    },
+    {
+      "digest": "sha256:9d25fa017b8a4d01d5ffc19d24d99ea2ac0adb064bb209f501cfb24f855669bc",
+      "expired": false,
+      "id": 16017142371,
+      "name": "bleep2-redesign-isolated_banks",
+      "size_in_bytes": 723049
+    },
+    {
+      "digest": "sha256:c407f7b31a7b91546622d9cc06064883312a2f009f391e16114360d755f7331a",
+      "expired": false,
+      "id": 16017102752,
+      "name": "bleep2-redesign-comparison",
+      "size_in_bytes": 12183926
+    },
+    {
+      "digest": "sha256:437b48de9971b1d471c65b8afaeaf2e040e013040139eae8debb34f87ccf7e6f",
+      "expired": false,
+      "id": 16016613583,
+      "name": "bleep2-redesign-wide_interface",
+      "size_in_bytes": 222166
+    }
+  ],
+  "selection": {
+    "revision": "8cfce3710806bece82ab2268c518428b74e1ec90",
+    "config_sha256": "b8d039d80aa0a6270a705015b0c37a78520d67a2c9e36d0da5743623849a3550",
+    "action_run": "47720830577",
+    "action_attempt": "1",
+    "profile": "woven_bridge",
+    "validation": {
+      "woven_bridge": {
+        "revision": "8cfce3710806bece82ab2268c518428b74e1ec90",
+        "config_sha256": "b8d039d80aa0a6270a705015b0c37a78520d67a2c9e36d0da5743623849a3550",
+        "action_run": "47720830577",
+        "action_attempt": "1",
+        "profile": "woven_bridge",
+        "physical_source": "d971c3123ebcda7d4352e1aaf6cdf21b246f040cf3c6f6210b609d2c520ab2ae",
+        "legacy": {
+          "A": {
+            "accuracy": 0.8951388888888889,
+            "mse": 0.096348447357778,
+            "memory": 0.7578347578347578,
+            "per_op": {
+              "xor": {
+                "n": 395,
+                "accuracy": 0.9746835443037974
+              },
+              "recall1": {
+                "n": 361,
+                "accuracy": 0.9473684210526315
+              },
+              "recall2": {
+                "n": 351,
+                "accuracy": 0.7578347578347578
+              },
+              "xor_mem": {
+                "n": 333,
+                "accuracy": 0.8888888888888888
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1440,
+              "accuracy": 0.8951388888888889
+            },
+            "per_level": {
+              "A": {
+                "n": 1440,
+                "accuracy": 0.8951388888888889
+              }
+            }
+          },
+          "B": {
+            "accuracy": 0.7430555555555556,
+            "mse": 0.17166940154260887,
+            "memory": 0.554093567251462,
+            "per_op": {
+              "xor": {
+                "n": 194,
+                "accuracy": 0.7989690721649485
+              },
+              "recall1": {
+                "n": 170,
+                "accuracy": 0.6470588235294118
+              },
+              "recall2": {
+                "n": 190,
+                "accuracy": 0.6578947368421053
+              },
+              "xor_mem": {
+                "n": 192,
+                "accuracy": 0.6145833333333334
+              },
+              "and": {
+                "n": 178,
+                "accuracy": 0.9606741573033708
+              },
+              "or": {
+                "n": 153,
+                "accuracy": 0.9411764705882353
+              },
+              "parity3w": {
+                "n": 171,
+                "accuracy": 0.4502923976608187
+              },
+              "and_mem": {
+                "n": 192,
+                "accuracy": 0.8854166666666666
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1440,
+              "accuracy": 0.7430555555555556
+            },
+            "per_level": {
+              "B": {
+                "n": 1440,
+                "accuracy": 0.7430555555555556
+              }
+            }
+          }
+        },
+        "models": {
+          "fused": {
+            "seed": 98301,
+            "epoch": 67,
+            "scores": {
+              "extended": {
+                "accuracy": 0.990625,
+                "mse": 0.00862843733224913,
+                "memory": 0.9851721676094239,
+                "per_op": {
+                  "xor": {
+                    "n": 130,
+                    "accuracy": 1.0
+                  },
+                  "recall1": {
+                    "n": 107,
+                    "accuracy": 0.9813084112149533
+                  },
+                  "recall2": {
+                    "n": 112,
+                    "accuracy": 1.0
+                  },
+                  "xor_mem": {
+                    "n": 124,
+                    "accuracy": 1.0
+                  },
+                  "and": {
+                    "n": 115,
+                    "accuracy": 1.0
+                  },
+                  "or": {
+                    "n": 141,
+                    "accuracy": 1.0
+                  },
+                  "parity3w": {
+                    "n": 139,
+                    "accuracy": 0.9784172661870504
+                  },
+                  "and_mem": {
+                    "n": 128,
+                    "accuracy": 1.0
+                  },
+                  "nand": {
+                    "n": 101,
+                    "accuracy": 1.0
+                  },
+                  "nor": {
+                    "n": 95,
+                    "accuracy": 1.0
+                  },
+                  "xnor": {
+                    "n": 121,
+                    "accuracy": 1.0
+                  },
+                  "implies": {
+                    "n": 115,
+                    "accuracy": 0.991304347826087
+                  },
+                  "copy_a": {
+                    "n": 113,
+                    "accuracy": 0.9823008849557522
+                  },
+                  "recall_b1": {
+                    "n": 135,
+                    "accuracy": 0.9629629629629629
+                  },
+                  "recall_b2": {
+                    "n": 131,
+                    "accuracy": 0.9770992366412213
+                  },
+                  "xor_cross": {
+                    "n": 113,
+                    "accuracy": 0.9823008849557522
+                  }
+                },
+                "new_ops": {
+                  "n": 924,
+                  "accuracy": 0.9859307359307359
+                },
+                "legacy_ops": {
+                  "n": 996,
+                  "accuracy": 0.9949799196787149
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1920,
+                    "accuracy": 0.990625
+                  }
+                }
+              },
+              "legacy": {
+                "accuracy": 0.9958333333333333,
+                "mse": 0.0029426659377807746,
+                "memory": 0.9862155388471178,
+                "per_op": {
+                  "xor": {
+                    "n": 275,
+                    "accuracy": 0.9963636363636363
+                  },
+                  "recall1": {
+                    "n": 269,
+                    "accuracy": 1.0
+                  },
+                  "recall2": {
+                    "n": 266,
+                    "accuracy": 0.9962406015037594
+                  },
+                  "xor_mem": {
+                    "n": 292,
+                    "accuracy": 0.9965753424657534
+                  },
+                  "and": {
+                    "n": 83,
+                    "accuracy": 1.0
+                  },
+                  "or": {
+                    "n": 90,
+                    "accuracy": 0.9888888888888889
+                  },
+                  "parity3w": {
+                    "n": 84,
+                    "accuracy": 0.9761904761904762
+                  },
+                  "and_mem": {
+                    "n": 81,
+                    "accuracy": 1.0
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9958333333333333
+                },
+                "per_level": {
+                  "A": {
+                    "n": 758,
+                    "accuracy": 0.9986807387862797
+                  },
+                  "B": {
+                    "n": 682,
+                    "accuracy": 0.9926686217008798
+                  }
+                }
+              },
+              "A": {
+                "accuracy": 0.9993055555555556,
+                "mse": 0.0007559542121895926,
+                "memory": 1.0,
+                "per_op": {
+                  "xor": {
+                    "n": 395,
+                    "accuracy": 1.0
+                  },
+                  "recall1": {
+                    "n": 361,
+                    "accuracy": 1.0
+                  },
+                  "recall2": {
+                    "n": 351,
+                    "accuracy": 1.0
+                  },
+                  "xor_mem": {
+                    "n": 333,
+                    "accuracy": 0.996996996996997
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9993055555555556
+                },
+                "per_level": {
+                  "A": {
+                    "n": 1440,
+                    "accuracy": 0.9993055555555556
+                  }
+                }
+              },
+              "B": {
+                "accuracy": 0.9916666666666667,
+                "mse": 0.006508319715488797,
+                "memory": 0.9771929824561403,
+                "per_op": {
+                  "xor": {
+                    "n": 194,
+                    "accuracy": 1.0
+                  },
+                  "recall1": {
+                    "n": 170,
+                    "accuracy": 0.9941176470588236
+                  },
+                  "recall2": {
+                    "n": 190,
+                    "accuracy": 0.9894736842105263
+                  },
+                  "xor_mem": {
+                    "n": 192,
+                    "accuracy": 1.0
+                  },
+                  "and": {
+                    "n": 178,
+                    "accuracy": 0.9887640449438202
+                  },
+                  "or": {
+                    "n": 153,
+                    "accuracy": 0.9934640522875817
+                  },
+                  "parity3w": {
+                    "n": 171,
+                    "accuracy": 0.9649122807017544
+                  },
+                  "and_mem": {
+                    "n": 192,
+                    "accuracy": 1.0
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9916666666666667
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1440,
+                    "accuracy": 0.9916666666666667
+                  }
+                }
+              }
+            },
+            "order": [
+              false,
+              0.0,
+              -0.9893797709923663,
+              -0.9958333333333333
+            ],
+            "seconds": 13.55404088900002,
+            "fingerprint": "837d24a355377b6535ab56824de4e6dbe583c2b6632c64d5b87f7b82e4f1501c",
+            "sha256": "f1a97a8ac22f0027c2491e9f5e32386ee9ad752ee103487ea660c801028d40f3",
+            "verification": {
+              "events": 64,
+              "clock": 1056,
+              "streams": [
+                94200,
+                94201
+              ],
+              "resume_exact": true,
+              "stream_and_batch_bits_exact": true
+            }
+          },
+          "relative": {
+            "seed": 98301,
+            "epoch": 98,
+            "scores": {
+              "extended": {
+                "accuracy": 0.7130208333333333,
+                "mse": 0.19409023908173365,
+                "memory": 0.7354789559846125,
+                "per_op": {
+                  "xor": {
+                    "n": 130,
+                    "accuracy": 0.6461538461538462
+                  },
+                  "recall1": {
+                    "n": 107,
+                    "accuracy": 0.7570093457943925
+                  },
+                  "recall2": {
+                    "n": 112,
+                    "accuracy": 0.7232142857142857
+                  },
+                  "xor_mem": {
+                    "n": 124,
+                    "accuracy": 0.7419354838709677
+                  },
+                  "and": {
+                    "n": 115,
+                    "accuracy": 0.782608695652174
+                  },
+                  "or": {
+                    "n": 141,
+                    "accuracy": 0.7588652482269503
+                  },
+                  "parity3w": {
+                    "n": 139,
+                    "accuracy": 0.7122302158273381
+                  },
+                  "and_mem": {
+                    "n": 128,
+                    "accuracy": 0.7109375
+                  },
+                  "nand": {
+                    "n": 101,
+                    "accuracy": 0.7524752475247525
+                  },
+                  "nor": {
+                    "n": 95,
+                    "accuracy": 0.6421052631578947
+                  },
+                  "xnor": {
+                    "n": 121,
+                    "accuracy": 0.5785123966942148
+                  },
+                  "implies": {
+                    "n": 115,
+                    "accuracy": 0.7565217391304347
+                  },
+                  "copy_a": {
+                    "n": 113,
+                    "accuracy": 0.7699115044247787
+                  },
+                  "recall_b1": {
+                    "n": 135,
+                    "accuracy": 0.6370370370370371
+                  },
+                  "recall_b2": {
+                    "n": 131,
+                    "accuracy": 0.7709923664122137
+                  },
+                  "xor_cross": {
+                    "n": 113,
+                    "accuracy": 0.672566371681416
+                  }
+                },
+                "new_ops": {
+                  "n": 924,
+                  "accuracy": 0.696969696969697
+                },
+                "legacy_ops": {
+                  "n": 996,
+                  "accuracy": 0.7279116465863453
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1920,
+                    "accuracy": 0.7130208333333333
+                  }
+                }
+              },
+              "legacy": {
+                "accuracy": 0.7902777777777777,
+                "mse": 0.14644262574509442,
+                "memory": 0.7963659147869674,
+                "per_op": {
+                  "xor": {
+                    "n": 275,
+                    "accuracy": 0.6909090909090909
+                  },
+                  "recall1": {
+                    "n": 269,
+                    "accuracy": 0.8661710037174721
+                  },
+                  "recall2": {
+                    "n": 266,
+                    "accuracy": 0.8308270676691729
+                  },
+                  "xor_mem": {
+                    "n": 292,
+                    "accuracy": 0.8013698630136986
+                  },
+                  "and": {
+                    "n": 83,
+                    "accuracy": 0.8192771084337349
+                  },
+                  "or": {
+                    "n": 90,
+                    "accuracy": 0.7444444444444445
+                  },
+                  "parity3w": {
+                    "n": 84,
+                    "accuracy": 0.7619047619047619
+                  },
+                  "and_mem": {
+                    "n": 81,
+                    "accuracy": 0.7530864197530864
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.7902777777777777
+                },
+                "per_level": {
+                  "A": {
+                    "n": 758,
+                    "accuracy": 0.7928759894459103
+                  },
+                  "B": {
+                    "n": 682,
+                    "accuracy": 0.7873900293255132
+                  }
+                }
+              },
+              "A": {
+                "accuracy": 0.8048611111111111,
+                "mse": 0.13629553956192347,
+                "memory": 0.8233618233618234,
+                "per_op": {
+                  "xor": {
+                    "n": 395,
+                    "accuracy": 0.6911392405063291
+                  },
+                  "recall1": {
+                    "n": 361,
+                    "accuracy": 0.8670360110803325
+                  },
+                  "recall2": {
+                    "n": 351,
+                    "accuracy": 0.8233618233618234
+                  },
+                  "xor_mem": {
+                    "n": 333,
+                    "accuracy": 0.8528528528528528
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.8048611111111111
+                },
+                "per_level": {
+                  "A": {
+                    "n": 1440,
+                    "accuracy": 0.8048611111111111
+                  }
+                }
+              },
+              "B": {
+                "accuracy": 0.7868055555555555,
+                "mse": 0.15514968694226355,
+                "memory": 0.7713450292397661,
+                "per_op": {
+                  "xor": {
+                    "n": 194,
+                    "accuracy": 0.711340206185567
+                  },
+                  "recall1": {
+                    "n": 170,
+                    "accuracy": 0.8647058823529412
+                  },
+                  "recall2": {
+                    "n": 190,
+                    "accuracy": 0.8526315789473684
+                  },
+                  "xor_mem": {
+                    "n": 192,
+                    "accuracy": 0.8072916666666666
+                  },
+                  "and": {
+                    "n": 178,
+                    "accuracy": 0.8089887640449438
+                  },
+                  "or": {
+                    "n": 153,
+                    "accuracy": 0.8562091503267973
+                  },
+                  "parity3w": {
+                    "n": 171,
+                    "accuracy": 0.6900584795321637
+                  },
+                  "and_mem": {
+                    "n": 192,
+                    "accuracy": 0.71875
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.7868055555555555
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1440,
+                    "accuracy": 0.7868055555555555
+                  }
+                }
+              }
+            },
+            "order": [
+              true,
+              0.06027777777777779,
+              -0.7334703289712832,
+              -0.7902777777777777
+            ],
+            "seconds": 14.04448395099999,
+            "fingerprint": "8b68fe212dcc74307b8736272a26377a3d53976a27a89f24efc9a932f4870544",
+            "sha256": "293d7cf991e67e3d67092caac01ea2281d8d88b820e7d840e1749bca8de7b6f5",
+            "verification": {
+              "events": 64,
+              "clock": 1056,
+              "streams": [
+                94200,
+                94201
+              ],
+              "resume_exact": true,
+              "stream_and_batch_bits_exact": true
+            }
+          },
+          "absolute": {
+            "seed": 98301,
+            "epoch": 86,
+            "scores": {
+              "extended": {
+                "accuracy": 0.9723958333333333,
+                "mse": 0.02088639289929134,
+                "memory": 0.9313284377950203,
+                "per_op": {
+                  "xor": {
+                    "n": 130,
+                    "accuracy": 0.9923076923076923
+                  },
+                  "recall1": {
+                    "n": 107,
+                    "accuracy": 0.9906542056074766
+                  },
+                  "recall2": {
+                    "n": 112,
+                    "accuracy": 0.9642857142857143
+                  },
+                  "xor_mem": {
+                    "n": 124,
+                    "accuracy": 1.0
+                  },
+                  "and": {
+                    "n": 115,
+                    "accuracy": 1.0
+                  },
+                  "or": {
+                    "n": 141,
+                    "accuracy": 0.9929078014184397
+                  },
+                  "parity3w": {
+                    "n": 139,
+                    "accuracy": 0.9136690647482014
+                  },
+                  "and_mem": {
+                    "n": 128,
+                    "accuracy": 0.984375
+                  },
+                  "nand": {
+                    "n": 101,
+                    "accuracy": 0.9900990099009901
+                  },
+                  "nor": {
+                    "n": 95,
+                    "accuracy": 0.9894736842105263
+                  },
+                  "xnor": {
+                    "n": 121,
+                    "accuracy": 0.9752066115702479
+                  },
+                  "implies": {
+                    "n": 115,
+                    "accuracy": 1.0
+                  },
+                  "copy_a": {
+                    "n": 113,
+                    "accuracy": 0.9911504424778761
+                  },
+                  "recall_b1": {
+                    "n": 135,
+                    "accuracy": 0.9259259259259259
+                  },
+                  "recall_b2": {
+                    "n": 131,
+                    "accuracy": 0.916030534351145
+                  },
+                  "xor_cross": {
+                    "n": 113,
+                    "accuracy": 0.9557522123893806
+                  }
+                },
+                "new_ops": {
+                  "n": 924,
+                  "accuracy": 0.9653679653679653
+                },
+                "legacy_ops": {
+                  "n": 996,
+                  "accuracy": 0.9789156626506024
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1920,
+                    "accuracy": 0.9723958333333333
+                  }
+                }
+              },
+              "legacy": {
+                "accuracy": 0.9916666666666667,
+                "mse": 0.005491107557868092,
+                "memory": 0.9589598997493733,
+                "per_op": {
+                  "xor": {
+                    "n": 275,
+                    "accuracy": 1.0
+                  },
+                  "recall1": {
+                    "n": 269,
+                    "accuracy": 1.0
+                  },
+                  "recall2": {
+                    "n": 266,
+                    "accuracy": 0.9774436090225563
+                  },
+                  "xor_mem": {
+                    "n": 292,
+                    "accuracy": 0.9965753424657534
+                  },
+                  "and": {
+                    "n": 83,
+                    "accuracy": 1.0
+                  },
+                  "or": {
+                    "n": 90,
+                    "accuracy": 1.0
+                  },
+                  "parity3w": {
+                    "n": 84,
+                    "accuracy": 0.9404761904761905
+                  },
+                  "and_mem": {
+                    "n": 81,
+                    "accuracy": 1.0
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9916666666666667
+                },
+                "per_level": {
+                  "A": {
+                    "n": 758,
+                    "accuracy": 0.9920844327176781
+                  },
+                  "B": {
+                    "n": 682,
+                    "accuracy": 0.9912023460410557
+                  }
+                }
+              },
+              "A": {
+                "accuracy": 0.9930555555555556,
+                "mse": 0.004535654026352316,
+                "memory": 0.9772079772079773,
+                "per_op": {
+                  "xor": {
+                    "n": 395,
+                    "accuracy": 1.0
+                  },
+                  "recall1": {
+                    "n": 361,
+                    "accuracy": 1.0
+                  },
+                  "recall2": {
+                    "n": 351,
+                    "accuracy": 0.9772079772079773
+                  },
+                  "xor_mem": {
+                    "n": 333,
+                    "accuracy": 0.993993993993994
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9930555555555556
+                },
+                "per_level": {
+                  "A": {
+                    "n": 1440,
+                    "accuracy": 0.9930555555555556
+                  }
+                }
+              },
+              "B": {
+                "accuracy": 0.98125,
+                "mse": 0.012522410415944547,
+                "memory": 0.9456140350877194,
+                "per_op": {
+                  "xor": {
+                    "n": 194,
+                    "accuracy": 1.0
+                  },
+                  "recall1": {
+                    "n": 170,
+                    "accuracy": 1.0
+                  },
+                  "recall2": {
+                    "n": 190,
+                    "accuracy": 0.9789473684210527
+                  },
+                  "xor_mem": {
+                    "n": 192,
+                    "accuracy": 0.9895833333333334
+                  },
+                  "and": {
+                    "n": 178,
+                    "accuracy": 0.9831460674157303
+                  },
+                  "or": {
+                    "n": 153,
+                    "accuracy": 0.9934640522875817
+                  },
+                  "parity3w": {
+                    "n": 171,
+                    "accuracy": 0.9122807017543859
+                  },
+                  "and_mem": {
+                    "n": 192,
+                    "accuracy": 0.9895833333333334
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.98125
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1440,
+                    "accuracy": 0.98125
+                  }
+                }
+              }
+            },
+            "order": [
+              false,
+              0.0,
+              -0.9530532079243912,
+              -0.9916666666666667
+            ],
+            "seconds": 13.76424094699999,
+            "fingerprint": "59bac81270813f288d7122728874c75a1badb36dab6e257fc08f55efe87d15c6",
+            "sha256": "6288da677c61e246b6e006861da12a4d021ca44c7f17c0c95ddc41a3ca05ed25",
+            "verification": {
+              "events": 64,
+              "clock": 1056,
+              "streams": [
+                94200,
+                94201
+              ],
+              "resume_exact": true,
+              "stream_and_batch_bits_exact": true
+            }
+          }
+        },
+        "edges": 1437,
+        "zones": 32,
+        "nodes": 432,
+        "budget": {
+          "modes": 7,
+          "per_interpreter_epochs": 200,
+          "total_epochs": 1400,
+          "training_events_per_epoch": 18048,
+          "updates_per_epoch": 71,
+          "total_optimizer_updates": 99400,
+          "parameters_per_interpreter": 16641
+        }
+      },
+      "isolated_banks": {
+        "revision": "8cfce3710806bece82ab2268c518428b74e1ec90",
+        "config_sha256": "b8d039d80aa0a6270a705015b0c37a78520d67a2c9e36d0da5743623849a3550",
+        "action_run": "47720830577",
+        "action_attempt": "1",
+        "profile": "isolated_banks",
+        "physical_source": "d971c3123ebcda7d4352e1aaf6cdf21b246f040cf3c6f6210b609d2c520ab2ae",
+        "legacy": {
+          "A": {
+            "accuracy": 0.8951388888888889,
+            "mse": 0.09634844735777802,
+            "memory": 0.7578347578347578,
+            "per_op": {
+              "xor": {
+                "n": 395,
+                "accuracy": 0.9746835443037974
+              },
+              "recall1": {
+                "n": 361,
+                "accuracy": 0.9473684210526315
+              },
+              "recall2": {
+                "n": 351,
+                "accuracy": 0.7578347578347578
+              },
+              "xor_mem": {
+                "n": 333,
+                "accuracy": 0.8888888888888888
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1440,
+              "accuracy": 0.8951388888888889
+            },
+            "per_level": {
+              "A": {
+                "n": 1440,
+                "accuracy": 0.8951388888888889
+              }
+            }
+          },
+          "B": {
+            "accuracy": 0.7430555555555556,
+            "mse": 0.17166940154260887,
+            "memory": 0.554093567251462,
+            "per_op": {
+              "xor": {
+                "n": 194,
+                "accuracy": 0.7989690721649485
+              },
+              "recall1": {
+                "n": 170,
+                "accuracy": 0.6470588235294118
+              },
+              "recall2": {
+                "n": 190,
+                "accuracy": 0.6578947368421053
+              },
+              "xor_mem": {
+                "n": 192,
+                "accuracy": 0.6145833333333334
+              },
+              "and": {
+                "n": 178,
+                "accuracy": 0.9606741573033708
+              },
+              "or": {
+                "n": 153,
+                "accuracy": 0.9411764705882353
+              },
+              "parity3w": {
+                "n": 171,
+                "accuracy": 0.4502923976608187
+              },
+              "and_mem": {
+                "n": 192,
+                "accuracy": 0.8854166666666666
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1440,
+              "accuracy": 0.7430555555555556
+            },
+            "per_level": {
+              "B": {
+                "n": 1440,
+                "accuracy": 0.7430555555555556
+              }
+            }
+          }
+        },
+        "models": {
+          "fused": {
+            "seed": 98301,
+            "epoch": 100,
+            "scores": {
+              "extended": {
+                "accuracy": 0.9901041666666667,
+                "mse": 0.009413948100028595,
+                "memory": 0.9844476109406912,
+                "per_op": {
+                  "xor": {
+                    "n": 130,
+                    "accuracy": 0.9923076923076923
+                  },
+                  "recall1": {
+                    "n": 107,
+                    "accuracy": 1.0
+                  },
+                  "recall2": {
+                    "n": 112,
+                    "accuracy": 0.9910714285714286
+                  },
+                  "xor_mem": {
+                    "n": 124,
+                    "accuracy": 0.9919354838709677
+                  },
+                  "and": {
+                    "n": 115,
+                    "accuracy": 1.0
+                  },
+                  "or": {
+                    "n": 141,
+                    "accuracy": 0.9858156028368794
+                  },
+                  "parity3w": {
+                    "n": 139,
+                    "accuracy": 0.9928057553956835
+                  },
+                  "and_mem": {
+                    "n": 128,
+                    "accuracy": 1.0
+                  },
+                  "nand": {
+                    "n": 101,
+                    "accuracy": 1.0
+                  },
+                  "nor": {
+                    "n": 95,
+                    "accuracy": 1.0
+                  },
+                  "xnor": {
+                    "n": 121,
+                    "accuracy": 0.9917355371900827
+                  },
+                  "implies": {
+                    "n": 115,
+                    "accuracy": 0.9826086956521739
+                  },
+                  "copy_a": {
+                    "n": 113,
+                    "accuracy": 1.0
+                  },
+                  "recall_b1": {
+                    "n": 135,
+                    "accuracy": 0.9703703703703703
+                  },
+                  "recall_b2": {
+                    "n": 131,
+                    "accuracy": 0.9694656488549618
+                  },
+                  "xor_cross": {
+                    "n": 113,
+                    "accuracy": 0.9823008849557522
+                  }
+                },
+                "new_ops": {
+                  "n": 924,
+                  "accuracy": 0.9859307359307359
+                },
+                "legacy_ops": {
+                  "n": 996,
+                  "accuracy": 0.9939759036144579
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1920,
+                    "accuracy": 0.9901041666666667
+                  }
+                }
+              },
+              "legacy": {
+                "accuracy": 0.9965277777777778,
+                "mse": 0.0039279363240016085,
+                "memory": 0.9761904761904762,
+                "per_op": {
+                  "xor": {
+                    "n": 275,
+                    "accuracy": 0.9963636363636363
+                  },
+                  "recall1": {
+                    "n": 269,
+                    "accuracy": 1.0
+                  },
+                  "recall2": {
+                    "n": 266,
+                    "accuracy": 1.0
+                  },
+                  "xor_mem": {
+                    "n": 292,
+                    "accuracy": 1.0
+                  },
+                  "and": {
+                    "n": 83,
+                    "accuracy": 1.0
+                  },
+                  "or": {
+                    "n": 90,
+                    "accuracy": 1.0
+                  },
+                  "parity3w": {
+                    "n": 84,
+                    "accuracy": 0.9523809523809523
+                  },
+                  "and_mem": {
+                    "n": 81,
+                    "accuracy": 1.0
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9965277777777778
+                },
+                "per_level": {
+                  "A": {
+                    "n": 758,
+                    "accuracy": 1.0
+                  },
+                  "B": {
+                    "n": 682,
+                    "accuracy": 0.9926686217008798
+                  }
+                }
+              },
+              "A": {
+                "accuracy": 0.9972222222222222,
+                "mse": 0.0020991892124713695,
+                "memory": 0.9914529914529915,
+                "per_op": {
+                  "xor": {
+                    "n": 395,
+                    "accuracy": 0.9974683544303797
+                  },
+                  "recall1": {
+                    "n": 361,
+                    "accuracy": 1.0
+                  },
+                  "recall2": {
+                    "n": 351,
+                    "accuracy": 0.9914529914529915
+                  },
+                  "xor_mem": {
+                    "n": 333,
+                    "accuracy": 1.0
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9972222222222222
+                },
+                "per_level": {
+                  "A": {
+                    "n": 1440,
+                    "accuracy": 0.9972222222222222
+                  }
+                }
+              },
+              "B": {
+                "accuracy": 0.9951388888888889,
+                "mse": 0.00456072688719471,
+                "memory": 0.9912280701754386,
+                "per_op": {
+                  "xor": {
+                    "n": 194,
+                    "accuracy": 0.9948453608247423
+                  },
+                  "recall1": {
+                    "n": 170,
+                    "accuracy": 1.0
+                  },
+                  "recall2": {
+                    "n": 190,
+                    "accuracy": 1.0
+                  },
+                  "xor_mem": {
+                    "n": 192,
+                    "accuracy": 1.0
+                  },
+                  "and": {
+                    "n": 178,
+                    "accuracy": 0.9943820224719101
+                  },
+                  "or": {
+                    "n": 153,
+                    "accuracy": 1.0
+                  },
+                  "parity3w": {
+                    "n": 171,
+                    "accuracy": 0.9824561403508771
+                  },
+                  "and_mem": {
+                    "n": 192,
+                    "accuracy": 0.9895833333333334
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9951388888888889
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1440,
+                    "accuracy": 0.9951388888888889
+                  }
+                }
+              }
+            },
+            "order": [
+              false,
+              0.0,
+              -0.9842027898945838,
+              -0.9965277777777778
+            ],
+            "seconds": 27.052727956999988,
+            "fingerprint": "7a9e5757bd334dc4031c3d72f11cb04ea3037140531746512c65d4581137db7a",
+            "sha256": "d20c387f99dbc0452403ec6b1258369c700be4191d6f13aeff49fcb62d5feb47",
+            "verification": {
+              "events": 64,
+              "clock": 1056,
+              "streams": [
+                94200,
+                94201
+              ],
+              "resume_exact": true,
+              "stream_and_batch_bits_exact": true
+            }
+          },
+          "relative": {
+            "seed": 98302,
+            "epoch": 97,
+            "scores": {
+              "extended": {
+                "accuracy": 0.7234375,
+                "mse": 0.19341067440961854,
+                "memory": 0.7164330694659103,
+                "per_op": {
+                  "xor": {
+                    "n": 130,
+                    "accuracy": 0.6
+                  },
+                  "recall1": {
+                    "n": 107,
+                    "accuracy": 0.822429906542056
+                  },
+                  "recall2": {
+                    "n": 112,
+                    "accuracy": 0.7321428571428571
+                  },
+                  "xor_mem": {
+                    "n": 124,
+                    "accuracy": 0.7741935483870968
+                  },
+                  "and": {
+                    "n": 115,
+                    "accuracy": 0.7913043478260869
+                  },
+                  "or": {
+                    "n": 141,
+                    "accuracy": 0.7446808510638298
+                  },
+                  "parity3w": {
+                    "n": 139,
+                    "accuracy": 0.6690647482014388
+                  },
+                  "and_mem": {
+                    "n": 128,
+                    "accuracy": 0.7109375
+                  },
+                  "nand": {
+                    "n": 101,
+                    "accuracy": 0.7029702970297029
+                  },
+                  "nor": {
+                    "n": 95,
+                    "accuracy": 0.7684210526315789
+                  },
+                  "xnor": {
+                    "n": 121,
+                    "accuracy": 0.5867768595041323
+                  },
+                  "implies": {
+                    "n": 115,
+                    "accuracy": 0.7217391304347827
+                  },
+                  "copy_a": {
+                    "n": 113,
+                    "accuracy": 0.7168141592920354
+                  },
+                  "recall_b1": {
+                    "n": 135,
+                    "accuracy": 0.7777777777777778
+                  },
+                  "recall_b2": {
+                    "n": 131,
+                    "accuracy": 0.7480916030534351
+                  },
+                  "xor_cross": {
+                    "n": 113,
+                    "accuracy": 0.7345132743362832
+                  }
+                },
+                "new_ops": {
+                  "n": 924,
+                  "accuracy": 0.7196969696969697
+                },
+                "legacy_ops": {
+                  "n": 996,
+                  "accuracy": 0.7269076305220884
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1920,
+                    "accuracy": 0.7234375
+                  }
+                }
+              },
+              "legacy": {
+                "accuracy": 0.7576388888888889,
+                "mse": 0.16644342666857304,
+                "memory": 0.7180451127819549,
+                "per_op": {
+                  "xor": {
+                    "n": 275,
+                    "accuracy": 0.6509090909090909
+                  },
+                  "recall1": {
+                    "n": 269,
+                    "accuracy": 0.8661710037174721
+                  },
+                  "recall2": {
+                    "n": 266,
+                    "accuracy": 0.793233082706767
+                  },
+                  "xor_mem": {
+                    "n": 292,
+                    "accuracy": 0.7773972602739726
+                  },
+                  "and": {
+                    "n": 83,
+                    "accuracy": 0.7228915662650602
+                  },
+                  "or": {
+                    "n": 90,
+                    "accuracy": 0.7
+                  },
+                  "parity3w": {
+                    "n": 84,
+                    "accuracy": 0.6428571428571429
+                  },
+                  "and_mem": {
+                    "n": 81,
+                    "accuracy": 0.7901234567901234
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.7576388888888889
+                },
+                "per_level": {
+                  "A": {
+                    "n": 758,
+                    "accuracy": 0.783641160949868
+                  },
+                  "B": {
+                    "n": 682,
+                    "accuracy": 0.7287390029325513
+                  }
+                }
+              },
+              "A": {
+                "accuracy": 0.7680555555555556,
+                "mse": 0.1612762849331967,
+                "memory": 0.7863247863247863,
+                "per_op": {
+                  "xor": {
+                    "n": 395,
+                    "accuracy": 0.6430379746835443
+                  },
+                  "recall1": {
+                    "n": 361,
+                    "accuracy": 0.8614958448753463
+                  },
+                  "recall2": {
+                    "n": 351,
+                    "accuracy": 0.7863247863247863
+                  },
+                  "xor_mem": {
+                    "n": 333,
+                    "accuracy": 0.7957957957957958
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.7680555555555556
+                },
+                "per_level": {
+                  "A": {
+                    "n": 1440,
+                    "accuracy": 0.7680555555555556
+                  }
+                }
+              },
+              "B": {
+                "accuracy": 0.7506944444444444,
+                "mse": 0.1679157655762311,
+                "memory": 0.739766081871345,
+                "per_op": {
+                  "xor": {
+                    "n": 194,
+                    "accuracy": 0.6804123711340206
+                  },
+                  "recall1": {
+                    "n": 170,
+                    "accuracy": 0.8470588235294118
+                  },
+                  "recall2": {
+                    "n": 190,
+                    "accuracy": 0.8421052631578947
+                  },
+                  "xor_mem": {
+                    "n": 192,
+                    "accuracy": 0.8020833333333334
+                  },
+                  "and": {
+                    "n": 178,
+                    "accuracy": 0.7471910112359551
+                  },
+                  "or": {
+                    "n": 153,
+                    "accuracy": 0.7320261437908496
+                  },
+                  "parity3w": {
+                    "n": 171,
+                    "accuracy": 0.6374269005847953
+                  },
+                  "and_mem": {
+                    "n": 192,
+                    "accuracy": 0.7135416666666666
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.7506944444444444
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1440,
+                    "accuracy": 0.7506944444444444
+                  }
+                }
+              }
+            },
+            "order": [
+              true,
+              0.09708333333333333,
+              -0.7334453380588877,
+              -0.7576388888888889
+            ],
+            "seconds": 26.656772673000006,
+            "fingerprint": "7684876c28a593536e46b160bbf939d3992f2fa6b4315a1a73f7a2c24508e4ab",
+            "sha256": "d50c93a2e42f74d42ef3699a0241e3e1946275f04571152645ee94ae8040c605",
+            "verification": {
+              "events": 64,
+              "clock": 1056,
+              "streams": [
+                94200,
+                94201
+              ],
+              "resume_exact": true,
+              "stream_and_batch_bits_exact": true
+            }
+          },
+          "absolute": {
+            "seed": 98301,
+            "epoch": 96,
+            "scores": {
+              "extended": {
+                "accuracy": 0.975,
+                "mse": 0.021138673038561807,
+                "memory": 0.9463027179129107,
+                "per_op": {
+                  "xor": {
+                    "n": 130,
+                    "accuracy": 0.9923076923076923
+                  },
+                  "recall1": {
+                    "n": 107,
+                    "accuracy": 0.9813084112149533
+                  },
+                  "recall2": {
+                    "n": 112,
+                    "accuracy": 0.9642857142857143
+                  },
+                  "xor_mem": {
+                    "n": 124,
+                    "accuracy": 0.9919354838709677
+                  },
+                  "and": {
+                    "n": 115,
+                    "accuracy": 0.9826086956521739
+                  },
+                  "or": {
+                    "n": 141,
+                    "accuracy": 0.9929078014184397
+                  },
+                  "parity3w": {
+                    "n": 139,
+                    "accuracy": 0.9280575539568345
+                  },
+                  "and_mem": {
+                    "n": 128,
+                    "accuracy": 0.9921875
+                  },
+                  "nand": {
+                    "n": 101,
+                    "accuracy": 0.9801980198019802
+                  },
+                  "nor": {
+                    "n": 95,
+                    "accuracy": 0.9894736842105263
+                  },
+                  "xnor": {
+                    "n": 121,
+                    "accuracy": 0.9752066115702479
+                  },
+                  "implies": {
+                    "n": 115,
+                    "accuracy": 0.991304347826087
+                  },
+                  "copy_a": {
+                    "n": 113,
+                    "accuracy": 1.0
+                  },
+                  "recall_b1": {
+                    "n": 135,
+                    "accuracy": 0.9555555555555556
+                  },
+                  "recall_b2": {
+                    "n": 131,
+                    "accuracy": 0.9465648854961832
+                  },
+                  "xor_cross": {
+                    "n": 113,
+                    "accuracy": 0.9469026548672567
+                  }
+                },
+                "new_ops": {
+                  "n": 924,
+                  "accuracy": 0.9718614718614719
+                },
+                "legacy_ops": {
+                  "n": 996,
+                  "accuracy": 0.9779116465863453
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1920,
+                    "accuracy": 0.975
+                  }
+                }
+              },
+              "legacy": {
+                "accuracy": 0.9819444444444444,
+                "mse": 0.012901353874709039,
+                "memory": 0.9357769423558897,
+                "per_op": {
+                  "xor": {
+                    "n": 275,
+                    "accuracy": 0.9963636363636363
+                  },
+                  "recall1": {
+                    "n": 269,
+                    "accuracy": 0.9962825278810409
+                  },
+                  "recall2": {
+                    "n": 266,
+                    "accuracy": 0.9548872180451128
+                  },
+                  "xor_mem": {
+                    "n": 292,
+                    "accuracy": 0.9863013698630136
+                  },
+                  "and": {
+                    "n": 83,
+                    "accuracy": 0.9879518072289156
+                  },
+                  "or": {
+                    "n": 90,
+                    "accuracy": 1.0
+                  },
+                  "parity3w": {
+                    "n": 84,
+                    "accuracy": 0.9166666666666666
+                  },
+                  "and_mem": {
+                    "n": 81,
+                    "accuracy": 1.0
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9819444444444444
+                },
+                "per_level": {
+                  "A": {
+                    "n": 758,
+                    "accuracy": 0.9854881266490765
+                  },
+                  "B": {
+                    "n": 682,
+                    "accuracy": 0.9780058651026393
+                  }
+                }
+              },
+              "A": {
+                "accuracy": 0.9861111111111112,
+                "mse": 0.010299571898916646,
+                "memory": 0.9572649572649573,
+                "per_op": {
+                  "xor": {
+                    "n": 395,
+                    "accuracy": 0.9949367088607595
+                  },
+                  "recall1": {
+                    "n": 361,
+                    "accuracy": 0.9944598337950139
+                  },
+                  "recall2": {
+                    "n": 351,
+                    "accuracy": 0.9572649572649573
+                  },
+                  "xor_mem": {
+                    "n": 333,
+                    "accuracy": 0.996996996996997
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9861111111111112
+                },
+                "per_level": {
+                  "A": {
+                    "n": 1440,
+                    "accuracy": 0.9861111111111112
+                  }
+                }
+              },
+              "B": {
+                "accuracy": 0.9756944444444444,
+                "mse": 0.020457570222305127,
+                "memory": 0.9432748538011696,
+                "per_op": {
+                  "xor": {
+                    "n": 194,
+                    "accuracy": 0.9896907216494846
+                  },
+                  "recall1": {
+                    "n": 170,
+                    "accuracy": 1.0
+                  },
+                  "recall2": {
+                    "n": 190,
+                    "accuracy": 0.968421052631579
+                  },
+                  "xor_mem": {
+                    "n": 192,
+                    "accuracy": 0.9895833333333334
+                  },
+                  "and": {
+                    "n": 178,
+                    "accuracy": 0.9606741573033708
+                  },
+                  "or": {
+                    "n": 153,
+                    "accuracy": 0.9869281045751634
+                  },
+                  "parity3w": {
+                    "n": 171,
+                    "accuracy": 0.9181286549707602
+                  },
+                  "and_mem": {
+                    "n": 192,
+                    "accuracy": 0.9895833333333334
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9756944444444444
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1440,
+                    "accuracy": 0.9756944444444444
+                  }
+                }
+              }
+            },
+            "order": [
+              false,
+              0.0,
+              -0.9632551799345692,
+              -0.9819444444444444
+            ],
+            "seconds": 26.676741798999984,
+            "fingerprint": "ad76c7a5367113e9d6bc6345538164655ad680392ad9fc54dfcff6d460a52e04",
+            "sha256": "6b7581e9815ffb88a83c4738d9ee5c553bbdccdc6d7044c7b87cce6d4bf22218",
+            "verification": {
+              "events": 64,
+              "clock": 1056,
+              "streams": [
+                94200,
+                94201
+              ],
+              "resume_exact": true,
+              "stream_and_batch_bits_exact": true
+            }
+          }
+        },
+        "edges": 1424,
+        "zones": 32,
+        "nodes": 432,
+        "budget": {
+          "modes": 7,
+          "per_interpreter_epochs": 200,
+          "total_epochs": 1400,
+          "training_events_per_epoch": 18048,
+          "updates_per_epoch": 71,
+          "total_optimizer_updates": 99400,
+          "parameters_per_interpreter": 16641
+        }
+      },
+      "wide_interface": {
+        "revision": "8cfce3710806bece82ab2268c518428b74e1ec90",
+        "config_sha256": "b8d039d80aa0a6270a705015b0c37a78520d67a2c9e36d0da5743623849a3550",
+        "action_run": "47720830577",
+        "action_attempt": "1",
+        "profile": "wide_interface",
+        "physical_source": "d971c3123ebcda7d4352e1aaf6cdf21b246f040cf3c6f6210b609d2c520ab2ae",
+        "legacy": {
+          "A": {
+            "accuracy": 0.8951388888888889,
+            "mse": 0.096348447357778,
+            "memory": 0.7578347578347578,
+            "per_op": {
+              "xor": {
+                "n": 395,
+                "accuracy": 0.9746835443037974
+              },
+              "recall1": {
+                "n": 361,
+                "accuracy": 0.9473684210526315
+              },
+              "recall2": {
+                "n": 351,
+                "accuracy": 0.7578347578347578
+              },
+              "xor_mem": {
+                "n": 333,
+                "accuracy": 0.8888888888888888
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1440,
+              "accuracy": 0.8951388888888889
+            },
+            "per_level": {
+              "A": {
+                "n": 1440,
+                "accuracy": 0.8951388888888889
+              }
+            }
+          },
+          "B": {
+            "accuracy": 0.7430555555555556,
+            "mse": 0.17166940154260887,
+            "memory": 0.554093567251462,
+            "per_op": {
+              "xor": {
+                "n": 194,
+                "accuracy": 0.7989690721649485
+              },
+              "recall1": {
+                "n": 170,
+                "accuracy": 0.6470588235294118
+              },
+              "recall2": {
+                "n": 190,
+                "accuracy": 0.6578947368421053
+              },
+              "xor_mem": {
+                "n": 192,
+                "accuracy": 0.6145833333333334
+              },
+              "and": {
+                "n": 178,
+                "accuracy": 0.9606741573033708
+              },
+              "or": {
+                "n": 153,
+                "accuracy": 0.9411764705882353
+              },
+              "parity3w": {
+                "n": 171,
+                "accuracy": 0.4502923976608187
+              },
+              "and_mem": {
+                "n": 192,
+                "accuracy": 0.8854166666666666
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1440,
+              "accuracy": 0.7430555555555556
+            },
+            "per_level": {
+              "B": {
+                "n": 1440,
+                "accuracy": 0.7430555555555556
+              }
+            }
+          }
+        },
+        "models": {
+          "fused": {
+            "seed": 98301,
+            "epoch": 65,
+            "scores": {
+              "extended": {
+                "accuracy": 0.9869791666666666,
+                "mse": 0.011863653899807695,
+                "memory": 0.969473330822801,
+                "per_op": {
+                  "xor": {
+                    "n": 130,
+                    "accuracy": 1.0
+                  },
+                  "recall1": {
+                    "n": 107,
+                    "accuracy": 0.9813084112149533
+                  },
+                  "recall2": {
+                    "n": 112,
+                    "accuracy": 0.9910714285714286
+                  },
+                  "xor_mem": {
+                    "n": 124,
+                    "accuracy": 1.0
+                  },
+                  "and": {
+                    "n": 115,
+                    "accuracy": 1.0
+                  },
+                  "or": {
+                    "n": 141,
+                    "accuracy": 1.0
+                  },
+                  "parity3w": {
+                    "n": 139,
+                    "accuracy": 0.9784172661870504
+                  },
+                  "and_mem": {
+                    "n": 128,
+                    "accuracy": 0.984375
+                  },
+                  "nand": {
+                    "n": 101,
+                    "accuracy": 1.0
+                  },
+                  "nor": {
+                    "n": 95,
+                    "accuracy": 1.0
+                  },
+                  "xnor": {
+                    "n": 121,
+                    "accuracy": 1.0
+                  },
+                  "implies": {
+                    "n": 115,
+                    "accuracy": 0.991304347826087
+                  },
+                  "copy_a": {
+                    "n": 113,
+                    "accuracy": 0.9911504424778761
+                  },
+                  "recall_b1": {
+                    "n": 135,
+                    "accuracy": 0.9851851851851852
+                  },
+                  "recall_b2": {
+                    "n": 131,
+                    "accuracy": 0.9389312977099237
+                  },
+                  "xor_cross": {
+                    "n": 113,
+                    "accuracy": 0.9557522123893806
+                  }
+                },
+                "new_ops": {
+                  "n": 924,
+                  "accuracy": 0.9816017316017316
+                },
+                "legacy_ops": {
+                  "n": 996,
+                  "accuracy": 0.9919678714859438
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1920,
+                    "accuracy": 0.9869791666666666
+                  }
+                }
+              },
+              "legacy": {
+                "accuracy": 0.9965277777777778,
+                "mse": 0.002914212983072665,
+                "memory": 0.9880952380952381,
+                "per_op": {
+                  "xor": {
+                    "n": 275,
+                    "accuracy": 1.0
+                  },
+                  "recall1": {
+                    "n": 269,
+                    "accuracy": 0.9962825278810409
+                  },
+                  "recall2": {
+                    "n": 266,
+                    "accuracy": 1.0
+                  },
+                  "xor_mem": {
+                    "n": 292,
+                    "accuracy": 0.9931506849315068
+                  },
+                  "and": {
+                    "n": 83,
+                    "accuracy": 1.0
+                  },
+                  "or": {
+                    "n": 90,
+                    "accuracy": 1.0
+                  },
+                  "parity3w": {
+                    "n": 84,
+                    "accuracy": 0.9761904761904762
+                  },
+                  "and_mem": {
+                    "n": 81,
+                    "accuracy": 1.0
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9965277777777778
+                },
+                "per_level": {
+                  "A": {
+                    "n": 758,
+                    "accuracy": 0.9986807387862797
+                  },
+                  "B": {
+                    "n": 682,
+                    "accuracy": 0.9941348973607038
+                  }
+                }
+              },
+              "A": {
+                "accuracy": 0.9986111111111111,
+                "mse": 0.000995022776967059,
+                "memory": 0.9971509971509972,
+                "per_op": {
+                  "xor": {
+                    "n": 395,
+                    "accuracy": 1.0
+                  },
+                  "recall1": {
+                    "n": 361,
+                    "accuracy": 0.997229916897507
+                  },
+                  "recall2": {
+                    "n": 351,
+                    "accuracy": 0.9971509971509972
+                  },
+                  "xor_mem": {
+                    "n": 333,
+                    "accuracy": 1.0
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9986111111111111
+                },
+                "per_level": {
+                  "A": {
+                    "n": 1440,
+                    "accuracy": 0.9986111111111111
+                  }
+                }
+              },
+              "B": {
+                "accuracy": 0.9930555555555556,
+                "mse": 0.004831854489539617,
+                "memory": 0.9830409356725146,
+                "per_op": {
+                  "xor": {
+                    "n": 194,
+                    "accuracy": 1.0
+                  },
+                  "recall1": {
+                    "n": 170,
+                    "accuracy": 0.9941176470588236
+                  },
+                  "recall2": {
+                    "n": 190,
+                    "accuracy": 0.9894736842105263
+                  },
+                  "xor_mem": {
+                    "n": 192,
+                    "accuracy": 1.0
+                  },
+                  "and": {
+                    "n": 178,
+                    "accuracy": 0.9943820224719101
+                  },
+                  "or": {
+                    "n": 153,
+                    "accuracy": 0.9869281045751634
+                  },
+                  "parity3w": {
+                    "n": 171,
+                    "accuracy": 0.9766081871345029
+                  },
+                  "and_mem": {
+                    "n": 192,
+                    "accuracy": 1.0
+                  }
+                },
+                "new_ops": null,
+                "legacy_ops": {
+                  "n": 1440,
+                  "accuracy": 0.9930555555555556
+                },
+                "per_level": {
+                  "B": {
+                    "n": 1440,
+                    "accuracy": 0.9930555555555556
+                  }
+                }
+              }
+            },
+            "order": [
+              false,
+              0.0,
+              -0.9737924845510724,
+              -0.9965277777777778
+            ],
+            "seconds": 14.039871541999986,
+            "fingerprint": "77ad9013683057bae321f91f587317cc274b0ea7c5dae243d0371530d40b41ae",
+            "sha256": "d58e30d50b82a942732aeb7f9d6f4571b5be3ae297b35dd06ffffa61fa755fc1",
+            "verification": {
+              "events": 64,
+              "clock": 1056,
+              "streams": [
+                94200,
+                94201
+              ],
+              "resume_exact": true,
+              "stream_and_batch_bits_exact": true
+            }
+          }
+        },
+        "edges": 1402,
+        "zones": 32,
+        "nodes": 432,
+        "budget": {
+          "modes": 7,
+          "per_interpreter_epochs": 200,
+          "total_epochs": 1400,
+          "training_events_per_epoch": 18048,
+          "updates_per_epoch": 71,
+          "total_optimizer_updates": 99400,
+          "parameters_per_interpreter": 16641
+        }
+      }
+    },
+    "budget": {
+      "modes": 7,
+      "per_interpreter_epochs": 200,
+      "total_epochs": 1400,
+      "training_events_per_epoch": 18048,
+      "updates_per_epoch": 71,
+      "total_optimizer_updates": 99400,
+      "parameters_per_interpreter": 16641
+    },
+    "selected": {
+      "fused": "837d24a355377b6535ab56824de4e6dbe583c2b6632c64d5b87f7b82e4f1501c",
+      "relative": "8b68fe212dcc74307b8736272a26377a3d53976a27a89f24efc9a932f4870544",
+      "absolute": "59bac81270813f288d7122728874c75a1badb36dab6e257fc08f55efe87d15c6"
+    },
+    "references": {
+      "original_redesign": "1f7c55c74e22408a7827c62766a3fa1c9c7a638b3f59b42d395b14be6185253f",
+      "original_coverage": "8947e55826dc1faf9e851328a52ab989a453c12235134606bf429d2e9245c348"
+    }
+  },
+  "result": {
+    "selection_sha256": "a86819ae99a6a858f762ce03f21309ea4f3b856a96b49483b7097e1e99193363",
+    "revision": "8cfce3710806bece82ab2268c518428b74e1ec90",
+    "config_sha256": "b8d039d80aa0a6270a705015b0c37a78520d67a2c9e36d0da5743623849a3550",
+    "action_run": "47720830577",
+    "action_attempt": "1",
+    "profile": "woven_bridge",
+    "budget": {
+      "modes": 7,
+      "per_interpreter_epochs": 200,
+      "total_epochs": 1400,
+      "training_events_per_epoch": 18048,
+      "updates_per_epoch": 71,
+      "total_optimizer_updates": 99400,
+      "parameters_per_interpreter": 16641
+    },
+    "models": {
+      "fused": {
+        "scores": {
+          "extended": {
+            "accuracy": 0.9835069444444444,
+            "mse": 0.012444624445316806,
+            "memory": 0.9663482196139546,
+            "per_op": {
+              "xor": {
+                "n": 372,
+                "accuracy": 0.9973118279569892
+              },
+              "recall1": {
+                "n": 359,
+                "accuracy": 0.9888579387186629
+              },
+              "recall2": {
+                "n": 356,
+                "accuracy": 0.9943820224719101
+              },
+              "xor_mem": {
+                "n": 346,
+                "accuracy": 0.9913294797687862
+              },
+              "and": {
+                "n": 344,
+                "accuracy": 1.0
+              },
+              "or": {
+                "n": 356,
+                "accuracy": 1.0
+              },
+              "parity3w": {
+                "n": 369,
+                "accuracy": 0.9701897018970189
+              },
+              "and_mem": {
+                "n": 357,
+                "accuracy": 1.0
+              },
+              "nand": {
+                "n": 337,
+                "accuracy": 0.9910979228486647
+              },
+              "nor": {
+                "n": 371,
+                "accuracy": 1.0
+              },
+              "xnor": {
+                "n": 375,
+                "accuracy": 0.9866666666666667
+              },
+              "implies": {
+                "n": 369,
+                "accuracy": 0.981029810298103
+              },
+              "copy_a": {
+                "n": 352,
+                "accuracy": 1.0
+              },
+              "recall_b1": {
+                "n": 363,
+                "accuracy": 0.9586776859504132
+              },
+              "recall_b2": {
+                "n": 351,
+                "accuracy": 0.9344729344729344
+              },
+              "xor_cross": {
+                "n": 383,
+                "accuracy": 0.9451697127937336
+              }
+            },
+            "new_ops": {
+              "n": 2901,
+              "accuracy": 0.9744915546363323
+            },
+            "legacy_ops": {
+              "n": 2859,
+              "accuracy": 0.9926547743966422
+            },
+            "per_level": {
+              "B": {
+                "n": 5760,
+                "accuracy": 0.9835069444444444
+              }
+            }
+          },
+          "legacy": {
+            "accuracy": 0.9963541666666667,
+            "mse": 0.0026157210156836897,
+            "memory": 0.9850354609929077,
+            "per_op": {
+              "xor": {
+                "n": 749,
+                "accuracy": 1.0
+              },
+              "recall1": {
+                "n": 704,
+                "accuracy": 0.9985795454545454
+              },
+              "recall2": {
+                "n": 705,
+                "accuracy": 0.9900709219858156
+              },
+              "xor_mem": {
+                "n": 726,
+                "accuracy": 0.9986225895316805
+              },
+              "and": {
+                "n": 224,
+                "accuracy": 1.0
+              },
+              "or": {
+                "n": 231,
+                "accuracy": 1.0
+              },
+              "parity3w": {
+                "n": 250,
+                "accuracy": 0.98
+              },
+              "and_mem": {
+                "n": 251,
+                "accuracy": 1.0
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 3840,
+              "accuracy": 0.9963541666666667
+            },
+            "per_level": {
+              "A": {
+                "n": 1965,
+                "accuracy": 0.9984732824427481
+              },
+              "B": {
+                "n": 1875,
+                "accuracy": 0.9941333333333333
+              }
+            }
+          },
+          "A": {
+            "accuracy": 0.996875,
+            "mse": 0.001930273015249283,
+            "memory": 0.9939879759519038,
+            "per_op": {
+              "xor": {
+                "n": 494,
+                "accuracy": 1.0
+              },
+              "recall1": {
+                "n": 463,
+                "accuracy": 0.9978401727861771
+              },
+              "recall2": {
+                "n": 499,
+                "accuracy": 0.9939879759519038
+              },
+              "xor_mem": {
+                "n": 464,
+                "accuracy": 0.9956896551724138
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1920,
+              "accuracy": 0.996875
+            },
+            "per_level": {
+              "A": {
+                "n": 1920,
+                "accuracy": 0.996875
+              }
+            }
+          },
+          "B": {
+            "accuracy": 0.9927083333333333,
+            "mse": 0.004885735437563213,
+            "memory": 0.9831937903366474,
+            "per_op": {
+              "xor": {
+                "n": 253,
+                "accuracy": 0.9960474308300395
+              },
+              "recall1": {
+                "n": 219,
+                "accuracy": 0.9954337899543378
+              },
+              "recall2": {
+                "n": 245,
+                "accuracy": 0.9877551020408163
+              },
+              "xor_mem": {
+                "n": 256,
+                "accuracy": 1.0
+              },
+              "and": {
+                "n": 237,
+                "accuracy": 1.0
+              },
+              "or": {
+                "n": 261,
+                "accuracy": 0.9885057471264368
+              },
+              "parity3w": {
+                "n": 234,
+                "accuracy": 0.9786324786324786
+              },
+              "and_mem": {
+                "n": 215,
+                "accuracy": 0.9953488372093023
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1920,
+              "accuracy": 0.9927083333333333
+            },
+            "per_level": {
+              "B": {
+                "n": 1920,
+                "accuracy": 0.9927083333333333
+              }
+            }
+          }
+        },
+        "legacy_gate": {
+          "drop": {
+            "A": -0.109375,
+            "B": -0.23281249999999998
+          },
+          "passed": true
+        },
+        "interventions": {
+          "recall2": {
+            "programs": 32,
+            "both_correct": 0.9609375,
+            "target_signed_probability_change": 0.9387496878276138,
+            "target_flip_rate": 0.9609375,
+            "previous_distractor_flip_rate": 0.0078125,
+            "current_distractor_flip_rate": 0.0390625
+          },
+          "recall_b2": {
+            "programs": 32,
+            "both_correct": 0.8984375,
+            "target_signed_probability_change": 0.8501993975978985,
+            "target_flip_rate": 0.8984375,
+            "previous_distractor_flip_rate": 0.0703125,
+            "current_distractor_flip_rate": 0.0859375
+          }
+        }
+      },
+      "relative": {
+        "scores": {
+          "extended": {
+            "accuracy": 0.7303819444444445,
+            "mse": 0.18864513223282076,
+            "memory": 0.747792849099143,
+            "per_op": {
+              "xor": {
+                "n": 372,
+                "accuracy": 0.6451612903225806
+              },
+              "recall1": {
+                "n": 359,
+                "accuracy": 0.8328690807799443
+              },
+              "recall2": {
+                "n": 356,
+                "accuracy": 0.797752808988764
+              },
+              "xor_mem": {
+                "n": 346,
+                "accuracy": 0.7745664739884393
+              },
+              "and": {
+                "n": 344,
+                "accuracy": 0.7790697674418605
+              },
+              "or": {
+                "n": 356,
+                "accuracy": 0.797752808988764
+              },
+              "parity3w": {
+                "n": 369,
+                "accuracy": 0.6991869918699187
+              },
+              "and_mem": {
+                "n": 357,
+                "accuracy": 0.7619047619047619
+              },
+              "nand": {
+                "n": 337,
+                "accuracy": 0.7181008902077152
+              },
+              "nor": {
+                "n": 371,
+                "accuracy": 0.7574123989218329
+              },
+              "xnor": {
+                "n": 375,
+                "accuracy": 0.5333333333333333
+              },
+              "implies": {
+                "n": 369,
+                "accuracy": 0.7804878048780488
+              },
+              "copy_a": {
+                "n": 352,
+                "accuracy": 0.7954545454545454
+              },
+              "recall_b1": {
+                "n": 363,
+                "accuracy": 0.6418732782369146
+              },
+              "recall_b2": {
+                "n": 351,
+                "accuracy": 0.7464387464387464
+              },
+              "xor_cross": {
+                "n": 383,
+                "accuracy": 0.6475195822454308
+              }
+            },
+            "new_ops": {
+              "n": 2901,
+              "accuracy": 0.7011375387797312
+            },
+            "legacy_ops": {
+              "n": 2859,
+              "accuracy": 0.7600559636236446
+            },
+            "per_level": {
+              "B": {
+                "n": 5760,
+                "accuracy": 0.7303819444444445
+              }
+            }
+          },
+          "legacy": {
+            "accuracy": 0.7770833333333333,
+            "mse": 0.15445608379008072,
+            "memory": 0.7717304964539007,
+            "per_op": {
+              "xor": {
+                "n": 749,
+                "accuracy": 0.636849132176235
+              },
+              "recall1": {
+                "n": 704,
+                "accuracy": 0.84375
+              },
+              "recall2": {
+                "n": 705,
+                "accuracy": 0.8354609929078014
+              },
+              "xor_mem": {
+                "n": 726,
+                "accuracy": 0.800275482093664
+              },
+              "and": {
+                "n": 224,
+                "accuracy": 0.8392857142857143
+              },
+              "or": {
+                "n": 231,
+                "accuracy": 0.8008658008658008
+              },
+              "parity3w": {
+                "n": 250,
+                "accuracy": 0.708
+              },
+              "and_mem": {
+                "n": 251,
+                "accuracy": 0.7689243027888446
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 3840,
+              "accuracy": 0.7770833333333333
+            },
+            "per_level": {
+              "A": {
+                "n": 1965,
+                "accuracy": 0.7811704834605598
+              },
+              "B": {
+                "n": 1875,
+                "accuracy": 0.7728
+              }
+            }
+          },
+          "A": {
+            "accuracy": 0.7989583333333333,
+            "mse": 0.1376370865076617,
+            "memory": 0.8597194388777555,
+            "per_op": {
+              "xor": {
+                "n": 494,
+                "accuracy": 0.6417004048582996
+              },
+              "recall1": {
+                "n": 463,
+                "accuracy": 0.896328293736501
+              },
+              "recall2": {
+                "n": 499,
+                "accuracy": 0.8597194388777555
+              },
+              "xor_mem": {
+                "n": 464,
+                "accuracy": 0.8038793103448276
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1920,
+              "accuracy": 0.7989583333333333
+            },
+            "per_level": {
+              "A": {
+                "n": 1920,
+                "accuracy": 0.7989583333333333
+              }
+            }
+          },
+          "B": {
+            "accuracy": 0.7598958333333333,
+            "mse": 0.16774759617112708,
+            "memory": 0.7476190476190476,
+            "per_op": {
+              "xor": {
+                "n": 253,
+                "accuracy": 0.6403162055335968
+              },
+              "recall1": {
+                "n": 219,
+                "accuracy": 0.8538812785388128
+              },
+              "recall2": {
+                "n": 245,
+                "accuracy": 0.8285714285714286
+              },
+              "xor_mem": {
+                "n": 256,
+                "accuracy": 0.78125
+              },
+              "and": {
+                "n": 237,
+                "accuracy": 0.7848101265822784
+              },
+              "or": {
+                "n": 261,
+                "accuracy": 0.7777777777777778
+              },
+              "parity3w": {
+                "n": 234,
+                "accuracy": 0.6666666666666666
+              },
+              "and_mem": {
+                "n": 215,
+                "accuracy": 0.7534883720930232
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1920,
+              "accuracy": 0.7598958333333333
+            },
+            "per_level": {
+              "B": {
+                "n": 1920,
+                "accuracy": 0.7598958333333333
+              }
+            }
+          }
+        },
+        "legacy_gate": {
+          "drop": {
+            "A": 0.08854166666666663,
+            "B": 0.0
+          },
+          "passed": false
+        },
+        "interventions": {
+          "recall2": {
+            "programs": 32,
+            "both_correct": 0.6015625,
+            "target_signed_probability_change": 0.4763426371130017,
+            "target_flip_rate": 0.609375,
+            "previous_distractor_flip_rate": 0.265625,
+            "current_distractor_flip_rate": 0.265625
+          },
+          "recall_b2": {
+            "programs": 32,
+            "both_correct": 0.53125,
+            "target_signed_probability_change": 0.42322525259019106,
+            "target_flip_rate": 0.53125,
+            "previous_distractor_flip_rate": 0.234375,
+            "current_distractor_flip_rate": 0.1875
+          }
+        }
+      },
+      "absolute": {
+        "scores": {
+          "extended": {
+            "accuracy": 0.975,
+            "mse": 0.020049652545368925,
+            "memory": 0.9378168107043597,
+            "per_op": {
+              "xor": {
+                "n": 372,
+                "accuracy": 0.9919354838709677
+              },
+              "recall1": {
+                "n": 359,
+                "accuracy": 0.9888579387186629
+              },
+              "recall2": {
+                "n": 356,
+                "accuracy": 0.949438202247191
+              },
+              "xor_mem": {
+                "n": 346,
+                "accuracy": 0.9942196531791907
+              },
+              "and": {
+                "n": 344,
+                "accuracy": 1.0
+              },
+              "or": {
+                "n": 356,
+                "accuracy": 1.0
+              },
+              "parity3w": {
+                "n": 369,
+                "accuracy": 0.9295392953929539
+              },
+              "and_mem": {
+                "n": 357,
+                "accuracy": 0.9915966386554622
+              },
+              "nand": {
+                "n": 337,
+                "accuracy": 0.9970326409495549
+              },
+              "nor": {
+                "n": 371,
+                "accuracy": 0.9973045822102425
+              },
+              "xnor": {
+                "n": 375,
+                "accuracy": 0.9946666666666667
+              },
+              "implies": {
+                "n": 369,
+                "accuracy": 0.997289972899729
+              },
+              "copy_a": {
+                "n": 352,
+                "accuracy": 0.9857954545454546
+              },
+              "recall_b1": {
+                "n": 363,
+                "accuracy": 0.9173553719008265
+              },
+              "recall_b2": {
+                "n": 351,
+                "accuracy": 0.9344729344729344
+              },
+              "xor_cross": {
+                "n": 383,
+                "accuracy": 0.9347258485639687
+              }
+            },
+            "new_ops": {
+              "n": 2901,
+              "accuracy": 0.9696656325405033
+            },
+            "legacy_ops": {
+              "n": 2859,
+              "accuracy": 0.9804127317243791
+            },
+            "per_level": {
+              "B": {
+                "n": 5760,
+                "accuracy": 0.975
+              }
+            }
+          },
+          "legacy": {
+            "accuracy": 0.9895833333333334,
+            "mse": 0.007600773903908255,
+            "memory": 0.9613617021276595,
+            "per_op": {
+              "xor": {
+                "n": 749,
+                "accuracy": 0.9986648865153538
+              },
+              "recall1": {
+                "n": 704,
+                "accuracy": 0.9985795454545454
+              },
+              "recall2": {
+                "n": 705,
+                "accuracy": 0.9787234042553191
+              },
+              "xor_mem": {
+                "n": 726,
+                "accuracy": 0.9944903581267218
+              },
+              "and": {
+                "n": 224,
+                "accuracy": 0.9910714285714286
+              },
+              "or": {
+                "n": 231,
+                "accuracy": 0.9913419913419913
+              },
+              "parity3w": {
+                "n": 250,
+                "accuracy": 0.944
+              },
+              "and_mem": {
+                "n": 251,
+                "accuracy": 0.9960159362549801
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 3840,
+              "accuracy": 0.9895833333333334
+            },
+            "per_level": {
+              "A": {
+                "n": 1965,
+                "accuracy": 0.9928753180661578
+              },
+              "B": {
+                "n": 1875,
+                "accuracy": 0.9861333333333333
+              }
+            }
+          },
+          "A": {
+            "accuracy": 0.9927083333333333,
+            "mse": 0.006150428119757354,
+            "memory": 0.9879759519038076,
+            "per_op": {
+              "xor": {
+                "n": 494,
+                "accuracy": 0.9979757085020243
+              },
+              "recall1": {
+                "n": 463,
+                "accuracy": 0.9978401727861771
+              },
+              "recall2": {
+                "n": 499,
+                "accuracy": 0.9879759519038076
+              },
+              "xor_mem": {
+                "n": 464,
+                "accuracy": 0.9870689655172413
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1920,
+              "accuracy": 0.9927083333333333
+            },
+            "per_level": {
+              "A": {
+                "n": 1920,
+                "accuracy": 0.9927083333333333
+              }
+            }
+          },
+          "B": {
+            "accuracy": 0.9848958333333333,
+            "mse": 0.009665504739592509,
+            "memory": 0.9470608756323042,
+            "per_op": {
+              "xor": {
+                "n": 253,
+                "accuracy": 1.0
+              },
+              "recall1": {
+                "n": 219,
+                "accuracy": 1.0
+              },
+              "recall2": {
+                "n": 245,
+                "accuracy": 0.9795918367346939
+              },
+              "xor_mem": {
+                "n": 256,
+                "accuracy": 1.0
+              },
+              "and": {
+                "n": 237,
+                "accuracy": 1.0
+              },
+              "or": {
+                "n": 261,
+                "accuracy": 0.9923371647509579
+              },
+              "parity3w": {
+                "n": 234,
+                "accuracy": 0.9145299145299145
+              },
+              "and_mem": {
+                "n": 215,
+                "accuracy": 0.9906976744186047
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1920,
+              "accuracy": 0.9848958333333333
+            },
+            "per_level": {
+              "B": {
+                "n": 1920,
+                "accuracy": 0.9848958333333333
+              }
+            }
+          }
+        },
+        "legacy_gate": {
+          "drop": {
+            "A": -0.10520833333333335,
+            "B": -0.22499999999999998
+          },
+          "passed": true
+        },
+        "interventions": {
+          "recall2": {
+            "programs": 32,
+            "both_correct": 0.875,
+            "target_signed_probability_change": 0.8583271277309459,
+            "target_flip_rate": 0.875,
+            "previous_distractor_flip_rate": 0.09375,
+            "current_distractor_flip_rate": 0.09375
+          },
+          "recall_b2": {
+            "programs": 32,
+            "both_correct": 0.8828125,
+            "target_signed_probability_change": 0.8515090328314885,
+            "target_flip_rate": 0.8828125,
+            "previous_distractor_flip_rate": 0.1015625,
+            "current_distractor_flip_rate": 0.0703125
+          }
+        }
+      },
+      "original_redesign": {
+        "scores": {
+          "extended": {
+            "accuracy": 0.9788194444444445,
+            "mse": 0.01665601670453107,
+            "memory": 0.9280948194577499,
+            "per_op": {
+              "xor": {
+                "n": 372,
+                "accuracy": 0.9919354838709677
+              },
+              "recall1": {
+                "n": 359,
+                "accuracy": 0.9916434540389972
+              },
+              "recall2": {
+                "n": 356,
+                "accuracy": 0.9578651685393258
+              },
+              "xor_mem": {
+                "n": 346,
+                "accuracy": 0.9942196531791907
+              },
+              "and": {
+                "n": 344,
+                "accuracy": 1.0
+              },
+              "or": {
+                "n": 356,
+                "accuracy": 1.0
+              },
+              "parity3w": {
+                "n": 369,
+                "accuracy": 0.940379403794038
+              },
+              "and_mem": {
+                "n": 357,
+                "accuracy": 0.988795518207283
+              },
+              "nand": {
+                "n": 337,
+                "accuracy": 1.0
+              },
+              "nor": {
+                "n": 371,
+                "accuracy": 0.9973045822102425
+              },
+              "xnor": {
+                "n": 375,
+                "accuracy": 0.968
+              },
+              "implies": {
+                "n": 369,
+                "accuracy": 0.997289972899729
+              },
+              "copy_a": {
+                "n": 352,
+                "accuracy": 0.9971590909090909
+              },
+              "recall_b1": {
+                "n": 363,
+                "accuracy": 0.9807162534435262
+              },
+              "recall_b2": {
+                "n": 351,
+                "accuracy": 0.886039886039886
+              },
+              "xor_cross": {
+                "n": 383,
+                "accuracy": 0.9712793733681462
+              }
+            },
+            "new_ops": {
+              "n": 2901,
+              "accuracy": 0.974836263357463
+            },
+            "legacy_ops": {
+              "n": 2859,
+              "accuracy": 0.9828611402588318
+            },
+            "per_level": {
+              "B": {
+                "n": 5760,
+                "accuracy": 0.9788194444444445
+              }
+            }
+          },
+          "legacy": {
+            "accuracy": 0.98828125,
+            "mse": 0.00849851230416936,
+            "memory": 0.9626524822695035,
+            "per_op": {
+              "xor": {
+                "n": 749,
+                "accuracy": 0.9973297730307076
+              },
+              "recall1": {
+                "n": 704,
+                "accuracy": 0.9957386363636364
+              },
+              "recall2": {
+                "n": 705,
+                "accuracy": 0.9773049645390071
+              },
+              "xor_mem": {
+                "n": 726,
+                "accuracy": 0.9986225895316805
+              },
+              "and": {
+                "n": 224,
+                "accuracy": 0.9955357142857143
+              },
+              "or": {
+                "n": 231,
+                "accuracy": 0.9913419913419913
+              },
+              "parity3w": {
+                "n": 250,
+                "accuracy": 0.948
+              },
+              "and_mem": {
+                "n": 251,
+                "accuracy": 0.9721115537848606
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 3840,
+              "accuracy": 0.98828125
+            },
+            "per_level": {
+              "A": {
+                "n": 1965,
+                "accuracy": 0.9944020356234097
+              },
+              "B": {
+                "n": 1875,
+                "accuracy": 0.9818666666666667
+              }
+            }
+          },
+          "A": {
+            "accuracy": 0.9953125,
+            "mse": 0.003459528144007715,
+            "memory": 0.9839679358717435,
+            "per_op": {
+              "xor": {
+                "n": 494,
+                "accuracy": 1.0
+              },
+              "recall1": {
+                "n": 463,
+                "accuracy": 0.9978401727861771
+              },
+              "recall2": {
+                "n": 499,
+                "accuracy": 0.9839679358717435
+              },
+              "xor_mem": {
+                "n": 464,
+                "accuracy": 1.0
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1920,
+              "accuracy": 0.9953125
+            },
+            "per_level": {
+              "A": {
+                "n": 1920,
+                "accuracy": 0.9953125
+              }
+            }
+          },
+          "B": {
+            "accuracy": 0.984375,
+            "mse": 0.01121829899252426,
+            "memory": 0.9473486830629688,
+            "per_op": {
+              "xor": {
+                "n": 253,
+                "accuracy": 1.0
+              },
+              "recall1": {
+                "n": 219,
+                "accuracy": 1.0
+              },
+              "recall2": {
+                "n": 245,
+                "accuracy": 0.9673469387755103
+              },
+              "xor_mem": {
+                "n": 256,
+                "accuracy": 1.0
+              },
+              "and": {
+                "n": 237,
+                "accuracy": 1.0
+              },
+              "or": {
+                "n": 261,
+                "accuracy": 0.9961685823754789
+              },
+              "parity3w": {
+                "n": 234,
+                "accuracy": 0.9273504273504274
+              },
+              "and_mem": {
+                "n": 215,
+                "accuracy": 0.9813953488372092
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1920,
+              "accuracy": 0.984375
+            },
+            "per_level": {
+              "B": {
+                "n": 1920,
+                "accuracy": 0.984375
+              }
+            }
+          }
+        },
+        "legacy_gate": {
+          "drop": {
+            "A": -0.10781250000000009,
+            "B": -0.22447916666666667
+          },
+          "passed": true
+        },
+        "interventions": {
+          "recall2": {
+            "programs": 32,
+            "both_correct": 0.8515625,
+            "target_signed_probability_change": 0.8528238364804583,
+            "target_flip_rate": 0.8515625,
+            "previous_distractor_flip_rate": 0.1484375,
+            "current_distractor_flip_rate": 0.1015625
+          },
+          "recall_b2": {
+            "programs": 32,
+            "both_correct": 0.859375,
+            "target_signed_probability_change": 0.796865400396247,
+            "target_flip_rate": 0.859375,
+            "previous_distractor_flip_rate": 0.09375,
+            "current_distractor_flip_rate": 0.109375
+          }
+        }
+      },
+      "original_coverage": {
+        "scores": {
+          "extended": {
+            "accuracy": 0.9899305555555555,
+            "mse": 0.008446581019069751,
+            "memory": 0.9646938486574917,
+            "per_op": {
+              "xor": {
+                "n": 372,
+                "accuracy": 1.0
+              },
+              "recall1": {
+                "n": 359,
+                "accuracy": 1.0
+              },
+              "recall2": {
+                "n": 356,
+                "accuracy": 0.9915730337078652
+              },
+              "xor_mem": {
+                "n": 346,
+                "accuracy": 1.0
+              },
+              "and": {
+                "n": 344,
+                "accuracy": 1.0
+              },
+              "or": {
+                "n": 356,
+                "accuracy": 1.0
+              },
+              "parity3w": {
+                "n": 369,
+                "accuracy": 0.9566395663956639
+              },
+              "and_mem": {
+                "n": 357,
+                "accuracy": 0.9915966386554622
+              },
+              "nand": {
+                "n": 337,
+                "accuracy": 0.9940652818991098
+              },
+              "nor": {
+                "n": 371,
+                "accuracy": 0.9892183288409704
+              },
+              "xnor": {
+                "n": 375,
+                "accuracy": 1.0
+              },
+              "implies": {
+                "n": 369,
+                "accuracy": 0.997289972899729
+              },
+              "copy_a": {
+                "n": 352,
+                "accuracy": 0.9971590909090909
+              },
+              "recall_b1": {
+                "n": 363,
+                "accuracy": 0.9944903581267218
+              },
+              "recall_b2": {
+                "n": 351,
+                "accuracy": 0.9458689458689459
+              },
+              "xor_cross": {
+                "n": 383,
+                "accuracy": 0.9817232375979112
+              }
+            },
+            "new_ops": {
+              "n": 2901,
+              "accuracy": 0.9875904860392968
+            },
+            "legacy_ops": {
+              "n": 2859,
+              "accuracy": 0.9923050017488633
+            },
+            "per_level": {
+              "B": {
+                "n": 5760,
+                "accuracy": 0.9899305555555555
+              }
+            }
+          },
+          "legacy": {
+            "accuracy": 0.9958333333333333,
+            "mse": 0.003207350704510598,
+            "memory": 0.9785815602836879,
+            "per_op": {
+              "xor": {
+                "n": 749,
+                "accuracy": 1.0
+              },
+              "recall1": {
+                "n": 704,
+                "accuracy": 1.0
+              },
+              "recall2": {
+                "n": 705,
+                "accuracy": 0.9971631205673759
+              },
+              "xor_mem": {
+                "n": 726,
+                "accuracy": 0.9986225895316805
+              },
+              "and": {
+                "n": 224,
+                "accuracy": 1.0
+              },
+              "or": {
+                "n": 231,
+                "accuracy": 1.0
+              },
+              "parity3w": {
+                "n": 250,
+                "accuracy": 0.96
+              },
+              "and_mem": {
+                "n": 251,
+                "accuracy": 0.9880478087649402
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 3840,
+              "accuracy": 0.9958333333333333
+            },
+            "per_level": {
+              "A": {
+                "n": 1965,
+                "accuracy": 0.9994910941475827
+              },
+              "B": {
+                "n": 1875,
+                "accuracy": 0.992
+              }
+            }
+          },
+          "A": {
+            "accuracy": 0.9984375,
+            "mse": 0.0012942233823943499,
+            "memory": 0.9939879759519038,
+            "per_op": {
+              "xor": {
+                "n": 494,
+                "accuracy": 1.0
+              },
+              "recall1": {
+                "n": 463,
+                "accuracy": 1.0
+              },
+              "recall2": {
+                "n": 499,
+                "accuracy": 0.9939879759519038
+              },
+              "xor_mem": {
+                "n": 464,
+                "accuracy": 1.0
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1920,
+              "accuracy": 0.9984375
+            },
+            "per_level": {
+              "A": {
+                "n": 1920,
+                "accuracy": 0.9984375
+              }
+            }
+          },
+          "B": {
+            "accuracy": 0.9932291666666667,
+            "mse": 0.005038621185763595,
+            "memory": 0.9743589743589743,
+            "per_op": {
+              "xor": {
+                "n": 253,
+                "accuracy": 1.0
+              },
+              "recall1": {
+                "n": 219,
+                "accuracy": 1.0
+              },
+              "recall2": {
+                "n": 245,
+                "accuracy": 1.0
+              },
+              "xor_mem": {
+                "n": 256,
+                "accuracy": 1.0
+              },
+              "and": {
+                "n": 237,
+                "accuracy": 1.0
+              },
+              "or": {
+                "n": 261,
+                "accuracy": 1.0
+              },
+              "parity3w": {
+                "n": 234,
+                "accuracy": 0.9487179487179487
+              },
+              "and_mem": {
+                "n": 215,
+                "accuracy": 0.9953488372093023
+              }
+            },
+            "new_ops": null,
+            "legacy_ops": {
+              "n": 1920,
+              "accuracy": 0.9932291666666667
+            },
+            "per_level": {
+              "B": {
+                "n": 1920,
+                "accuracy": 0.9932291666666667
+              }
+            }
+          }
+        },
+        "legacy_gate": {
+          "drop": {
+            "A": -0.11093750000000002,
+            "B": -0.2333333333333334
+          },
+          "passed": true
+        },
+        "interventions": {
+          "recall2": {
+            "programs": 32,
+            "both_correct": 0.984375,
+            "target_signed_probability_change": 0.957899986501076,
+            "target_flip_rate": 0.984375,
+            "previous_distractor_flip_rate": 0.015625,
+            "current_distractor_flip_rate": 0.015625
+          },
+          "recall_b2": {
+            "programs": 32,
+            "both_correct": 0.8671875,
+            "target_signed_probability_change": 0.8123019649415928,
+            "target_flip_rate": 0.8671875,
+            "previous_distractor_flip_rate": 0.0859375,
+            "current_distractor_flip_rate": 0.0390625
+          }
+        }
+      }
+    },
+    "baseline": {
+      "A": {
+        "accuracy": 0.8875,
+        "mse": 0.10197970760169454,
+        "memory": 0.7254509018036072,
+        "per_op": {
+          "xor": {
+            "n": 494,
+            "accuracy": 0.9858299595141701
+          },
+          "recall1": {
+            "n": 463,
+            "accuracy": 0.9546436285097192
+          },
+          "recall2": {
+            "n": 499,
+            "accuracy": 0.7254509018036072
+          },
+          "xor_mem": {
+            "n": 464,
+            "accuracy": 0.8900862068965517
+          }
+        },
+        "new_ops": null,
+        "legacy_ops": {
+          "n": 1920,
+          "accuracy": 0.8875
+        },
+        "per_level": {
+          "A": {
+            "n": 1920,
+            "accuracy": 0.8875
+          }
+        }
+      },
+      "B": {
+        "accuracy": 0.7598958333333333,
+        "mse": 0.16484728303020219,
+        "memory": 0.5861590790162219,
+        "per_op": {
+          "xor": {
+            "n": 253,
+            "accuracy": 0.7984189723320159
+          },
+          "recall1": {
+            "n": 219,
+            "accuracy": 0.7214611872146118
+          },
+          "recall2": {
+            "n": 245,
+            "accuracy": 0.6979591836734694
+          },
+          "xor_mem": {
+            "n": 256,
+            "accuracy": 0.5625
+          },
+          "and": {
+            "n": 237,
+            "accuracy": 0.9535864978902954
+          },
+          "or": {
+            "n": 261,
+            "accuracy": 0.9693486590038314
+          },
+          "parity3w": {
+            "n": 234,
+            "accuracy": 0.47435897435897434
+          },
+          "and_mem": {
+            "n": 215,
+            "accuracy": 0.9023255813953488
+          }
+        },
+        "new_ops": null,
+        "legacy_ops": {
+          "n": 1920,
+          "accuracy": 0.7598958333333333
+        },
+        "per_level": {
+          "B": {
+            "n": 1920,
+            "accuracy": 0.7598958333333333
+          }
+        }
+      }
+    },
+    "paired_vs_original": {
+      "original_redesign": {
+        "extended": {
+          "delta": 0.0046875000000000016,
+          "interval95": [
+            0.00017361111111111513,
+            0.009379340277777802
+          ]
+        },
+        "legacy": {
+          "delta": 0.008072916666666667,
+          "interval95": [
+            0.0039062499999999965,
+            0.012500000000000004
+          ]
+        },
+        "A": {
+          "delta": 0.0015624999999999944,
+          "interval95": [
+            -0.0020833333333333502,
+            0.005729166666666667
+          ]
+        },
+        "B": {
+          "delta": 0.008333333333333349,
+          "interval95": [
+            0.002083333333333357,
+            0.014583333333333361
+          ]
+        },
+        "lag2": {
+          "delta": 0.04247495118281635,
+          "interval95": [
+            0.019659276582665,
+            0.06509074066559438
+          ]
+        }
+      },
+      "original_coverage": {
+        "extended": {
+          "delta": -0.006423611111111112,
+          "interval95": [
+            -0.010763888888888894,
+            -0.0017361111111111143
+          ]
+        },
+        "legacy": {
+          "delta": 0.0005208333333333315,
+          "interval95": [
+            -0.0018229166666666758,
+            0.0028645833333333353
+          ]
+        },
+        "A": {
+          "delta": -0.0015625000000000049,
+          "interval95": [
+            -0.004687500000000015,
+            0.0015625000000000049
+          ]
+        },
+        "B": {
+          "delta": -0.0005208333333333315,
+          "interval95": [
+            -0.005208333333333339,
+            0.004166666666666676
+          ]
+        },
+        "lag2": {
+          "delta": -0.004293511315983226,
+          "interval95": [
+            -0.02435946824617889,
+            0.015657250498111848
+          ]
+        }
+      }
+    }
+  },
+  "model_checkpoints": {
+    "fused": {
+      "file": "model.json",
+      "fingerprint": "837d24a355377b6535ab56824de4e6dbe583c2b6632c64d5b87f7b82e4f1501c",
+      "sha256": "f1a97a8ac22f0027c2491e9f5e32386ee9ad752ee103487ea660c801028d40f3"
+    },
+    "relative": {
+      "file": "relative.json",
+      "fingerprint": "8b68fe212dcc74307b8736272a26377a3d53976a27a89f24efc9a932f4870544",
+      "sha256": "293d7cf991e67e3d67092caac01ea2281d8d88b820e7d840e1749bca8de7b6f5"
+    },
+    "absolute": {
+      "file": "absolute.json",
+      "fingerprint": "59bac81270813f288d7122728874c75a1badb36dab6e257fc08f55efe87d15c6",
+      "sha256": "6288da677c61e246b6e006861da12a4d021ca44c7f17c0c95ddc41a3ca05ed25"
+    }
+  },
+  "test_observation_sha256": {
+    "independent_data/A.npz": "b4598b3cbdc6b20422ceb37e89745869b48190aa556e85098b78f7b4e33cd726",
+    "independent_data/B.npz": "71f167361529a61bba37ff664bca1bb6ba3186e6aa68d94169fa623cc9cb1709",
+    "chosen_data/extended.npz": "b69ccbf2f8d8d0b3d71f63620749d5bced516af9898a89dcdaf4c8dbf1e22762",
+    "chosen_data/legacy.npz": "c8e175cf9187fdc79227a9e51cd0d3996e422ad1850c1c70cc0c68798055090e",
+    "chosen_data/A.npz": "365b09d2d9574ef0b11437b44376cdf72935fe7923ae97411bd7c8f00d2578c1",
+    "chosen_data/B.npz": "67d4b0bb2ef768de62c5f8af1b221b668fc533bc3d2daf9544daa32fe26333fe",
+    "chosen_data/interventions.npz": "e46dc5fc66c695f57e240ec57e476a792f544e50d5b49303af9b5f69c0bcad0a",
+    "original_redesign_data/extended.npz": "28afc27b67179ec31b1dba50dd5dcb638ad7c41584e4620eef354d0ba0b9cb06",
+    "original_redesign_data/legacy.npz": "147ea12694cee483e30bcb1a3070d0e75abfd34aa5122ddf35abdff601aed632",
+    "original_redesign_data/A.npz": "e5b30e311f963fc42f7338fb487a21fc047bd0d8a73eb0537d8309a99095827a",
+    "original_redesign_data/B.npz": "e21b1a6043232cfa4c5174eaec7856b1baa95d3b0538a9c34bd4ee92aba18d7a",
+    "original_redesign_data/interventions.npz": "136615cbd56c5b9f1e252d3c0e8c1b0f94d504b1ab3fa0c0d49c27431063233d",
+    "original_coverage_data/extended.npz": "c7ae3eb50abc2ac8091f794700ab0a8ad573f9f405983b955eb384f4269bbd47",
+    "original_coverage_data/legacy.npz": "d224e7738fd4dba5453bef526073bf0ced54669068c31a8fc606ee0fd9f26f4c",
+    "original_coverage_data/A.npz": "c891cc31ca0ced41a21e6c6bac8a4d28e52555471f11b0fc9921400baaffda55",
+    "original_coverage_data/B.npz": "38abab6b2763ca536c8d5ba30e656d65313ea89329fbc155c658157961b5f06f",
+    "original_coverage_data/interventions.npz": "67988d8010636b0bb4a90391407d46a8b5ae6b989487a39dd6cfc5216adcd8f0"
+  },
+  "verified_epoch_records": 1400,
+  "test_replay": true
+}
