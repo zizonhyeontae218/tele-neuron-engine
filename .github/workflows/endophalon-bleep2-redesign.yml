@@ -1,0 +1,85 @@
+name: Bleep2 full redesign matched budget
+
+on:
+  push:
+    branches: [endophalon3]
+    paths:
+      - .github/workflows/endophalon-bleep2-redesign.yml
+      - configs/endophalon_bleep2_redesign/**
+      - src/tele_neuron/endophalon_bleep2_redesign/**
+      - scripts/train_endophalon_bleep2_redesign.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bleep2-redesign-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+
+jobs:
+  train:
+    if: github.ref == 'refs/heads/endophalon3'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [woven_bridge, isolated_banks, wide_interface]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e . -r requirements.txt numpy==2.3.5
+      - name: Check graph, gradient and checkpoint behavior
+        run: python -m pytest -q tests/test_endophalon_bleep2_redesign.py
+      - name: Train profile with the original Bleep2 budget
+        env:
+          PROFILE: ${{ matrix.profile }}
+        run: python -u scripts/train_endophalon_bleep2_redesign.py train --profile "$PROFILE" --output "$RUNNER_TEMP/$PROFILE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bleep2-redesign-${{ matrix.profile }}
+          path: ${{ runner.temp }}/${{ matrix.profile }}/
+          retention-days: 90
+          overwrite: true
+          if-no-files-found: error
+
+  compare:
+    needs: train
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e . -r requirements.txt numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: "bleep2-redesign-*"
+          path: ${{ runner.temp }}/models
+      - name: Freeze checkpoint and compare on independent streams
+        shell: bash
+        run: |
+          mkdir "$RUNNER_TEMP/profiles"
+          for profile in woven_bridge isolated_banks wide_interface; do
+            mv "$RUNNER_TEMP/models/bleep2-redesign-$profile" "$RUNNER_TEMP/profiles/$profile"
+          done
+          out="$RUNNER_TEMP/comparison"
+          python -u scripts/train_endophalon_bleep2_redesign.py test --runs "$RUNNER_TEMP/profiles" --output "$out"
+          cat "$out/summary.md" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bleep2-redesign-comparison
+          path: ${{ runner.temp }}/comparison/
+          retention-days: 90
+          overwrite: true
+          if-no-files-found: warn

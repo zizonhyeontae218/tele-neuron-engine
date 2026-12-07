@@ -21,6 +21,7 @@
 
 - `archive-endophalon.yml` — Contains archive-endophalon data.
 - `endophalon-bleem-followup.yml` — Contains endophalon-bleem-followup data.
+- `endophalon-bleep2-redesign.yml` — Contains endophalon-bleep2-redesign data.
 - `endophalon-bleep2.yml` — Contains endophalon-bleep2 data.
 - `endophalon3-independent.yml` — Contains endophalon3-independent data.
 - `endophalon3-io120.yml` — Contains endophalon3-io120 data.
@@ -87,6 +88,10 @@
 - `from_scratch.json` — Contains from scratch data.
 
 ## `configs/endophalon_bleep2`
+
+- `experiment.json` — Contains experiment data.
+
+## `configs/endophalon_bleep2_redesign`
 
 - `experiment.json` — Contains experiment data.
 
@@ -491,6 +496,10 @@
 - `protocol.md` — Endophalon Bleep2 학습 프로토콜.
 - `report.md` — Endophalon Bleep2 학습 및 시험 결과.
 
+## `docs/endophalon_bleep2_redesign`
+
+- `protocol.md` — Endophalon Bleep2 전면 재설계 · 원본 예산 비교.
+
 ## `docs/endophalon_learning`
 
 - `README.md` — Endophalon 3 A/B 학습법 실험.
@@ -722,6 +731,7 @@
 - `train_endophalon_bleem.py` — Contains train endophalon bleem data.
 - `train_endophalon_bleem_from_scratch.py` — Contains train endophalon bleem from scratch data.
 - `train_endophalon_bleep2.py` — Contains train endophalon bleep2 data.
+- `train_endophalon_bleep2_redesign.py` — Contains train endophalon bleep2 redesign data.
 - `verify_backup_consolidation.py` — Contains verify backup consolidation data.
 
 ## `src/tele_neuron`
@@ -835,6 +845,14 @@
 - `physical.py` — Contains physical data.
 - `runtime.py` — Contains runtime data.
 
+## `src/tele_neuron/endophalon_bleep2_redesign`
+
+- `__init__.py` — Contains   init   data.
+- `__main__.py` — Contains   main   data.
+- `head.py` — Contains head data.
+- `physical.py` — Contains physical data.
+- `runtime.py` — Contains runtime data.
+
 ## `src/tele_neuron/endophalon_plus`
 
 - `__init__.py` — Teleneuron-Endophalon-Plus: preset-routed reservoir on the Plus physics base.
@@ -892,6 +910,7 @@
 - `test_endophalon_bleem_followup.py` — Contains test endophalon bleem followup data.
 - `test_endophalon_bleep2_head.py` — Contains test endophalon bleep2 head data.
 - `test_endophalon_bleep2_physical.py` — Contains test endophalon bleep2 physical data.
+- `test_endophalon_bleep2_redesign.py` — Contains test endophalon bleep2 redesign data.
 - `test_endophalon_bleep2_runtime.py` — Contains test endophalon bleep2 runtime data.
 - `test_endophalon_plus.py` — Provides the _tiny_payload function.
 - `test_endophalon_pro.py` — Provides the _tiny_payload function.
