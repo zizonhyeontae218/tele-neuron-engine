@@ -44,3 +44,4 @@ Old 3 variants were removed; only experiment history remains in endophalon3_deve
 - [Endophalon Bleem readout and reservoir experiments](endophalon_bleem/README.md)
 - [Endophalon Bleep2 32-zone redesign and training](endophalon_bleep2/report.md)
 - [Endophalon Bleep2 full redesign under the original budget](endophalon_bleep2_redesign/report.md)
+- [Endophalon 5 shared-state 4-bit arithmetic experiment](endophalon5/serial_report.md)

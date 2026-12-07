@@ -1,0 +1,2531 @@
+{
+  "actions": "https://github.com/zizonhyeontae218/tele-neuron-engine/actions/runs/47739299045",
+  "artifacts": [
+    {
+      "digest": "sha256:5a8edb660caf5bc27cb6c0e4d9393a290e0dd0c79ab1c2553c744e2ec776afff",
+      "expired": false,
+      "id": 16025745034,
+      "name": "endophalon5-serial-modular",
+      "size_in_bytes": 224144
+    },
+    {
+      "digest": "sha256:3e11bb95429574b982414251ab82f70cd4688bf5292751569718f71f3bcbe9c8",
+      "expired": false,
+      "id": 16025381837,
+      "name": "endophalon5-serial-comparison",
+      "size_in_bytes": 14395580
+    },
+    {
+      "digest": "sha256:00af79734395acbbfe5db55168533035580138148c78a9494679c699e957641a",
+      "expired": false,
+      "id": 16023954891,
+      "name": "endophalon5-serial-woven_bridge",
+      "size_in_bytes": 442991
+    }
+  ],
+  "selection": {
+    "revision": "28b4df90b2add896ea709c4ac2950099cd30b382",
+    "config_hash": "b0a92506fae2ebd2f64952351fe949edad6b1e84aaee6f7cbe0b1907fb73302d",
+    "run": "47739299045",
+    "chosen": "base48",
+    "validation": {
+      "base32": {
+        "seed": 98502,
+        "epoch": 87,
+        "scores": {
+          "mixed": {
+            "logic": {
+              "accuracy": 0.948,
+              "n": 250
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9,
+                "n": 10
+              },
+              "recall1": {
+                "accuracy": 1.0,
+                "n": 14
+              },
+              "recall2": {
+                "accuracy": 0.8,
+                "n": 20
+              },
+              "xor_mem": {
+                "accuracy": 1.0,
+                "n": 13
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 19
+              },
+              "or": {
+                "accuracy": 0.9411764705882353,
+                "n": 17
+              },
+              "parity3w": {
+                "accuracy": 0.8888888888888888,
+                "n": 18
+              },
+              "and_mem": {
+                "accuracy": 0.9285714285714286,
+                "n": 14
+              },
+              "nand": {
+                "accuracy": 1.0,
+                "n": 18
+              },
+              "nor": {
+                "accuracy": 1.0,
+                "n": 12
+              },
+              "xnor": {
+                "accuracy": 1.0,
+                "n": 22
+              },
+              "implies": {
+                "accuracy": 1.0,
+                "n": 15
+              },
+              "copy_a": {
+                "accuracy": 0.9285714285714286,
+                "n": 14
+              },
+              "recall_b1": {
+                "accuracy": 1.0,
+                "n": 13
+              },
+              "recall_b2": {
+                "accuracy": 0.875,
+                "n": 16
+              },
+              "xor_cross": {
+                "accuracy": 0.9333333333333333,
+                "n": 15
+              }
+            },
+            "arithmetic": {
+              "add": {
+                "exact_word": {
+                  "accuracy": 0.8522727272727273,
+                  "n": 264
+                },
+                "long_propagation": {
+                  "accuracy": 0.0,
+                  "n": 28
+                },
+                "result_bits": {
+                  "accuracy": 0.9696969696969697,
+                  "n": 1056
+                },
+                "flag_bits": {
+                  "accuracy": 0.9772727272727273,
+                  "n": 1056
+                },
+                "final_flag": {
+                  "accuracy": 0.9128787878787878,
+                  "n": 264
+                }
+              },
+              "sub": {
+                "exact_word": {
+                  "accuracy": 0.7977099236641222,
+                  "n": 262
+                },
+                "long_propagation": {
+                  "accuracy": 0.0,
+                  "n": 31
+                },
+                "result_bits": {
+                  "accuracy": 0.9475190839694656,
+                  "n": 1048
+                },
+                "flag_bits": {
+                  "accuracy": 0.9646946564885496,
+                  "n": 1048
+                },
+                "final_flag": {
+                  "accuracy": 0.8625954198473282,
+                  "n": 262
+                }
+              }
+            }
+          },
+          "extended": {
+            "logic": {
+              "accuracy": 0.9359375,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9908256880733946,
+                "n": 109
+              },
+              "recall1": {
+                "accuracy": 0.9743589743589743,
+                "n": 117
+              },
+              "recall2": {
+                "accuracy": 0.853448275862069,
+                "n": 116
+              },
+              "xor_mem": {
+                "accuracy": 0.9487179487179487,
+                "n": 117
+              },
+              "and": {
+                "accuracy": 0.9583333333333334,
+                "n": 120
+              },
+              "or": {
+                "accuracy": 0.984251968503937,
+                "n": 127
+              },
+              "parity3w": {
+                "accuracy": 0.776595744680851,
+                "n": 94
+              },
+              "and_mem": {
+                "accuracy": 0.9557522123893806,
+                "n": 113
+              },
+              "nand": {
+                "accuracy": 0.9924242424242424,
+                "n": 132
+              },
+              "nor": {
+                "accuracy": 0.9661016949152542,
+                "n": 118
+              },
+              "xnor": {
+                "accuracy": 0.9322033898305084,
+                "n": 118
+              },
+              "implies": {
+                "accuracy": 0.990909090909091,
+                "n": 110
+              },
+              "copy_a": {
+                "accuracy": 0.9833333333333333,
+                "n": 120
+              },
+              "recall_b1": {
+                "accuracy": 0.9411764705882353,
+                "n": 153
+              },
+              "recall_b2": {
+                "accuracy": 0.8203125,
+                "n": 128
+              },
+              "xor_cross": {
+                "accuracy": 0.8828125,
+                "n": 128
+              }
+            }
+          },
+          "A": {
+            "logic": {
+              "accuracy": 0.9270833333333334,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9836065573770492,
+                "n": 244
+              },
+              "recall1": {
+                "accuracy": 0.9578059071729957,
+                "n": 237
+              },
+              "recall2": {
+                "accuracy": 0.8401639344262295,
+                "n": 244
+              },
+              "xor_mem": {
+                "accuracy": 0.9276595744680851,
+                "n": 235
+              }
+            }
+          },
+          "B": {
+            "logic": {
+              "accuracy": 0.9114583333333334,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9615384615384616,
+                "n": 130
+              },
+              "recall1": {
+                "accuracy": 0.9495798319327731,
+                "n": 119
+              },
+              "recall2": {
+                "accuracy": 0.8064516129032258,
+                "n": 124
+              },
+              "xor_mem": {
+                "accuracy": 0.9396551724137931,
+                "n": 116
+              },
+              "and": {
+                "accuracy": 0.941747572815534,
+                "n": 103
+              },
+              "or": {
+                "accuracy": 0.9444444444444444,
+                "n": 126
+              },
+              "parity3w": {
+                "accuracy": 0.8099173553719008,
+                "n": 121
+              },
+              "and_mem": {
+                "accuracy": 0.9421487603305785,
+                "n": 121
+              }
+            }
+          }
+        },
+        "order": [
+          true,
+          0.051249999999999934,
+          -0.7977099236641222,
+          -0.8249913254684247,
+          -0.9359375
+        ],
+        "parameters": 16770,
+        "training_events": 18682,
+        "optimizer_seconds": 29.676987596000004,
+        "fingerprint": "b50c31ec42420a5df8ed9e91109a44069e570bdfba59eae0b49345cb60f3408c",
+        "replay": {
+          "streams": [
+            101000,
+            101001
+          ],
+          "events": 64,
+          "clock": 1056,
+          "resume_exact": true
+        },
+        "reference": {
+          "extended": {
+            "logic": {
+              "accuracy": 0.9901041666666667,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.981651376146789,
+                "n": 109
+              },
+              "recall1": {
+                "accuracy": 1.0,
+                "n": 117
+              },
+              "recall2": {
+                "accuracy": 1.0,
+                "n": 116
+              },
+              "xor_mem": {
+                "accuracy": 0.9914529914529915,
+                "n": 117
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 120
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 127
+              },
+              "parity3w": {
+                "accuracy": 0.9893617021276596,
+                "n": 94
+              },
+              "and_mem": {
+                "accuracy": 1.0,
+                "n": 113
+              },
+              "nand": {
+                "accuracy": 0.9848484848484849,
+                "n": 132
+              },
+              "nor": {
+                "accuracy": 1.0,
+                "n": 118
+              },
+              "xnor": {
+                "accuracy": 0.9915254237288136,
+                "n": 118
+              },
+              "implies": {
+                "accuracy": 1.0,
+                "n": 110
+              },
+              "copy_a": {
+                "accuracy": 0.9916666666666667,
+                "n": 120
+              },
+              "recall_b1": {
+                "accuracy": 0.9869281045751634,
+                "n": 153
+              },
+              "recall_b2": {
+                "accuracy": 0.9453125,
+                "n": 128
+              },
+              "xor_cross": {
+                "accuracy": 0.984375,
+                "n": 128
+              }
+            }
+          },
+          "A": {
+            "logic": {
+              "accuracy": 0.996875,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 1.0,
+                "n": 244
+              },
+              "recall1": {
+                "accuracy": 0.9957805907172996,
+                "n": 237
+              },
+              "recall2": {
+                "accuracy": 0.9918032786885246,
+                "n": 244
+              },
+              "xor_mem": {
+                "accuracy": 1.0,
+                "n": 235
+              }
+            }
+          },
+          "B": {
+            "logic": {
+              "accuracy": 0.9927083333333333,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 1.0,
+                "n": 130
+              },
+              "recall1": {
+                "accuracy": 1.0,
+                "n": 119
+              },
+              "recall2": {
+                "accuracy": 0.9838709677419355,
+                "n": 124
+              },
+              "xor_mem": {
+                "accuracy": 0.9827586206896551,
+                "n": 116
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 103
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 126
+              },
+              "parity3w": {
+                "accuracy": 0.9752066115702479,
+                "n": 121
+              },
+              "and_mem": {
+                "accuracy": 1.0,
+                "n": 121
+              }
+            }
+          }
+        }
+      },
+      "base48": {
+        "seed": 98502,
+        "epoch": 86,
+        "scores": {
+          "mixed": {
+            "logic": {
+              "accuracy": 0.948,
+              "n": 250
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 1.0,
+                "n": 10
+              },
+              "recall1": {
+                "accuracy": 0.9285714285714286,
+                "n": 14
+              },
+              "recall2": {
+                "accuracy": 0.95,
+                "n": 20
+              },
+              "xor_mem": {
+                "accuracy": 1.0,
+                "n": 13
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 19
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 17
+              },
+              "parity3w": {
+                "accuracy": 0.8333333333333334,
+                "n": 18
+              },
+              "and_mem": {
+                "accuracy": 0.9285714285714286,
+                "n": 14
+              },
+              "nand": {
+                "accuracy": 1.0,
+                "n": 18
+              },
+              "nor": {
+                "accuracy": 1.0,
+                "n": 12
+              },
+              "xnor": {
+                "accuracy": 0.9545454545454546,
+                "n": 22
+              },
+              "implies": {
+                "accuracy": 1.0,
+                "n": 15
+              },
+              "copy_a": {
+                "accuracy": 0.9285714285714286,
+                "n": 14
+              },
+              "recall_b1": {
+                "accuracy": 1.0,
+                "n": 13
+              },
+              "recall_b2": {
+                "accuracy": 0.875,
+                "n": 16
+              },
+              "xor_cross": {
+                "accuracy": 0.8,
+                "n": 15
+              }
+            },
+            "arithmetic": {
+              "add": {
+                "exact_word": {
+                  "accuracy": 0.8106060606060606,
+                  "n": 264
+                },
+                "long_propagation": {
+                  "accuracy": 0.0,
+                  "n": 28
+                },
+                "result_bits": {
+                  "accuracy": 0.9545454545454546,
+                  "n": 1056
+                },
+                "flag_bits": {
+                  "accuracy": 0.9772727272727273,
+                  "n": 1056
+                },
+                "final_flag": {
+                  "accuracy": 0.9128787878787878,
+                  "n": 264
+                }
+              },
+              "sub": {
+                "exact_word": {
+                  "accuracy": 0.7862595419847328,
+                  "n": 262
+                },
+                "long_propagation": {
+                  "accuracy": 0.0,
+                  "n": 31
+                },
+                "result_bits": {
+                  "accuracy": 0.9465648854961832,
+                  "n": 1048
+                },
+                "flag_bits": {
+                  "accuracy": 0.9637404580152672,
+                  "n": 1048
+                },
+                "final_flag": {
+                  "accuracy": 0.8549618320610687,
+                  "n": 262
+                }
+              }
+            }
+          },
+          "extended": {
+            "logic": {
+              "accuracy": 0.9578125,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.981651376146789,
+                "n": 109
+              },
+              "recall1": {
+                "accuracy": 0.9829059829059829,
+                "n": 117
+              },
+              "recall2": {
+                "accuracy": 0.8706896551724138,
+                "n": 116
+              },
+              "xor_mem": {
+                "accuracy": 0.9658119658119658,
+                "n": 117
+              },
+              "and": {
+                "accuracy": 0.975,
+                "n": 120
+              },
+              "or": {
+                "accuracy": 0.984251968503937,
+                "n": 127
+              },
+              "parity3w": {
+                "accuracy": 0.8829787234042553,
+                "n": 94
+              },
+              "and_mem": {
+                "accuracy": 0.9734513274336283,
+                "n": 113
+              },
+              "nand": {
+                "accuracy": 0.9848484848484849,
+                "n": 132
+              },
+              "nor": {
+                "accuracy": 0.9830508474576272,
+                "n": 118
+              },
+              "xnor": {
+                "accuracy": 0.9830508474576272,
+                "n": 118
+              },
+              "implies": {
+                "accuracy": 0.990909090909091,
+                "n": 110
+              },
+              "copy_a": {
+                "accuracy": 0.9916666666666667,
+                "n": 120
+              },
+              "recall_b1": {
+                "accuracy": 0.9738562091503268,
+                "n": 153
+              },
+              "recall_b2": {
+                "accuracy": 0.8515625,
+                "n": 128
+              },
+              "xor_cross": {
+                "accuracy": 0.9375,
+                "n": 128
+              }
+            }
+          },
+          "A": {
+            "logic": {
+              "accuracy": 0.9583333333333334,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9836065573770492,
+                "n": 244
+              },
+              "recall1": {
+                "accuracy": 0.9915611814345991,
+                "n": 237
+              },
+              "recall2": {
+                "accuracy": 0.8688524590163934,
+                "n": 244
+              },
+              "xor_mem": {
+                "accuracy": 0.9914893617021276,
+                "n": 235
+              }
+            }
+          },
+          "B": {
+            "logic": {
+              "accuracy": 0.9427083333333334,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9846153846153847,
+                "n": 130
+              },
+              "recall1": {
+                "accuracy": 0.9915966386554622,
+                "n": 119
+              },
+              "recall2": {
+                "accuracy": 0.8790322580645161,
+                "n": 124
+              },
+              "xor_mem": {
+                "accuracy": 0.9655172413793104,
+                "n": 116
+              },
+              "and": {
+                "accuracy": 0.9805825242718447,
+                "n": 103
+              },
+              "or": {
+                "accuracy": 0.9841269841269841,
+                "n": 126
+              },
+              "parity3w": {
+                "accuracy": 0.7933884297520661,
+                "n": 121
+              },
+              "and_mem": {
+                "accuracy": 0.9669421487603306,
+                "n": 121
+              }
+            }
+          }
+        },
+        "order": [
+          true,
+          0.019999999999999934,
+          -0.7862595419847328,
+          -0.7984328012953967,
+          -0.9578125
+        ],
+        "parameters": 16868,
+        "training_events": 18682,
+        "optimizer_seconds": 29.437093841999996,
+        "fingerprint": "a97ac68ac29bfed67c905f403968819b3aa8a872d3490cd21909210152174fcb",
+        "replay": {
+          "streams": [
+            101000,
+            101001
+          ],
+          "events": 64,
+          "clock": 1056,
+          "resume_exact": true
+        },
+        "reference": {
+          "extended": {
+            "logic": {
+              "accuracy": 0.9901041666666667,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.981651376146789,
+                "n": 109
+              },
+              "recall1": {
+                "accuracy": 1.0,
+                "n": 117
+              },
+              "recall2": {
+                "accuracy": 1.0,
+                "n": 116
+              },
+              "xor_mem": {
+                "accuracy": 0.9914529914529915,
+                "n": 117
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 120
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 127
+              },
+              "parity3w": {
+                "accuracy": 0.9893617021276596,
+                "n": 94
+              },
+              "and_mem": {
+                "accuracy": 1.0,
+                "n": 113
+              },
+              "nand": {
+                "accuracy": 0.9848484848484849,
+                "n": 132
+              },
+              "nor": {
+                "accuracy": 1.0,
+                "n": 118
+              },
+              "xnor": {
+                "accuracy": 0.9915254237288136,
+                "n": 118
+              },
+              "implies": {
+                "accuracy": 1.0,
+                "n": 110
+              },
+              "copy_a": {
+                "accuracy": 0.9916666666666667,
+                "n": 120
+              },
+              "recall_b1": {
+                "accuracy": 0.9869281045751634,
+                "n": 153
+              },
+              "recall_b2": {
+                "accuracy": 0.9453125,
+                "n": 128
+              },
+              "xor_cross": {
+                "accuracy": 0.984375,
+                "n": 128
+              }
+            }
+          },
+          "A": {
+            "logic": {
+              "accuracy": 0.996875,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 1.0,
+                "n": 244
+              },
+              "recall1": {
+                "accuracy": 0.9957805907172996,
+                "n": 237
+              },
+              "recall2": {
+                "accuracy": 0.9918032786885246,
+                "n": 244
+              },
+              "xor_mem": {
+                "accuracy": 1.0,
+                "n": 235
+              }
+            }
+          },
+          "B": {
+            "logic": {
+              "accuracy": 0.9927083333333333,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 1.0,
+                "n": 130
+              },
+              "recall1": {
+                "accuracy": 1.0,
+                "n": 119
+              },
+              "recall2": {
+                "accuracy": 0.9838709677419355,
+                "n": 124
+              },
+              "xor_mem": {
+                "accuracy": 0.9827586206896551,
+                "n": 116
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 103
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 126
+              },
+              "parity3w": {
+                "accuracy": 0.9752066115702479,
+                "n": 121
+              },
+              "and_mem": {
+                "accuracy": 1.0,
+                "n": 121
+              }
+            }
+          }
+        }
+      },
+      "modular48": {
+        "seed": 98502,
+        "epoch": 97,
+        "scores": {
+          "mixed": {
+            "logic": {
+              "accuracy": 0.94,
+              "n": 250
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 1.0,
+                "n": 10
+              },
+              "recall1": {
+                "accuracy": 0.7857142857142857,
+                "n": 14
+              },
+              "recall2": {
+                "accuracy": 0.9,
+                "n": 20
+              },
+              "xor_mem": {
+                "accuracy": 1.0,
+                "n": 13
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 19
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 17
+              },
+              "parity3w": {
+                "accuracy": 0.8888888888888888,
+                "n": 18
+              },
+              "and_mem": {
+                "accuracy": 1.0,
+                "n": 14
+              },
+              "nand": {
+                "accuracy": 1.0,
+                "n": 18
+              },
+              "nor": {
+                "accuracy": 0.9166666666666666,
+                "n": 12
+              },
+              "xnor": {
+                "accuracy": 1.0,
+                "n": 22
+              },
+              "implies": {
+                "accuracy": 1.0,
+                "n": 15
+              },
+              "copy_a": {
+                "accuracy": 0.9285714285714286,
+                "n": 14
+              },
+              "recall_b1": {
+                "accuracy": 0.9230769230769231,
+                "n": 13
+              },
+              "recall_b2": {
+                "accuracy": 0.8125,
+                "n": 16
+              },
+              "xor_cross": {
+                "accuracy": 0.8666666666666667,
+                "n": 15
+              }
+            },
+            "arithmetic": {
+              "add": {
+                "exact_word": {
+                  "accuracy": 0.8863636363636364,
+                  "n": 264
+                },
+                "long_propagation": {
+                  "accuracy": 0.14285714285714285,
+                  "n": 28
+                },
+                "result_bits": {
+                  "accuracy": 0.9734848484848485,
+                  "n": 1056
+                },
+                "flag_bits": {
+                  "accuracy": 0.9810606060606061,
+                  "n": 1056
+                },
+                "final_flag": {
+                  "accuracy": 0.928030303030303,
+                  "n": 264
+                }
+              },
+              "sub": {
+                "exact_word": {
+                  "accuracy": 0.7748091603053435,
+                  "n": 262
+                },
+                "long_propagation": {
+                  "accuracy": 0.0,
+                  "n": 31
+                },
+                "result_bits": {
+                  "accuracy": 0.9456106870229007,
+                  "n": 1048
+                },
+                "flag_bits": {
+                  "accuracy": 0.9570610687022901,
+                  "n": 1048
+                },
+                "final_flag": {
+                  "accuracy": 0.8358778625954199,
+                  "n": 262
+                }
+              }
+            }
+          },
+          "extended": {
+            "logic": {
+              "accuracy": 0.9442708333333333,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.981651376146789,
+                "n": 109
+              },
+              "recall1": {
+                "accuracy": 0.9914529914529915,
+                "n": 117
+              },
+              "recall2": {
+                "accuracy": 0.9137931034482759,
+                "n": 116
+              },
+              "xor_mem": {
+                "accuracy": 0.9658119658119658,
+                "n": 117
+              },
+              "and": {
+                "accuracy": 0.9833333333333333,
+                "n": 120
+              },
+              "or": {
+                "accuracy": 0.9763779527559056,
+                "n": 127
+              },
+              "parity3w": {
+                "accuracy": 0.7446808510638298,
+                "n": 94
+              },
+              "and_mem": {
+                "accuracy": 0.9557522123893806,
+                "n": 113
+              },
+              "nand": {
+                "accuracy": 0.9924242424242424,
+                "n": 132
+              },
+              "nor": {
+                "accuracy": 0.9491525423728814,
+                "n": 118
+              },
+              "xnor": {
+                "accuracy": 0.9915254237288136,
+                "n": 118
+              },
+              "implies": {
+                "accuracy": 0.990909090909091,
+                "n": 110
+              },
+              "copy_a": {
+                "accuracy": 0.9833333333333333,
+                "n": 120
+              },
+              "recall_b1": {
+                "accuracy": 0.9150326797385621,
+                "n": 153
+              },
+              "recall_b2": {
+                "accuracy": 0.8125,
+                "n": 128
+              },
+              "xor_cross": {
+                "accuracy": 0.9375,
+                "n": 128
+              }
+            }
+          },
+          "A": {
+            "logic": {
+              "accuracy": 0.9333333333333333,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9795081967213115,
+                "n": 244
+              },
+              "recall1": {
+                "accuracy": 0.9662447257383966,
+                "n": 237
+              },
+              "recall2": {
+                "accuracy": 0.8360655737704918,
+                "n": 244
+              },
+              "xor_mem": {
+                "accuracy": 0.9531914893617022,
+                "n": 235
+              }
+            }
+          },
+          "B": {
+            "logic": {
+              "accuracy": 0.925,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9615384615384616,
+                "n": 130
+              },
+              "recall1": {
+                "accuracy": 0.9915966386554622,
+                "n": 119
+              },
+              "recall2": {
+                "accuracy": 0.8225806451612904,
+                "n": 124
+              },
+              "xor_mem": {
+                "accuracy": 0.9655172413793104,
+                "n": 116
+              },
+              "and": {
+                "accuracy": 0.9805825242718447,
+                "n": 103
+              },
+              "or": {
+                "accuracy": 0.9841269841269841,
+                "n": 126
+              },
+              "parity3w": {
+                "accuracy": 0.743801652892562,
+                "n": 121
+              },
+              "and_mem": {
+                "accuracy": 0.9586776859504132,
+                "n": 121
+              }
+            }
+          }
+        },
+        "order": [
+          true,
+          0.03770833333333326,
+          -0.7748091603053435,
+          -0.8305863983344899,
+          -0.9442708333333333
+        ],
+        "parameters": 16868,
+        "training_events": 18682,
+        "optimizer_seconds": 14.962657497999999,
+        "fingerprint": "7f6db531f5f07bea07ae02b17c6522d2b38bb4e75b100e9cc99ad7485d697547",
+        "replay": {
+          "streams": [
+            101000,
+            101001
+          ],
+          "events": 64,
+          "clock": 1056,
+          "resume_exact": true
+        },
+        "reference": {
+          "extended": {
+            "logic": {
+              "accuracy": 0.9901041666666667,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.981651376146789,
+                "n": 109
+              },
+              "recall1": {
+                "accuracy": 1.0,
+                "n": 117
+              },
+              "recall2": {
+                "accuracy": 1.0,
+                "n": 116
+              },
+              "xor_mem": {
+                "accuracy": 0.9914529914529915,
+                "n": 117
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 120
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 127
+              },
+              "parity3w": {
+                "accuracy": 0.9893617021276596,
+                "n": 94
+              },
+              "and_mem": {
+                "accuracy": 1.0,
+                "n": 113
+              },
+              "nand": {
+                "accuracy": 0.9848484848484849,
+                "n": 132
+              },
+              "nor": {
+                "accuracy": 1.0,
+                "n": 118
+              },
+              "xnor": {
+                "accuracy": 0.9915254237288136,
+                "n": 118
+              },
+              "implies": {
+                "accuracy": 1.0,
+                "n": 110
+              },
+              "copy_a": {
+                "accuracy": 0.9916666666666667,
+                "n": 120
+              },
+              "recall_b1": {
+                "accuracy": 0.9869281045751634,
+                "n": 153
+              },
+              "recall_b2": {
+                "accuracy": 0.9453125,
+                "n": 128
+              },
+              "xor_cross": {
+                "accuracy": 0.984375,
+                "n": 128
+              }
+            }
+          },
+          "A": {
+            "logic": {
+              "accuracy": 0.996875,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 1.0,
+                "n": 244
+              },
+              "recall1": {
+                "accuracy": 0.9957805907172996,
+                "n": 237
+              },
+              "recall2": {
+                "accuracy": 0.9918032786885246,
+                "n": 244
+              },
+              "xor_mem": {
+                "accuracy": 1.0,
+                "n": 235
+              }
+            }
+          },
+          "B": {
+            "logic": {
+              "accuracy": 0.9927083333333333,
+              "n": 960
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 1.0,
+                "n": 130
+              },
+              "recall1": {
+                "accuracy": 1.0,
+                "n": 119
+              },
+              "recall2": {
+                "accuracy": 0.9838709677419355,
+                "n": 124
+              },
+              "xor_mem": {
+                "accuracy": 0.9827586206896551,
+                "n": 116
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 103
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 126
+              },
+              "parity3w": {
+                "accuracy": 0.9752066115702479,
+                "n": 121
+              },
+              "and_mem": {
+                "accuracy": 1.0,
+                "n": 121
+              }
+            }
+          }
+        }
+      }
+    },
+    "source": "837d24a355377b6535ab56824de4e6dbe583c2b6632c64d5b87f7b82e4f1501c"
+  },
+  "result": {
+    "revision": "28b4df90b2add896ea709c4ac2950099cd30b382",
+    "config_hash": "b0a92506fae2ebd2f64952351fe949edad6b1e84aaee6f7cbe0b1907fb73302d",
+    "run": "47739299045",
+    "selection_hash": "61cd0a4ec34fbb639daeedc537b4e33bb72acc993bd03c7854015cd8c6dea063",
+    "chosen": "base48",
+    "reference": {
+      "extended": {
+        "logic": {
+          "accuracy": 0.9880208333333333,
+          "n": 3840
+        },
+        "logic_ops": {
+          "xor": {
+            "accuracy": 0.9959349593495935,
+            "n": 246
+          },
+          "recall1": {
+            "accuracy": 0.9955555555555555,
+            "n": 225
+          },
+          "recall2": {
+            "accuracy": 0.9919354838709677,
+            "n": 248
+          },
+          "xor_mem": {
+            "accuracy": 0.9957446808510638,
+            "n": 235
+          },
+          "and": {
+            "accuracy": 0.9961538461538462,
+            "n": 260
+          },
+          "or": {
+            "accuracy": 1.0,
+            "n": 242
+          },
+          "parity3w": {
+            "accuracy": 0.9647058823529412,
+            "n": 255
+          },
+          "and_mem": {
+            "accuracy": 0.9913793103448276,
+            "n": 232
+          },
+          "nand": {
+            "accuracy": 1.0,
+            "n": 237
+          },
+          "nor": {
+            "accuracy": 1.0,
+            "n": 201
+          },
+          "xnor": {
+            "accuracy": 0.9867256637168141,
+            "n": 226
+          },
+          "implies": {
+            "accuracy": 1.0,
+            "n": 258
+          },
+          "copy_a": {
+            "accuracy": 1.0,
+            "n": 236
+          },
+          "recall_b1": {
+            "accuracy": 0.9785407725321889,
+            "n": 233
+          },
+          "recall_b2": {
+            "accuracy": 0.9609375,
+            "n": 256
+          },
+          "xor_cross": {
+            "accuracy": 0.956,
+            "n": 250
+          }
+        }
+      },
+      "A": {
+        "logic": {
+          "accuracy": 0.9989583333333333,
+          "n": 1920
+        },
+        "logic_ops": {
+          "xor": {
+            "accuracy": 1.0,
+            "n": 475
+          },
+          "recall1": {
+            "accuracy": 1.0,
+            "n": 495
+          },
+          "recall2": {
+            "accuracy": 0.9977973568281938,
+            "n": 454
+          },
+          "xor_mem": {
+            "accuracy": 0.9979838709677419,
+            "n": 496
+          }
+        }
+      },
+      "B": {
+        "logic": {
+          "accuracy": 0.9942708333333333,
+          "n": 1920
+        },
+        "logic_ops": {
+          "xor": {
+            "accuracy": 1.0,
+            "n": 195
+          },
+          "recall1": {
+            "accuracy": 0.9922779922779923,
+            "n": 259
+          },
+          "recall2": {
+            "accuracy": 0.9915966386554622,
+            "n": 238
+          },
+          "xor_mem": {
+            "accuracy": 1.0,
+            "n": 228
+          },
+          "and": {
+            "accuracy": 1.0,
+            "n": 250
+          },
+          "or": {
+            "accuracy": 0.9919678714859438,
+            "n": 249
+          },
+          "parity3w": {
+            "accuracy": 0.9846743295019157,
+            "n": 261
+          },
+          "and_mem": {
+            "accuracy": 0.9958333333333333,
+            "n": 240
+          }
+        }
+      }
+    },
+    "results": {
+      "base32": {
+        "scores": {
+          "mixed": {
+            "logic": {
+              "accuracy": 0.9373333333333334,
+              "n": 750
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.8974358974358975,
+                "n": 39
+              },
+              "recall1": {
+                "accuracy": 0.967741935483871,
+                "n": 31
+              },
+              "recall2": {
+                "accuracy": 0.9069767441860465,
+                "n": 43
+              },
+              "xor_mem": {
+                "accuracy": 0.9375,
+                "n": 48
+              },
+              "and": {
+                "accuracy": 0.9846153846153847,
+                "n": 65
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 45
+              },
+              "parity3w": {
+                "accuracy": 0.75,
+                "n": 36
+              },
+              "and_mem": {
+                "accuracy": 0.8867924528301887,
+                "n": 53
+              },
+              "nand": {
+                "accuracy": 1.0,
+                "n": 57
+              },
+              "nor": {
+                "accuracy": 1.0,
+                "n": 36
+              },
+              "xnor": {
+                "accuracy": 0.9433962264150944,
+                "n": 53
+              },
+              "implies": {
+                "accuracy": 0.9803921568627451,
+                "n": 51
+              },
+              "copy_a": {
+                "accuracy": 0.9782608695652174,
+                "n": 46
+              },
+              "recall_b1": {
+                "accuracy": 0.98,
+                "n": 50
+              },
+              "recall_b2": {
+                "accuracy": 0.8,
+                "n": 45
+              },
+              "xor_cross": {
+                "accuracy": 0.9230769230769231,
+                "n": 52
+              }
+            },
+            "arithmetic": {
+              "add": {
+                "exact_word": {
+                  "accuracy": 0.829971181556196,
+                  "n": 694
+                },
+                "long_propagation": {
+                  "accuracy": 0.0,
+                  "n": 70
+                },
+                "result_bits": {
+                  "accuracy": 0.9600144092219021,
+                  "n": 2776
+                },
+                "flag_bits": {
+                  "accuracy": 0.9715417867435159,
+                  "n": 2776
+                },
+                "final_flag": {
+                  "accuracy": 0.8861671469740634,
+                  "n": 694
+                }
+              },
+              "sub": {
+                "exact_word": {
+                  "accuracy": 0.773121387283237,
+                  "n": 692
+                },
+                "long_propagation": {
+                  "accuracy": 0.0,
+                  "n": 73
+                },
+                "result_bits": {
+                  "accuracy": 0.9440028901734104,
+                  "n": 2768
+                },
+                "flag_bits": {
+                  "accuracy": 0.9790462427745664,
+                  "n": 2768
+                },
+                "final_flag": {
+                  "accuracy": 0.9176300578034682,
+                  "n": 692
+                }
+              }
+            }
+          },
+          "extended": {
+            "logic": {
+              "accuracy": 0.9359375,
+              "n": 3840
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.975609756097561,
+                "n": 246
+              },
+              "recall1": {
+                "accuracy": 0.96,
+                "n": 225
+              },
+              "recall2": {
+                "accuracy": 0.842741935483871,
+                "n": 248
+              },
+              "xor_mem": {
+                "accuracy": 0.9361702127659575,
+                "n": 235
+              },
+              "and": {
+                "accuracy": 0.9846153846153847,
+                "n": 260
+              },
+              "or": {
+                "accuracy": 0.9710743801652892,
+                "n": 242
+              },
+              "parity3w": {
+                "accuracy": 0.8156862745098039,
+                "n": 255
+              },
+              "and_mem": {
+                "accuracy": 0.9612068965517241,
+                "n": 232
+              },
+              "nand": {
+                "accuracy": 0.9915611814345991,
+                "n": 237
+              },
+              "nor": {
+                "accuracy": 0.9900497512437811,
+                "n": 201
+              },
+              "xnor": {
+                "accuracy": 0.9646017699115044,
+                "n": 226
+              },
+              "implies": {
+                "accuracy": 0.9728682170542635,
+                "n": 258
+              },
+              "copy_a": {
+                "accuracy": 0.9915254237288136,
+                "n": 236
+              },
+              "recall_b1": {
+                "accuracy": 0.9484978540772532,
+                "n": 233
+              },
+              "recall_b2": {
+                "accuracy": 0.83984375,
+                "n": 256
+              },
+              "xor_cross": {
+                "accuracy": 0.856,
+                "n": 250
+              }
+            }
+          },
+          "A": {
+            "logic": {
+              "accuracy": 0.9333333333333333,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9747368421052631,
+                "n": 475
+              },
+              "recall1": {
+                "accuracy": 0.9555555555555556,
+                "n": 495
+              },
+              "recall2": {
+                "accuracy": 0.8656387665198237,
+                "n": 454
+              },
+              "xor_mem": {
+                "accuracy": 0.9334677419354839,
+                "n": 496
+              }
+            }
+          },
+          "B": {
+            "logic": {
+              "accuracy": 0.9145833333333333,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9692307692307692,
+                "n": 195
+              },
+              "recall1": {
+                "accuracy": 0.9536679536679536,
+                "n": 259
+              },
+              "recall2": {
+                "accuracy": 0.8277310924369747,
+                "n": 238
+              },
+              "xor_mem": {
+                "accuracy": 0.9298245614035088,
+                "n": 228
+              },
+              "and": {
+                "accuracy": 0.968,
+                "n": 250
+              },
+              "or": {
+                "accuracy": 0.963855421686747,
+                "n": 249
+              },
+              "parity3w": {
+                "accuracy": 0.7969348659003831,
+                "n": 261
+              },
+              "and_mem": {
+                "accuracy": 0.9208333333333333,
+                "n": 240
+              }
+            }
+          }
+        },
+        "logic_drop": {
+          "A": 0.06562499999999993,
+          "B": 0.07968750000000002
+        },
+        "logic_gate": false,
+        "arithmetic_gate": false,
+        "interventions": {
+          "add_0": {
+            "operands": [
+              [
+                14,
+                1
+              ],
+              [
+                15,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              true
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          },
+          "add_1": {
+            "operands": [
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              false
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          },
+          "sub_0": {
+            "operands": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              true
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          },
+          "sub_1": {
+            "operands": [
+              [
+                8,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              false
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          }
+        },
+        "fingerprint": "b50c31ec42420a5df8ed9e91109a44069e570bdfba59eae0b49345cb60f3408c"
+      },
+      "base48": {
+        "scores": {
+          "mixed": {
+            "logic": {
+              "accuracy": 0.96,
+              "n": 750
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9743589743589743,
+                "n": 39
+              },
+              "recall1": {
+                "accuracy": 0.967741935483871,
+                "n": 31
+              },
+              "recall2": {
+                "accuracy": 0.9302325581395349,
+                "n": 43
+              },
+              "xor_mem": {
+                "accuracy": 0.9583333333333334,
+                "n": 48
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 65
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 45
+              },
+              "parity3w": {
+                "accuracy": 0.75,
+                "n": 36
+              },
+              "and_mem": {
+                "accuracy": 0.9811320754716981,
+                "n": 53
+              },
+              "nand": {
+                "accuracy": 1.0,
+                "n": 57
+              },
+              "nor": {
+                "accuracy": 1.0,
+                "n": 36
+              },
+              "xnor": {
+                "accuracy": 1.0,
+                "n": 53
+              },
+              "implies": {
+                "accuracy": 1.0,
+                "n": 51
+              },
+              "copy_a": {
+                "accuracy": 0.9347826086956522,
+                "n": 46
+              },
+              "recall_b1": {
+                "accuracy": 0.96,
+                "n": 50
+              },
+              "recall_b2": {
+                "accuracy": 0.9111111111111111,
+                "n": 45
+              },
+              "xor_cross": {
+                "accuracy": 0.9230769230769231,
+                "n": 52
+              }
+            },
+            "arithmetic": {
+              "add": {
+                "exact_word": {
+                  "accuracy": 0.792507204610951,
+                  "n": 694
+                },
+                "long_propagation": {
+                  "accuracy": 0.014285714285714285,
+                  "n": 70
+                },
+                "result_bits": {
+                  "accuracy": 0.9456051873198847,
+                  "n": 2776
+                },
+                "flag_bits": {
+                  "accuracy": 0.9722622478386167,
+                  "n": 2776
+                },
+                "final_flag": {
+                  "accuracy": 0.8890489913544669,
+                  "n": 694
+                }
+              },
+              "sub": {
+                "exact_word": {
+                  "accuracy": 0.8049132947976878,
+                  "n": 692
+                },
+                "long_propagation": {
+                  "accuracy": 0.0,
+                  "n": 73
+                },
+                "result_bits": {
+                  "accuracy": 0.953757225433526,
+                  "n": 2768
+                },
+                "flag_bits": {
+                  "accuracy": 0.9754335260115607,
+                  "n": 2768
+                },
+                "final_flag": {
+                  "accuracy": 0.9017341040462428,
+                  "n": 692
+                }
+              }
+            }
+          },
+          "extended": {
+            "logic": {
+              "accuracy": 0.9518229166666666,
+              "n": 3840
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.967479674796748,
+                "n": 246
+              },
+              "recall1": {
+                "accuracy": 0.96,
+                "n": 225
+              },
+              "recall2": {
+                "accuracy": 0.8911290322580645,
+                "n": 248
+              },
+              "xor_mem": {
+                "accuracy": 0.9659574468085106,
+                "n": 235
+              },
+              "and": {
+                "accuracy": 0.9653846153846154,
+                "n": 260
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 242
+              },
+              "parity3w": {
+                "accuracy": 0.8431372549019608,
+                "n": 255
+              },
+              "and_mem": {
+                "accuracy": 0.978448275862069,
+                "n": 232
+              },
+              "nand": {
+                "accuracy": 0.9873417721518988,
+                "n": 237
+              },
+              "nor": {
+                "accuracy": 0.9850746268656716,
+                "n": 201
+              },
+              "xnor": {
+                "accuracy": 0.9823008849557522,
+                "n": 226
+              },
+              "implies": {
+                "accuracy": 0.9767441860465116,
+                "n": 258
+              },
+              "copy_a": {
+                "accuracy": 0.9915254237288136,
+                "n": 236
+              },
+              "recall_b1": {
+                "accuracy": 0.9527896995708155,
+                "n": 233
+              },
+              "recall_b2": {
+                "accuracy": 0.87890625,
+                "n": 256
+              },
+              "xor_cross": {
+                "accuracy": 0.924,
+                "n": 250
+              }
+            }
+          },
+          "A": {
+            "logic": {
+              "accuracy": 0.9645833333333333,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.991578947368421,
+                "n": 475
+              },
+              "recall1": {
+                "accuracy": 0.9818181818181818,
+                "n": 495
+              },
+              "recall2": {
+                "accuracy": 0.9008810572687225,
+                "n": 454
+              },
+              "xor_mem": {
+                "accuracy": 0.9798387096774194,
+                "n": 496
+              }
+            }
+          },
+          "B": {
+            "logic": {
+              "accuracy": 0.9494791666666667,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9897435897435898,
+                "n": 195
+              },
+              "recall1": {
+                "accuracy": 0.9806949806949807,
+                "n": 259
+              },
+              "recall2": {
+                "accuracy": 0.8907563025210085,
+                "n": 238
+              },
+              "xor_mem": {
+                "accuracy": 0.9605263157894737,
+                "n": 228
+              },
+              "and": {
+                "accuracy": 0.992,
+                "n": 250
+              },
+              "or": {
+                "accuracy": 0.9879518072289156,
+                "n": 249
+              },
+              "parity3w": {
+                "accuracy": 0.8390804597701149,
+                "n": 261
+              },
+              "and_mem": {
+                "accuracy": 0.9666666666666667,
+                "n": 240
+              }
+            }
+          }
+        },
+        "logic_drop": {
+          "A": 0.03437499999999993,
+          "B": 0.044791666666666674
+        },
+        "logic_gate": false,
+        "arithmetic_gate": false,
+        "interventions": {
+          "add_0": {
+            "operands": [
+              [
+                14,
+                1
+              ],
+              [
+                15,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              true
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          },
+          "add_1": {
+            "operands": [
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              false
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          },
+          "sub_0": {
+            "operands": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              true
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          },
+          "sub_1": {
+            "operands": [
+              [
+                8,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              false
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          }
+        },
+        "fingerprint": "a97ac68ac29bfed67c905f403968819b3aa8a872d3490cd21909210152174fcb"
+      },
+      "modular48": {
+        "scores": {
+          "mixed": {
+            "logic": {
+              "accuracy": 0.9413333333333334,
+              "n": 750
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9743589743589743,
+                "n": 39
+              },
+              "recall1": {
+                "accuracy": 1.0,
+                "n": 31
+              },
+              "recall2": {
+                "accuracy": 0.8604651162790697,
+                "n": 43
+              },
+              "xor_mem": {
+                "accuracy": 0.875,
+                "n": 48
+              },
+              "and": {
+                "accuracy": 1.0,
+                "n": 65
+              },
+              "or": {
+                "accuracy": 1.0,
+                "n": 45
+              },
+              "parity3w": {
+                "accuracy": 0.75,
+                "n": 36
+              },
+              "and_mem": {
+                "accuracy": 0.9245283018867925,
+                "n": 53
+              },
+              "nand": {
+                "accuracy": 1.0,
+                "n": 57
+              },
+              "nor": {
+                "accuracy": 1.0,
+                "n": 36
+              },
+              "xnor": {
+                "accuracy": 1.0,
+                "n": 53
+              },
+              "implies": {
+                "accuracy": 0.9803921568627451,
+                "n": 51
+              },
+              "copy_a": {
+                "accuracy": 1.0,
+                "n": 46
+              },
+              "recall_b1": {
+                "accuracy": 0.88,
+                "n": 50
+              },
+              "recall_b2": {
+                "accuracy": 0.8,
+                "n": 45
+              },
+              "xor_cross": {
+                "accuracy": 0.9615384615384616,
+                "n": 52
+              }
+            },
+            "arithmetic": {
+              "add": {
+                "exact_word": {
+                  "accuracy": 0.8011527377521613,
+                  "n": 694
+                },
+                "long_propagation": {
+                  "accuracy": 0.02857142857142857,
+                  "n": 70
+                },
+                "result_bits": {
+                  "accuracy": 0.9506484149855908,
+                  "n": 2776
+                },
+                "flag_bits": {
+                  "accuracy": 0.9719020172910663,
+                  "n": 2776
+                },
+                "final_flag": {
+                  "accuracy": 0.8890489913544669,
+                  "n": 694
+                }
+              },
+              "sub": {
+                "exact_word": {
+                  "accuracy": 0.7615606936416185,
+                  "n": 692
+                },
+                "long_propagation": {
+                  "accuracy": 0.0136986301369863,
+                  "n": 73
+                },
+                "result_bits": {
+                  "accuracy": 0.942557803468208,
+                  "n": 2768
+                },
+                "flag_bits": {
+                  "accuracy": 0.974349710982659,
+                  "n": 2768
+                },
+                "final_flag": {
+                  "accuracy": 0.9017341040462428,
+                  "n": 692
+                }
+              }
+            }
+          },
+          "extended": {
+            "logic": {
+              "accuracy": 0.94296875,
+              "n": 3840
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.991869918699187,
+                "n": 246
+              },
+              "recall1": {
+                "accuracy": 0.9866666666666667,
+                "n": 225
+              },
+              "recall2": {
+                "accuracy": 0.8870967741935484,
+                "n": 248
+              },
+              "xor_mem": {
+                "accuracy": 0.9702127659574468,
+                "n": 235
+              },
+              "and": {
+                "accuracy": 0.9730769230769231,
+                "n": 260
+              },
+              "or": {
+                "accuracy": 0.987603305785124,
+                "n": 242
+              },
+              "parity3w": {
+                "accuracy": 0.8313725490196079,
+                "n": 255
+              },
+              "and_mem": {
+                "accuracy": 0.9482758620689655,
+                "n": 232
+              },
+              "nand": {
+                "accuracy": 0.9915611814345991,
+                "n": 237
+              },
+              "nor": {
+                "accuracy": 0.9850746268656716,
+                "n": 201
+              },
+              "xnor": {
+                "accuracy": 0.9601769911504425,
+                "n": 226
+              },
+              "implies": {
+                "accuracy": 0.9883720930232558,
+                "n": 258
+              },
+              "copy_a": {
+                "accuracy": 0.9830508474576272,
+                "n": 236
+              },
+              "recall_b1": {
+                "accuracy": 0.9184549356223176,
+                "n": 233
+              },
+              "recall_b2": {
+                "accuracy": 0.8203125,
+                "n": 256
+              },
+              "xor_cross": {
+                "accuracy": 0.888,
+                "n": 250
+              }
+            }
+          },
+          "A": {
+            "logic": {
+              "accuracy": 0.9375,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9768421052631578,
+                "n": 475
+              },
+              "recall1": {
+                "accuracy": 0.9636363636363636,
+                "n": 495
+              },
+              "recall2": {
+                "accuracy": 0.8656387665198237,
+                "n": 454
+              },
+              "xor_mem": {
+                "accuracy": 0.9395161290322581,
+                "n": 496
+              }
+            }
+          },
+          "B": {
+            "logic": {
+              "accuracy": 0.9171875,
+              "n": 1920
+            },
+            "logic_ops": {
+              "xor": {
+                "accuracy": 0.9692307692307692,
+                "n": 195
+              },
+              "recall1": {
+                "accuracy": 0.9768339768339769,
+                "n": 259
+              },
+              "recall2": {
+                "accuracy": 0.7815126050420168,
+                "n": 238
+              },
+              "xor_mem": {
+                "accuracy": 0.9605263157894737,
+                "n": 228
+              },
+              "and": {
+                "accuracy": 0.964,
+                "n": 250
+              },
+              "or": {
+                "accuracy": 0.9879518072289156,
+                "n": 249
+              },
+              "parity3w": {
+                "accuracy": 0.7777777777777778,
+                "n": 261
+              },
+              "and_mem": {
+                "accuracy": 0.9333333333333333,
+                "n": 240
+              }
+            }
+          }
+        },
+        "logic_drop": {
+          "A": 0.06145833333333328,
+          "B": 0.07708333333333328
+        },
+        "logic_gate": false,
+        "arithmetic_gate": false,
+        "interventions": {
+          "add_0": {
+            "operands": [
+              [
+                14,
+                1
+              ],
+              [
+                15,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              true
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          },
+          "add_1": {
+            "operands": [
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              false
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          },
+          "sub_0": {
+            "operands": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              true
+            ],
+            "both_last_outputs": 0.041666666666666664,
+            "changed_channels_both_correct": 0.041666666666666664
+          },
+          "sub_1": {
+            "operands": [
+              [
+                8,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            "programs": 24,
+            "last_bit_or_flag_changes": [
+              true,
+              false
+            ],
+            "both_last_outputs": 0.0,
+            "changed_channels_both_correct": 0.0
+          }
+        },
+        "fingerprint": "7f6db531f5f07bea07ae02b17c6522d2b38bb4e75b100e9cc99ad7485d697547"
+      }
+    }
+  },
+  "checkpoints": {
+    "base32": {
+      "fingerprint": "b50c31ec42420a5df8ed9e91109a44069e570bdfba59eae0b49345cb60f3408c",
+      "sha256": "382c904e00b62f0ad215952e5ef51918d338f18c2584dcbc6e2352438946d24d",
+      "file": "base32.json"
+    },
+    "base48": {
+      "fingerprint": "a97ac68ac29bfed67c905f403968819b3aa8a872d3490cd21909210152174fcb",
+      "sha256": "1a4e1017a1d193d5256e38fd54c74b076061f5f7157092be0e6479916018aad0",
+      "file": "base48.json"
+    },
+    "modular48": {
+      "fingerprint": "7f6db531f5f07bea07ae02b17c6522d2b38bb4e75b100e9cc99ad7485d697547",
+      "sha256": "8473d2a0c7baca78ed131b357cfd16d23a51282e881998be503fba4c8e457563",
+      "file": "modular48.json"
+    }
+  },
+  "observation_sha256": {
+    "source_data/extended.npz": "8982bb60bd60df06c19c2c28ee653eaf140348bb3ba5533e952cc0c3588261c7",
+    "source_data/A.npz": "d979a2b833cfc69c457e06e95161a2ebb2e64b607dbd19821401ab1aacb4a79c",
+    "source_data/B.npz": "83db7c871758028b432bb5e9fc698f3d171718f7cbdcf60b37a28f002eb2aa7f",
+    "woven_bridge_data/mixed.npz": "f428e909882643ee9c9c1434b4db72d41416cea0dbdd16748a630f631eca403d",
+    "woven_bridge_data/extended.npz": "b8ed391a6cfa0d36b0e99260eef9111aaca986365a128cf6e9778e656584ac90",
+    "woven_bridge_data/A.npz": "a4a27613319ba2c414004ca499988da5e887ba930186fae309e5090ee6b13fcb",
+    "woven_bridge_data/B.npz": "d904b3cfcd12fb75c4ff2d95c76d6430767e89bc4b59d106d6f8de0d4faefdd8",
+    "modular_data/mixed.npz": "13d95aa9059926fa9df206c957b356988f3e902b0184e256d215d3f414478b8b",
+    "modular_data/extended.npz": "0e321e66ce5b431dbd41471207bf83284f7f4ddae72f49aa94fe1d61620d1548",
+    "modular_data/A.npz": "ca0efd489b1de5545efe9dc609c91a3055469c502cdbcfe018fe421d75cfb0b7",
+    "modular_data/B.npz": "e62c05cb2a801ca906c8a01933f6bb9ee70ae0f97ada9c73878166cd71cbef03"
+  },
+  "paired_intervals": {
+    "base48_minus_base32": {
+      "add": {
+        "delta": -0.037463976945244955,
+        "ci95": [
+          -0.05467625899280575,
+          -0.02167630057803468
+        ]
+      },
+      "sub": {
+        "delta": 0.031791907514450865,
+        "ci95": [
+          0.00863278342842967,
+          0.05739087056184964
+        ]
+      }
+    },
+    "modular48_minus_base48": {
+      "add": {
+        "delta": 0.008645533141210375,
+        "ci95": [
+          -0.01440922190201729,
+          0.032904148783977114
+        ]
+      },
+      "sub": {
+        "delta": -0.04335260115606936,
+        "ci95": [
+          -0.06628242074927954,
+          -0.020497803806734993
+        ]
+      }
+    }
+  },
+  "test_replayed": true,
+  "validated_epochs": 600
+}
