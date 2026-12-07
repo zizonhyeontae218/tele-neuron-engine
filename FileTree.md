@@ -490,7 +490,9 @@
 - `serial_metrics.json` — Contains serial metrics data.
 - `serial_protocol.md` — 통합 Endophalon 5 · 4비트 직렬 연산 실험.
 - `serial_report.md` — 통합 Endophalon 5 · 4비트 직렬 산술 실험 결과.
+- `transitions_metrics.json` — Contains transitions metrics data.
 - `transitions_protocol.md` — 통합 Endophalon 5 · 자리 전이 추가 학습.
+- `transitions_report.md` — 통합 Endophalon 5 · 자리 전이 추가 학습 결과.
 
 ## `docs/endophalon_bleem`
 
@@ -591,6 +593,10 @@
 - `base32.json` — Contains base32 data.
 - `base48.json` — Contains base48 data.
 - `modular48.json` — Contains modular48 data.
+
+## `models/endophalon5/transitions`
+
+- `model.json` — Contains model data.
 
 ## `models/endophalon_bleem`
 
