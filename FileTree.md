@@ -21,6 +21,7 @@
 - `dynamath-003b-finalize.yml` — Contains dynamath-003b-finalize data.
 - `dynamath-003b-segment.yml` — Contains dynamath-003b-segment data.
 - `dynamath-003b-train.yml` — Contains dynamath-003b-train data.
+- `dynamath-004.yml` — Contains dynamath-004 data.
 - `tests.yml` — Contains tests data.
 
 ## `configs/dynamath`
@@ -207,6 +208,14 @@
 - `diagnostic.json` — Contains diagnostic data.
 - `evidence.tar.gz` — Contains evidence.tar data.
 
+## `docs/dynamath/experiment-004`
+
+- `README.md` — DynaMath 004 파일럿 — 질문에 따른 키·값 회상.
+- `selection.json` — Contains selection data.
+- `validation-seed-143.json` — Contains validation-seed-143 data.
+- `validation-seed-243.json` — Contains validation-seed-243 data.
+- `validation-seed-43.json` — Contains validation-seed-43 data.
+
 ## `models/dynamath/001a`
 
 - `README.md` — DynaMath 001a saved models.
@@ -304,6 +313,11 @@
 - `checkpoints-03.tar.gz` — Contains checkpoints-03.tar data.
 - `checkpoints-04.tar.gz` — Contains checkpoints-04.tar data.
 
+## `models/dynamath/004`
+
+- `seed-143.pt` — Contains seed-143 data.
+- `seed-43.pt` — Contains seed-43 data.
+
 ## `scripts`
 
 - `audit_dynamath_001a.py` — Contains audit dynamath 001a data.
@@ -317,6 +331,7 @@
 - `reproduce_dynamath_002.py` — Contains reproduce dynamath 002 data.
 - `run_dynamath_003.py` — Contains run dynamath 003 data.
 - `run_dynamath_003a.py` — Contains run dynamath 003a data.
+- `run_dynamath_004.py` — Contains run dynamath 004 data.
 - `summarize_dynamath_003b.py` — Contains summarize dynamath 003b data.
 - `train_dynamath_002a.py` — Contains train dynamath 002a data.
 - `train_dynamath_002b.py` — Contains train dynamath 002b data.

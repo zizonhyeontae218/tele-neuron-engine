@@ -1,0 +1,3060 @@
+{
+  "torch": "2.15.0+cpu",
+  "split": "validation",
+  "training": {
+    "seed": 243,
+    "completed_updates": 600,
+    "requested_updates": 600,
+    "seconds": 9.802291434999916,
+    "history": [
+      {
+        "step": 1,
+        "loss": 2.8001010417938232
+      },
+      {
+        "step": 50,
+        "loss": 0.9644254446029663
+      },
+      {
+        "step": 100,
+        "loss": 0.9908484220504761
+      },
+      {
+        "step": 150,
+        "loss": 0.8378556370735168
+      },
+      {
+        "step": 200,
+        "loss": 0.5312247276306152
+      },
+      {
+        "step": 250,
+        "loss": 0.5239220857620239
+      },
+      {
+        "step": 300,
+        "loss": 0.4464806318283081
+      },
+      {
+        "step": 350,
+        "loss": 0.4759162664413452
+      },
+      {
+        "step": 400,
+        "loss": 0.4566739499568939
+      },
+      {
+        "step": 450,
+        "loss": 0.47793716192245483
+      },
+      {
+        "step": 500,
+        "loss": 0.46816277503967285
+      },
+      {
+        "step": 550,
+        "loss": 0.3925364911556244
+      },
+      {
+        "step": 600,
+        "loss": 0.398481160402298
+      }
+    ]
+  },
+  "evaluation": {
+    "preserve": {
+      "total": 144,
+      "correct": 57,
+      "early": 0,
+      "omitted": 0,
+      "query_admitted": 144,
+      "question_pairs": {
+        "correct": 1,
+        "total": 72
+      },
+      "binding_pairs": {
+        "correct": 1,
+        "total": 72
+      }
+    },
+    "by_delay": {
+      "2": {
+        "total": 48,
+        "correct": 24,
+        "early": 0,
+        "omitted": 0,
+        "query_admitted": 48,
+        "question_pairs": {
+          "correct": 1,
+          "total": 24
+        },
+        "binding_pairs": {
+          "correct": 1,
+          "total": 24
+        }
+      },
+      "6": {
+        "total": 48,
+        "correct": 24,
+        "early": 0,
+        "omitted": 0,
+        "query_admitted": 48,
+        "question_pairs": {
+          "correct": 0,
+          "total": 24
+        },
+        "binding_pairs": {
+          "correct": 0,
+          "total": 24
+        }
+      },
+      "11": {
+        "total": 48,
+        "correct": 9,
+        "early": 0,
+        "omitted": 0,
+        "query_admitted": 48,
+        "question_pairs": {
+          "correct": 0,
+          "total": 24
+        },
+        "binding_pairs": {
+          "correct": 0,
+          "total": 24
+        }
+      }
+    },
+    "preserve_cases": [
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            9,
+            10
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          10
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 10,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            10,
+            9
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 9,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          12
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 11,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            11,
+            12
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          11
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          12
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 12,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            12,
+            11
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 11,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 13,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            13,
+            14
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 0,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 2,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 6,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": true,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          13
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 0,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 0
+        },
+        "answer": 14,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      },
+      {
+        "case": {
+          "values": [
+            14,
+            13
+          ],
+          "reverse": 1,
+          "delay": 11,
+          "noise": 1,
+          "query": 1
+        },
+        "answer": 13,
+        "correct": false,
+        "early": false,
+        "omitted": false,
+        "query_admitted": true,
+        "output": [
+          9
+        ]
+      }
+    ],
+    "S": {
+      "total": 144,
+      "correct": 23,
+      "early": 0,
+      "omitted": 0,
+      "query_admitted": 144,
+      "question_pairs": {
+        "correct": 0,
+        "total": 72
+      },
+      "binding_pairs": {
+        "correct": 0,
+        "total": 72
+      }
+    },
+    "m": {
+      "total": 144,
+      "correct": 57,
+      "early": 0,
+      "omitted": 0,
+      "query_admitted": 144,
+      "question_pairs": {
+        "correct": 1,
+        "total": 72
+      },
+      "binding_pairs": {
+        "correct": 3,
+        "total": 72
+      }
+    },
+    "both": {
+      "total": 144,
+      "correct": 24,
+      "early": 0,
+      "omitted": 0,
+      "query_admitted": 144,
+      "question_pairs": {
+        "correct": 0,
+        "total": 72
+      },
+      "binding_pairs": {
+        "correct": 0,
+        "total": 72
+      }
+    },
+    "teacher_forced_diagnostic": {
+      "total": 144,
+      "native_argmax": 57,
+      "ridge_argmax": 72
+    }
+  }
+}

@@ -43,4 +43,5 @@ historical. Partial execution is explicitly incomplete, with restart artifacts.
 ## 003 closeout and 004 handoff
 
 See [the 003 series record](docs/dynamath/003-series-closeout.md) for reproduction,
-limitations, and reference baselines. The 004 protocol and budget have yet to be set.
+limitations, and reference baselines. The bounded 004 key/value recall protocol
+is recorded in [the 004 pilot](docs/dynamath/experiment-004/README.md).

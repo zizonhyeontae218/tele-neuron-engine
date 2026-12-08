@@ -1,0 +1,50 @@
+{
+  "selection_split": "validation",
+  "ordered_seeds": [
+    43,
+    143,
+    243
+  ],
+  "selected": [
+    {
+      "seed": 43,
+      "sha256": "3ef8af97ee321c39c4dbb36d9e37f206db766702dab4be7089c7fff896a7f5ab",
+      "updates": 600,
+      "validation_expected": {
+        "total": 144,
+        "correct": 63,
+        "early": 0,
+        "omitted": 0,
+        "query_admitted": 144,
+        "question_pairs": {
+          "correct": 2,
+          "total": 72
+        },
+        "binding_pairs": {
+          "correct": 2,
+          "total": 72
+        }
+      }
+    },
+    {
+      "seed": 143,
+      "sha256": "0212c528e13cfe467fda1b45efb78ac37b81a36a991984d4ccadea7dc99489ed",
+      "updates": 600,
+      "validation_expected": {
+        "total": 144,
+        "correct": 68,
+        "early": 0,
+        "omitted": 0,
+        "query_admitted": 144,
+        "question_pairs": {
+          "correct": 1,
+          "total": 72
+        },
+        "binding_pairs": {
+          "correct": 6,
+          "total": 72
+        }
+      }
+    }
+  ]
+}
